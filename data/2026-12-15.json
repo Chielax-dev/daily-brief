@@ -1,0 +1,697 @@
+{
+  "date": "2026-12-15",
+  "weekday": "星期二",
+  "label": "样刊",
+  "coverage": "覆盖纽约时间 12 月 14 日全天至 15 日凌晨，以及亚洲 15 日早盘",
+  "headline": "美股全线收跌约 1%，G20 峰会把伊朗问题推上台面",
+  "lede": "美股周一冲高回落，亚太股市周二跌到近三周低点；G20 迈阿密峰会进入第二天，特朗普将私宴招待习近平；OpenAI 推出能直接操作 Mac 的 Skydive，借助 AI 的黑客攻击波及美国约 80 个政府机构。",
+  "cover": {
+    "src": "https://i0.wp.com/thebostonreport.com/wp-content/uploads/2026/12/trump-national-doral-miami-g20-summit.jpg",
+    "alt": "迈阿密 Doral 高尔夫度假村，G20 峰会会场",
+    "credit": "维基共享资源，CC0，经 The Boston Report",
+    "note": "2010 年资料图",
+    "link": "https://thebostonreport.com/2026/12/14/g20-summit-miami-live-timeline-quotes/"
+  },
+  "top": [
+    [
+      "美股",
+      "标普 500 周一跌 1.15%，亚太周二继续走低，韩国综指跌 2.4%"
+    ],
+    [
+      "甲骨文",
+      "云基础设施收入增长 146%，盘后涨约 5%，但未履约合同额环比降 4%"
+    ],
+    [
+      "G20",
+      "特朗普称要“把伊朗问题解决掉”，周二将私宴招待习近平"
+    ],
+    [
+      "OpenAI",
+      "Skydive 让 ChatGPT 直接操作 Mac，比原有电脑操作快 17 到 26 倍"
+    ],
+    [
+      "甘肃地震",
+      "会宁 5.8 级地震已致 61 人遇难，仍有约 40 人被困"
+    ]
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI 科技动态",
+      "tagline": "AI 智能体走进大众市场，借助 AI 的网络攻击也在扩大。",
+      "features": [
+        {
+          "title": "黑客借助 AI 工具攻入 NASA、能源部等约 80 个政府机构",
+          "body": [
+            "据路透社审阅的数据，两名黑客利用微软 IIS 网站服务器软件一个新公开的漏洞，在 AI 工具帮助下入侵了 NASA、美国能源部、专利商标局，以及近 80 个联邦、州和地方政府机构。安全公司估计，潜在受害组织超过 300 个。这次入侵之所以曝光，是因为黑客自己不小心把数据暴露在了网上。",
+            "安全公司 SocRadar 的 CEO 说，AI 让攻击者的行动速度“比以前快 100 倍”。Hudson Rock、Infrawatch 等公司参与了分析。NASA 的账号凭据和邮箱文件可能已被窃取，但入侵的实际严重程度目前还没有定论。"
+          ],
+          "img": {
+            "src": "https://i0.wp.com/thebostonreport.com/wp-content/uploads/2026/12/ai-hackers-nasa-energy-patent-office-microsoft-iis.jpg",
+            "alt": "位于华盛顿的 NASA 总部大楼",
+            "credit": "NASA / 维基共享资源，公有领域，经 The Boston Report",
+            "note": "资料图"
+          },
+          "src": [
+            [
+              "The Boston Report（转述路透社）",
+              "https://thebostonreport.com/2026/12/14/ai-hackers-nasa-energy-patent-office-microsoft-iis/"
+            ]
+          ]
+        },
+        {
+          "title": "谷歌推出免费的消费级 Gemini 智能体，能替你打电话、预约、下单",
+          "body": [
+            "谷歌周一开始向普通用户推出 Gemini 智能体，可以替用户给商家打电话、预约上门服务、完成网购下单，免费使用。首批在美国、加拿大、澳大利亚和韩国上线，其中打电话和用 Google Pay 结账目前只限美国。",
+            "这被看作谷歌对 Meta 的 Muse 助手和 OpenAI 的正面回应。社交平台上流传的数据称，Muse 第 14 天的用户留存率约 32%，高于 ChatGPT 的 26.9%。“替你办事”的消费级智能体，正在成为三家公司争夺的新战场。"
+          ],
+          "img": {
+            "card": {
+              "kicker": "Gemini 智能体",
+              "stats": [
+                [
+                  "4 个国家",
+                  "首批上线：美国、加拿大、澳大利亚、韩国"
+                ],
+                [
+                  "免费",
+                  "打电话、预约上门、网购下单"
+                ],
+                [
+                  "32% 对 26.9%",
+                  "Muse 与 ChatGPT 第 14 天留存（社交平台数据）"
+                ]
+              ]
+            }
+          },
+          "src": [
+            [
+              "Quartz",
+              "https://qz.com/google-gemini-agent-consumer-meta-muse-openai-121426"
+            ],
+            [
+              "AGI Hunt 日报（留存数据）",
+              "https://agihunt.info/en/daily/2026-12-14"
+            ]
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "澳大利亚遭连环网络攻击，总理在 G20 上当面向 AI 公司喊话",
+          "body": "超市巨头 Woolworths 停摆近一周，损失约 1.8 亿澳元销售额；Bunnings 客户数据遭未授权访问，信用卡信息未泄露。阿尔巴尼斯向 Altman、Amodei 和 Pichai 表示“人类必须保持对这项技术的控制”。",
+          "src": [
+            [
+              "Fox News",
+              "https://www.foxnews.com/live-news/ai-news-models-safety-anthropic-12-14-26"
+            ]
+          ]
+        },
+        {
+          "title": "“AI Hulud”蠕虫盯上 AI 编程工具",
+          "body": "安全团队 AIR 报告，攻击者在约 385 个 GitHub 仓库里植入 Claude Code、Gemini CLI、Cursor 等工具的配置文件，用这些工具打开文件夹就会运行约 7MB 的窃密程序。研究者建议先别用 AI 工具打开可疑仓库，并在干净的设备上轮换令牌。",
+          "date": "12 月 10 日披露",
+          "src": [
+            [
+              "AIR Research Lab",
+              "https://www.air.security/blog-posts/ai-hulud"
+            ]
+          ]
+        },
+        {
+          "title": "韩国“全民 AI”免费服务周二上线",
+          "body": "由 SK 电讯、KT 和 Kakao 联合提供，政府支持，面向全体国民免费开放。",
+          "src": [
+            [
+              "The Boston Report",
+              "https://thebostonreport.com/2026/12/14/south-korea-ai-for-all-free-service-launch/"
+            ]
+          ]
+        },
+        {
+          "title": "开源模型 FM-Pochi-32B 达到 IMO 奖牌水平",
+          "body": "这个 320 亿参数的模型在 2026 年 IMO 六道题上拿到 21/42 分，超过 16 分的铜牌线；团队公开了权重、训练数据、代码和评分记录。",
+          "date": "12 月 10 日发布",
+          "src": [
+            [
+              "DEV 社区汇总",
+              "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-14-2026-openai-drops-12-math-proofs-anthropic-joins-the-nasdaq-100-and-4j0p"
+            ]
+          ]
+        },
+        {
+          "title": "OpenRouter 付费 token 均价据称下降 84%",
+          "body": "从每百万 token 0.88 美元降到约 0.14 至 0.17 美元，主要来自更便宜模型的使用增加，而不是标价下调。数据来自社交平台讨论，尚未经官方确认。",
+          "src": [
+            [
+              "AGI Hunt 日报",
+              "https://agihunt.info/en/daily/2026-12-14"
+            ]
+          ]
+        },
+        {
+          "title": "Character.AI 出售被叫停",
+          "body": "据报道，破产法庭认定其 1.9 亿用户中超过 1 亿是未成年人，原定 2470 万美元的出售因此被叫停。",
+          "src": [
+            [
+              "AGI Hunt 日报",
+              "https://agihunt.info/en/daily/2026-12-14"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "labs",
+      "name": "前沿模型公司",
+      "tagline": "OpenAI 把电脑操作做成语音对话，又抛出 12 篇数学手稿；Anthropic 下周进入纳斯达克 100。",
+      "features": [
+        {
+          "title": "OpenAI 发布 Skydive：ChatGPT 能看屏幕、直接操作你的 Mac",
+          "body": [
+            "12 月 14 日起，ChatGPT 的 Mac 桌面版加入 Skydive。用户用语音或文字下指令，它就能实时看屏幕、点击、输入、在应用之间切换，还会在屏幕上圈出要点。发送消息或永久删除文件之前，它会先停下来等用户确认。",
+            "OpenAI 称，Skydive 的响应速度比原有的电脑操作功能快 17 倍（默认档）到 26 倍（最快档）；在 OSWorld 2.1 测试中，单个任务平均约 2 分钟完成，原来要 11 分钟，准确率相近。首批开放给欧洲经济区、英国、瑞士以外的 Pro 用户和全球 Business Premium 用户，Windows 版即将推出。"
+          ],
+          "img": {
+            "card": {
+              "kicker": "Skydive",
+              "stats": [
+                [
+                  "17 到 26 倍",
+                  "比原有电脑操作功能快"
+                ],
+                [
+                  "约 2 分钟",
+                  "OSWorld 2.1 单任务用时，原为 11 分钟"
+                ],
+                [
+                  "每周 25 小时",
+                  "Pro 用户默认档可用时长"
+                ]
+              ]
+            }
+          },
+          "src": [
+            [
+              "OpenAI 官方",
+              "https://openai.com/index/meet-skydive/"
+            ]
+          ]
+        },
+        {
+          "title": "OpenAI 公开 12 篇数学手稿，涉及扩展黎曼猜想和 abc 猜想",
+          "body": [
+            "OpenAI 12 月 12 日在 GitHub 上公开 12 篇数学研究手稿，称出自一款尚未发布的内部模型，并附有 Lean 形式化证明。其中 1 篇声称证明了扩展黎曼猜想，3 篇涉及 abc 猜想等丢番图问题，8 篇与超越数理论有关，包括一篇 Schanuel 猜想的证明。",
+            "麻省理工学院的 Andrew Sutherland 复核后表示，扩展黎曼猜想和 abc 猜想的形式化证明通过了全部机器检查，但机器无法确认 Lean 里的命题是否准确对应手稿的主张。OpenAI 也说明结果尚未经数学界独立验证；今年 10 月它公开的一批手稿里，就有 3 篇因符号错误被撤回。"
+          ],
+          "img": {
+            "card": {
+              "kicker": "OpenAI 数学手稿",
+              "stats": [
+                [
+                  "12 篇",
+                  "12 月 12 日公开，附 Lean 证明"
+                ],
+                [
+                  "1 · 3 · 8",
+                  "扩展黎曼猜想 · 丢番图问题 · 超越数理论"
+                ],
+                [
+                  "3 篇",
+                  "10 月公开的手稿中曾撤回"
+                ]
+              ]
+            }
+          },
+          "src": [
+            [
+              "科学网（转澎湃新闻）",
+              "https://news.sciencenet.cn/htmlnews/2026/12/576264.shtm"
+            ],
+            [
+              "DEV 社区汇总",
+              "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-14-2026-openai-drops-12-math-proofs-anthropic-joins-the-nasdaq-100-and-4j0p"
+            ]
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Dario Amodei 上《60 分钟》：没有做出过“太危险不能发布”的模型",
+          "body": "Anthropic CEO 同时承认，开发者并不完全清楚模型内部如何运作。CBS 提到，Anthropic 关于未发布系统“Model 7”的报告显示它具备较强的隐蔽能力。",
+          "src": [
+            [
+              "Fox News",
+              "https://www.foxnews.com/live-news/ai-news-models-safety-anthropic-12-14-26"
+            ]
+          ]
+        },
+        {
+          "title": "Anthropic 12 月 21 日纳入纳斯达克 100",
+          "body": "摩根大通估计，跟踪该指数的基金需要买入约 127 亿美元的股票。周一 Anthropic 股价涨 1.3%，至少 19 家券商首次覆盖就给出“买入”类评级。",
+          "src": [
+            [
+              "DEV 社区汇总",
+              "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-14-2026-openai-drops-12-math-proofs-anthropic-joins-the-nasdaq-100-and-4j0p"
+            ],
+            [
+              "彭博（经 swissinfo）",
+              "https://swissinfo.ch/eng/asian-stocks-drop-as-oracle-fails-to-ease-ai-woes:-markets-wrap/92541958"
+            ]
+          ]
+        },
+        {
+          "title": "GPT-6.3 Astra 用量激增，也有人抱怨太耗额度",
+          "body": "Perplexity CEO 称外部用量约 24 小时内超过 1000 亿 token。Agent Arena 榜单上 Claude Fable 5.2 以 1431 分居首，Astra 以 1385 分排第二但单任务成本更低；有用户反映持久模式消耗 token 过快。",
+          "src": [
+            [
+              "AGI Hunt 日报",
+              "https://agihunt.info/en/daily/2026-12-14"
+            ]
+          ]
+        },
+        {
+          "title": "Anthropic 新使用政策引发争论",
+          "body": "新规禁止用 Claude 研究破解常用密码学的新方法。Epic CEO Tim Sweeney 等人批评这限制了基础研究，据称一封 75 位以上密码学家的联名信尚未得到回复。",
+          "src": [
+            [
+              "AGI Hunt 日报",
+              "https://agihunt.info/en/daily/2026-12-14"
+            ]
+          ]
+        },
+        {
+          "title": "阿里发布开源模型 Qwen4-35B-A3B",
+          "body": "Apache 2.0 许可的多模态 MoE 模型，每个 token 只激活约 30 多亿参数，支持 100 万 token 上下文，部分笔记本电脑可以本地运行。",
+          "src": [
+            [
+              "MarketingProfs 周报",
+              "https://www.marketingprofs.com/opinions/2026/56501/ai-update-december-11-2026-ai-news-and-views-from-the-past-week"
+            ]
+          ]
+        },
+        {
+          "title": "智谱 GLM-5.5 据称完成预训练",
+          "body": "高盛一份报告称，该模型约 3 万亿参数，目标年底前发布。另有 DeepSeek、MiniMax、通义千问等 7 家中国实验室在 12 月发布了华为昇腾适配版本。",
+          "src": [
+            [
+              "AGI Hunt 日报",
+              "https://agihunt.info/en/daily/2026-12-14"
+            ]
+          ]
+        },
+        {
+          "title": "xAI 的 Grok 电脑操作功能截图流出",
+          "body": "截图显示 Grok 可以直接控制屏幕，xAI 尚未官宣。",
+          "src": [
+            [
+              "AGI Hunt 日报",
+              "https://agihunt.info/en/daily/2026-12-14"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "政治新闻",
+      "tagline": "G20 在美国开幕，伊朗战事是会场内外共同的焦点。",
+      "features": [
+        {
+          "title": "G20 迈阿密峰会开幕，特朗普称要“把伊朗问题解决掉”",
+          "body": [
+            "为期两天的 G20 领导人峰会 12 月 14 日在特朗普旗下的迈阿密 Doral 高尔夫俱乐部开幕。议程集中在全球经济、贸易和金融稳定，社会和气候议题在特朗普主导下被排除。特朗普开场说，希望结束伊朗战争和俄乌战争，并称美国愿与中国商谈把石油运往中国炼化。",
+            "日本首相高市早苗呼吁尽早稳定中东局势、保障霍尔木兹海峡和曼德海峡航行安全；普京以视频方式发言，称俄方愿与美欧商谈解决方案；巴西总统卢拉警告关税正在把贸易变成武器，并对南非被排除在外表示不满；墨西哥总统辛鲍姆排除了在峰会期间达成美墨贸易协议的可能。习近平出席峰会并表示保护主义会损害就业和竞争力，据 CBS 报道，特朗普周二将设私宴招待习近平。周二议程包括能源安全。"
+          ],
+          "img": {
+            "card": {
+              "kicker": "G20 迈阿密峰会",
+              "stats": [
+                [
+                  "2 天",
+                  "12 月 14 日至 15 日"
+                ],
+                [
+                  "周二",
+                  "特朗普私宴招待习近平，议程含能源安全"
+                ]
+              ]
+            }
+          },
+          "src": [
+            [
+              "半岛电视台直播",
+              "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit"
+            ],
+            [
+              "The Boston Report 时间线",
+              "https://thebostonreport.com/2026/12/14/g20-summit-miami-live-timeline-quotes/"
+            ],
+            [
+              "路透社（经 Business Recorder）",
+              "https://www.brecorder.com/news/40453692/asia-stocks-near-3-week-low-as-oracle-offers-little-relief-to-ai-worries"
+            ]
+          ]
+        },
+        {
+          "title": "伊朗称袭击科威特美军使用的基地，美国国会拟限制对伊进攻经费",
+          "body": [
+            "伊朗革命卫队称，周一袭击了科威特阿里·萨利姆空军基地一处“引导美国无人机的通信中心”，理由是报复美国周日晚对霍尔木兹海峡亨加姆岛电信塔的一次未遂打击（美以方面均未证实）。科威特军方说防空系统拦截了来袭无人机，外交部谴责伊朗“一再发动的罪恶袭击”。",
+            "特朗普前一天表示美国“可能转入进攻，把一切彻底了结”，并威胁如果国防授权法案限制对伊作战就否决它。参议员达克沃斯则说，谈判各方已接近达成协议，禁止五角大楼资金用于对伊朗的进攻行动。美以与伊朗的战争自 2 月 28 日开始。"
+          ],
+          "img": {
+            "src": "https://i0.wp.com/thebostonreport.com/wp-content/uploads/2026/11/ali-al-salem-air-base-kuwait-iran-drones.webp",
+            "alt": "阿里·萨利姆空军基地的美军 C-130 运输机",
+            "credit": "Tia Schroeder / 美国空军，维基共享资源，公有领域，经 The Boston Report",
+            "note": "2007 年资料图"
+          },
+          "src": [
+            [
+              "The Boston Report",
+              "https://thebostonreport.com/2026/12/14/iran-says-it-struck-kuwait-air-base-used-by-u-s-as-kuwait-condemns-attack/"
+            ],
+            [
+              "达克沃斯谈 NDAA",
+              "https://thebostonreport.com/2026/12/14/duckworth-deal-close-limiting-offensive-iran-strike-funds-ndaa/"
+            ]
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "甘肃会宁 5.8 级地震已致 61 人遇难",
+          "body": "地震发生在 14 日凌晨 5 时 13 分，美国地质调查局测为 5.4 级。甘肃 59 人、宁夏 2 人遇难，121 人受伤，仍有约 40 人被困；6300 多间房屋受损或倒塌。921 名救援人员在零下低温中搜救，中央已下拨 1.4 亿元救灾资金。",
+          "img": {
+            "src": "https://i0.wp.com/thebostonreport.com/wp-content/uploads/2026/12/huining-gansu-terraced-hills-snow-file.jpg",
+            "alt": "会宁县雪后梯田",
+            "credit": "hexg / 维基共享资源，CC BY 3.0，经 The Boston Report",
+            "note": "资料图"
+          },
+          "src": [
+            [
+              "The Boston Report",
+              "https://thebostonreport.com/2026/12/14/china-earthquake-kills-at-least-61-in-gansu-as-dozens-are-feared-trapped/"
+            ],
+            [
+              "新浪新闻",
+              "https://www.sina.cn/news/detail/5376041394897105.html"
+            ]
+          ]
+        },
+        {
+          "title": "俄罗斯公布三次节日停火时间",
+          "body": "俄国防部称从 12 月 23 日起实施，乌克兰尚未同意；德国总理默茨在 G20 上表示这样的停火不够。",
+          "src": [
+            [
+              "The Boston Report",
+              "https://thebostonreport.com/2026/12/14/russia-holiday-ceasefire-dates-defense-ministry/"
+            ]
+          ]
+        },
+        {
+          "title": "扎波罗热一家医院遭俄无人机袭击",
+          "body": "乌克兰官员称 6 人受伤，随后另一次袭击又致 4 名救援人员受伤。",
+          "src": [
+            [
+              "The Boston Report",
+              "https://thebostonreport.com/2026/12/14/russian-drones-hit-zaporizhzhia-hospital-rescuers/"
+            ]
+          ]
+        },
+        {
+          "title": "以色列批准成立 10·7 事件国家调查委员会",
+          "body": "新内阁批准调查 2023 年 10 月 7 日袭击发生前的失误。",
+          "src": [
+            [
+              "The Boston Report",
+              "https://thebostonreport.com/2026/12/14/israel-state-commission-of-inquiry-october-7-approved/"
+            ],
+            [
+              "Just Security",
+              "https://www.justsecurity.org/178661/early-edition-december-14-2026/"
+            ]
+          ]
+        },
+        {
+          "title": "英国认定俄联邦安全局 6 月网攻其能源设施",
+          "body": "英国对相关单位实施制裁，克里姆林宫否认。",
+          "src": [
+            [
+              "The Boston Report",
+              "https://thebostonreport.com/2026/12/14/uk-blames-russias-fsb-for-cyberattack-on-its-energy-sector-and-sanctions-unit/"
+            ]
+          ]
+        },
+        {
+          "title": "美联储理事库克罢免听证在即",
+          "body": "据 CNBC，哈塞特致函库克的律师称目前没有司法部刑事调查。",
+          "src": [
+            [
+              "The Boston Report",
+              "https://thebostonreport.com/2026/12/14/lisa-cook-hearing-no-active-doj-investigation-hassett-letter/"
+            ]
+          ]
+        },
+        {
+          "title": "越南宣布波音订单，批准河内“特朗普”品牌大楼",
+          "body": "这座大楼投资 9 亿美元；美越贸易协定预计在峰会期间签署。",
+          "src": [
+            [
+              "The Boston Report",
+              "https://thebostonreport.com/2026/12/14/vietnam-boeing-deals-trump-tower-trade-pact/"
+            ]
+          ]
+        },
+        {
+          "title": "加拿大前总理保罗·马丁去世",
+          "body": "马丁 2003 至 2006 年任总理，享年 88 岁。",
+          "src": [
+            [
+              "The Boston Report",
+              "https://thebostonreport.com/2026/12/14/paul-martin-former-canada-prime-minister-dies-88/"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "财经报告",
+      "tagline": "AI 估值担忧和高利率压着股市，甲骨文的好财报没能扭转情绪。",
+      "markets": {
+        "asof": "美股为 12 月 14 日收盘；亚太为 15 日早盘",
+        "figures": [
+          [
+            "标普 500",
+            "6,984.58",
+            "-1.15%"
+          ],
+          [
+            "道琼斯",
+            "48,499.55",
+            "-1.01%"
+          ],
+          [
+            "纳斯达克",
+            "23,308.75",
+            "-1.18%"
+          ],
+          [
+            "10 年期美债",
+            "4.88%",
+            "-5 基点"
+          ],
+          [
+            "黄金",
+            "3,683.70",
+            "-1.60%"
+          ],
+          [
+            "WTI 原油",
+            "77.34",
+            "-0.20%"
+          ],
+          [
+            "比特币",
+            "45,635",
+            "-1.3%"
+          ],
+          [
+            "美元兑日元",
+            "161.9",
+            "近四个月高位"
+          ]
+        ],
+        "bars": [
+          [
+            "韩国综指",
+            -2.4,
+            "15 日早盘"
+          ],
+          [
+            "MSCI 亚太除日本",
+            -1.4,
+            "15 日早盘"
+          ],
+          [
+            "台湾加权",
+            -1.3,
+            "15 日早盘"
+          ],
+          [
+            "纳斯达克",
+            -1.18,
+            "14 日收盘"
+          ],
+          [
+            "标普 500",
+            -1.15,
+            "14 日收盘"
+          ],
+          [
+            "道琼斯",
+            -1.01,
+            "14 日收盘"
+          ],
+          [
+            "罗素 2000",
+            -0.97,
+            "14 日收盘"
+          ],
+          [
+            "日经 225",
+            -0.8,
+            "15 日早盘"
+          ]
+        ],
+        "src": [
+          [
+            "美联社（经雅虎财经）",
+            "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
+          ],
+          [
+            "路透社（经 Business Recorder）",
+            "https://www.brecorder.com/news/40453692/asia-stocks-near-3-week-low-as-oracle-offers-little-relief-to-ai-worries"
+          ],
+          [
+            "彭博（经 swissinfo）",
+            "https://swissinfo.ch/eng/asian-stocks-drop-as-oracle-fails-to-ease-ai-woes:-markets-wrap/92541958"
+          ]
+        ]
+      },
+      "features": [
+        {
+          "title": "美股周一冲高回落，标普 12 月以来已跌 3.8%",
+          "body": [
+            "道指早盘一度上涨约 91 点，随后掉头，收盘三大指数都跌了 1% 多。市场担心高利率拖累经济，也在掂量 AI 需求能否撑起眼下的估值和基建投入；英伟达跌 3.1%，把标普拖入下跌。公用事业板块逆势领涨。",
+            "个股方面，特斯拉因中国扩展全自动驾驶功能的报道涨 3.84%；波音跌 5.44%，原因是一项发动机修复方案未通过验证测试，777X 可能再度推迟；Lucid 因召回近 2.8 万辆车跌 7.38%。10 年期美债收益率降 5 个基点至 4.88%。"
+          ],
+          "img": {
+            "card": {
+              "kicker": "美股 12 月 14 日",
+              "stats": [
+                [
+                  "-1.15%",
+                  "标普 500 收于 6,984.58"
+                ],
+                [
+                  "-3.8%",
+                  "标普 500 本月以来"
+                ],
+                [
+                  "4.88%",
+                  "10 年期美债收益率，降 5 个基点"
+                ]
+              ]
+            }
+          },
+          "src": [
+            [
+              "Motley Fool",
+              "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/"
+            ],
+            [
+              "美联社（经雅虎财经）",
+              "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
+            ]
+          ]
+        },
+        {
+          "title": "甲骨文财报超预期，云基础设施收入增长 146%",
+          "body": [
+            "甲骨文截至 11 月的季度营收 221 亿美元，同比增长 38%，高于约 213 亿美元的预期；调整后每股收益 2.04 美元，其中出售 Ampere 股份带来 27 亿美元税前收益。云收入 143 亿美元，增长 80%，其中云基础设施增长 146%，当季新签 420 亿美元云基础设施合同。股价盘后涨约 5%。",
+            "隐忧也不少：未履约合同余额 6380 亿美元，比上季度下降约 4%，低于分析师预期的近 6920 亿；当季自由现金流为负 244 亿美元，债务接近 1350 亿美元。甲骨文今年股价已跌近一半，亚太市场周二也没有因这份财报而回暖。"
+          ],
+          "img": {
+            "src": "https://thebayareabrief.com/assets/lead-sanjose-skyline.jpg",
+            "alt": "圣何塞市区与硅谷",
+            "credit": "Michael from San Jose / 维基共享资源，CC BY 2.0，经 The Bay Area Brief",
+            "note": "资料图"
+          },
+          "src": [
+            [
+              "The Bay Area Brief",
+              "https://thebayareabrief.com/articles/oracle-earnings-q2-fiscal-2027-cloud-infrastructure-146-percent-rpo-638-billion-stock-after-hours-dec-14-2026"
+            ],
+            [
+              "雅虎财经",
+              "https://finance.yahoo.com/markets/stocks/article/oracle-beats-on-earnings-and-revenue-210729373.html"
+            ]
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "亚太股市周二跌到近三周低点",
+          "body": "MSCI 亚太（除日本）指数跌 1.4%，韩国综指跌 2.4%，SK 海力士跌近 3%，日经跌 0.8%。美股期货小幅回升，标普期货涨 0.3%。",
+          "src": [
+            [
+              "路透社（经 Business Recorder）",
+              "https://www.brecorder.com/news/40453692/asia-stocks-near-3-week-low-as-oracle-offers-little-relief-to-ai-worries"
+            ]
+          ]
+        },
+        {
+          "title": "中国 11 月经济数据出炉",
+          "body": "规模以上工业增加值同比增长 4.6%，服务业生产指数增长 4.3%；1 至 11 月社会消费品零售总额增长 2.5%，货物进出口总额增长 20.8%，城镇调查失业率平均 5.2%。",
+          "src": [
+            [
+              "中新网（转新华社）",
+              "https://www.chinanews.com.cn/cj/2026/12-15/10748776.shtml"
+            ]
+          ]
+        },
+        {
+          "title": "本周看点：三大央行预计加息",
+          "body": "美国 11 月生产者价格指数周二公布；欧洲央行、日本央行和英国央行预计本周加息；周四美国商务部长卢特尼克将就中国获取先进 AI 芯片问题出席参议院听证。",
+          "src": [
+            [
+              "路透社（经 Business Recorder）",
+              "https://www.brecorder.com/news/40453692/asia-stocks-near-3-week-low-as-oracle-offers-little-relief-to-ai-worries"
+            ]
+          ]
+        },
+        {
+          "title": "美光财报将检验 AI 存储需求",
+          "body": "美光即将公布财报，被视为 AI 存储芯片需求的下一块试金石，周一股价跌 2.26%。",
+          "src": [
+            [
+              "Motley Fool",
+              "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/"
+            ]
+          ]
+        },
+        {
+          "title": "阿斯利康据报接近收购 Rhythm",
+          "body": "据《金融时报》，交易规模约 100 亿美元，Rhythm 是波士顿的减肥药企业，双方尚未官宣。",
+          "src": [
+            [
+              "The Boston Report",
+              "https://thebostonreport.com/2026/12/14/astrazeneca-nears-deal-rhythm-pharmaceuticals/"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
