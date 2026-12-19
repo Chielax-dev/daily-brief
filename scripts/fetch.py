@@ -417,25 +417,65 @@ SYSTEM = """你是一份中文每日新闻早报的编辑。用户会给你今�
 - 涉及“据报道”“据称”的内容照原样保留这种说法。"""
 
 
-def ai_issue(pools, mk):
+WORK = os.path.join(ROOT, ".work")
+
+
+def offer(pools):
+    """The stories offered to Claude, per section, numbered by ref."""
+    return {sid: diverse(pools[sid], CANDIDATES) for sid, _, _ in SECTIONS}
+
+
+def claude_input(offered, mk):
+    cands = {sid: [{"ref": i, "source": it["source"], "published": when(it["date"]),
+                    "title": it["title"], "summary": clean(it["summary"], 400)} for i, it in enumerate(lst)]
+             for sid, lst in offered.items()}
+    return {"candidates": cands,
+            "markets": {"figures": mk.get("figures", []), "bars": mk.get("bars", []), "asof": mk.get("asof")}
+            if mk else None}
+
+
+def apply_claude(out, offered):
+    """Turn Claude's JSON into sections. Links and dates always come from the feeds, never from Claude."""
+    secs = []
+    for sid, name, tag in SECTIONS:
+        got = next((s for s in out.get("sections", []) if isinstance(s, dict) and s.get("id") == sid),
+                   {"items": [], "tagline": tag})
+        used, picks = set(), []
+        for x in got.get("items", []):
+            if not isinstance(x, dict):
+                continue
+            r = x.get("ref")
+            if isinstance(r, int) and 0 <= r < len(offered[sid]) and r not in used and str(x.get("title", "")).strip():
+                used.add(r)
+                picks.append((offered[sid][r], {k: str(x.get(k, "")).strip() for k in ("title", "summary", "key")}))
+        picks = picks[:PER_SECTION]
+        feats = []
+        for it, x in picks[:2]:
+            f = {"title": x["title"], "body": [x["summary"]] if x["summary"] else [], "src": [[it["source"], it["link"]]]}
+            if x["key"]:
+                f["key"] = x["key"]
+            feats.append(f)
+        briefs = [{"title": x["title"], "body": x["summary"], "date": when(it["date"]),
+                   "src": [[it["source"], it["link"]]]} for it, x in picks[2:]]
+        secs.append({"id": sid, "name": name, "tagline": str(got.get("tagline") or tag), "features": feats,
+                     "briefs": briefs})
+    if not all(s["features"] for s in secs if offered[s["id"]]):
+        raise RuntimeError("Claude returned too few stories")
+    top = [[str(t.get("label", "")), str(t.get("text", ""))] for t in out.get("top", []) if isinstance(t, dict)][:5]
+    return secs, str(out.get("headline", "")), str(out.get("lede", "")), top
+
+
+def ai_issue_api(offered, mk):
+    """One Claude API call (ANTHROPIC_API_KEY)."""
     import anthropic  # installed by the workflow only when the key is set
 
-    cands, offered = {}, {}
-    for sid, _, _ in SECTIONS:
-        lst = diverse(pools[sid], CANDIDATES)
-        offered[sid] = lst
-        cands[sid] = [{"ref": i, "source": it["source"], "published": when(it["date"]),
-                       "title": it["title"], "summary": clean(it["summary"], 400)} for i, it in enumerate(lst)]
-    payload = {"candidates": cands,
-               "markets": {"figures": mk.get("figures", []), "bars": mk.get("bars", []), "asof": mk.get("asof")}
-               if mk else None}
     client = anthropic.Anthropic()
     req = dict(
         model=MODEL,
         max_tokens=16000,
         system=SYSTEM,
         output_config={"effort": "medium", "format": {"type": "json_schema", "schema": SCHEMA}},
-        messages=[{"role": "user", "content": json.dumps(payload, ensure_ascii=False)}],
+        messages=[{"role": "user", "content": json.dumps(claude_input(offered, mk), ensure_ascii=False)}],
     )
     try:
         # server-side fallback: if a safety check declines, the API retries on another model
@@ -444,34 +484,82 @@ def ai_issue(pools, mk):
         resp = client.messages.create(**req)
     if resp.stop_reason != "end_turn":
         raise RuntimeError(f"Claude stopped: {resp.stop_reason}")
-    out = json.loads(next(b.text for b in resp.content if b.type == "text"))
-    secs = []
-    for sid, name, tag in SECTIONS:
-        got = next((s for s in out["sections"] if s["id"] == sid), {"items": [], "tagline": tag})
-        used, picks = set(), []
-        for x in got["items"]:
-            r = x.get("ref")
-            if isinstance(r, int) and 0 <= r < len(offered[sid]) and r not in used and x.get("title"):
-                used.add(r)
-                picks.append((offered[sid][r], x))
-        picks = picks[:PER_SECTION]
-        feats = [{"title": x["title"], "key": x["key"] or None, "body": [x["summary"]] if x["summary"] else [],
-                  "src": [[it["source"], it["link"]]]} for it, x in picks[:2]]
-        for f in feats:
-            if not f["key"]:
-                f.pop("key")
-        briefs = [{"title": x["title"], "body": x["summary"], "date": when(it["date"]),
-                   "src": [[it["source"], it["link"]]]} for it, x in picks[2:]]
-        secs.append({"id": sid, "name": name, "tagline": got.get("tagline") or tag,
-                     "features": feats, "briefs": briefs})
-    top = [[t["label"], t["text"]] for t in out.get("top", [])][:5]
-    return secs, out.get("headline", ""), out.get("lede", ""), top
+    return apply_claude(json.loads(next(b.text for b in resp.content if b.type == "text")), offered)
 
 
-def main():
+def plain_parts(pools, mk):
+    secs = plain_issue(pools, mk)
+    firsts = [(s["name"], s["features"][0]["title"]) for s in secs if s["features"]]
+    headline = next((t for n, t in firsts if n == "时政要闻"), firsts[0][1] if firsts else "今日新闻")
+    n_items = sum(len(s["features"]) + len(s["briefs"]) for s in secs)
+    n_src = len({x[0] for s in secs for f in s["features"] + s["briefs"] for x in f["src"]})
+    lede = f"本期从 {n_src} 家媒体和机构的公开新闻源中汇集了 {n_items} 条报道，分四个栏目整理，每条都附原文链接。"
+    top = [[n, t] for n, t in firsts]
+    if mk and mk.get("figures"):
+        f = mk["figures"][0]
+        top.append(["美股", f"{f[0]}收于 {f[1]}，{f[2]}"])
+    return secs, headline, lede, top
+
+
+def write_issue(st, secs, headline, lede, top, mk, how):
+    if mk:
+        fin = next(s for s in secs if s["id"] == "finance")
+        fin["markets"] = mk
+    secs = [s for s in secs if s["features"] or s["briefs"] or s.get("markets")]
+    note = ("本期由程序每天自动汇编：从各媒体公开的新闻源收集报道，再由 Claude 根据标题和摘要写成中文，"
+            "未经人工逐条核对，详情请以原文为准。") if how else \
+           ("本期由程序每天自动汇编，标题和摘要直接取自各媒体公开的新闻源，未经人工编辑，详情请以原文为准。")
+    today = dt.date.fromisoformat(st["today"])
+    start = dt.datetime.fromisoformat(st["start"])
+    issue = {
+        "date": st["today"],
+        "weekday": "星期" + "一二三四五六日"[today.weekday()],
+        "label": "自动更新",
+        "coverage": f"收录纽约时间 {start.month} 月 {start.day} 日 {start:%H:%M} 以后发布的报道",
+        "headline": headline,
+        "lede": lede,
+        "top": top[:5],
+        "note": note,
+        "auto": {"generated_at": st["now"], "claude": how or False},
+        "sections": secs,
+    }
+    path = os.path.join(ROOT, "data", f'{st["today"]}.json')
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(issue, f, ensure_ascii=False, indent=2)
+    log(f"wrote {path} (claude={how or False})")
+
+
+INSTRUCTIONS = """# 今天的任务
+
+{system}
+
+## 输入和输出
+- 读取 `.work/candidates.json`：其中 `candidates` 按栏目列出候选报道（ref、source、published、title、summary），`markets` 是当天行情。
+- 把结果写成一个 JSON 文件 `.work/claude.json`，结构如下（JSON Schema）：
+
+```json
+{schema}
+```
+
+只写这一个文件，不要改仓库里的任何其他文件，也不要做别的事。
+"""
+
+
+def save_state(st, offered, mk):
+    os.makedirs(WORK, exist_ok=True)
+    ser = {sid: [dict(it, date=it["date"].isoformat()) for it in lst] for sid, lst in offered.items()}
+    with open(os.path.join(WORK, "state.json"), "w", encoding="utf-8") as f:
+        json.dump({"st": st, "offered": ser, "markets": mk}, f, ensure_ascii=False)
+    with open(os.path.join(WORK, "candidates.json"), "w", encoding="utf-8") as f:
+        json.dump(claude_input(offered, mk), f, ensure_ascii=False, indent=1)
+    with open(os.path.join(WORK, "instructions.md"), "w", encoding="utf-8") as f:
+        f.write(INSTRUCTIONS.format(system=SYSTEM, schema=json.dumps(SCHEMA, ensure_ascii=False, indent=1)))
+
+
+def collect_main():
     now = dt.datetime.now(dt.timezone.utc)
-    today = now.astimezone(NY).date()
-    start = (now - dt.timedelta(hours=WINDOW_HOURS)).astimezone(NY)
+    st = {"now": now.isoformat(timespec="seconds"), "today": now.astimezone(NY).date().isoformat(),
+          "start": (now - dt.timedelta(hours=WINDOW_HOURS)).astimezone(NY).isoformat()}
     pools = collect(now)
     for s, v in pools.items():
         log(f"pool {s}: {len(v)}")
@@ -482,53 +570,37 @@ def main():
         mk = markets(now)
     except Exception as ex:
         log(f"markets failed: {ex}")
+    offered = offer(pools)
+    save_state(st, offered, mk)
 
-    used_ai = False
-    if os.environ.get("ANTHROPIC_API_KEY"):
+    # The plain issue always comes first, so the site updates even if Claude fails.
+    write_issue(st, *plain_parts(pools, mk), mk, None)
+    if os.environ.get("ANTHROPIC_API_KEY") and not os.environ.get("CLAUDE_CODE_OAUTH_TOKEN"):
         try:
-            secs, headline, lede, top = ai_issue(pools, mk)
-            used_ai = all(s["features"] for s in secs if pools[s["id"]])
-            if not used_ai:
-                raise RuntimeError("Claude returned too few stories")
+            write_issue(st, *ai_issue_api(offered, mk), mk, "api")
         except Exception as ex:
-            log(f"Claude step failed, using feed text instead: {ex}")
-            used_ai = False
-    if not used_ai:
-        secs = plain_issue(pools, mk)
-        firsts = [(s["name"], s["features"][0]["title"]) for s in secs if s["features"]]
-        lead = next((t for n, t in firsts if n == "时政要闻"), firsts[0][1] if firsts else "今日新闻")
-        headline = lead
-        n_items = sum(len(s["features"]) + len(s["briefs"]) for s in secs)
-        n_src = len({x[0] for s in secs for f in s["features"] + s["briefs"] for x in f["src"]})
-        lede = f"本期从 {n_src} 家媒体和机构的公开新闻源中汇集了 {n_items} 条报道，分四个栏目整理，每条都附原文链接。"
-        top = [[n, t] for n, t in firsts]
-        if mk and mk.get("figures"):
-            f = mk["figures"][0]
-            top.append(["美股", f"{f[0]}收于 {f[1]}，{f[2]}"])
-    if mk:
-        fin = next(s for s in secs if s["id"] == "finance")
-        fin["markets"] = mk
-    secs = [s for s in secs if s["features"] or s["briefs"] or s.get("markets")]
+            log(f"Claude API step failed, keeping the feed text: {ex}")
 
-    note = ("本期由程序每天自动汇编：从各媒体公开的新闻源收集报道，再由 Claude 根据标题和摘要写成中文，"
-            "未经人工逐条核对，详情请以原文为准。") if used_ai else \
-           ("本期由程序每天自动汇编，标题和摘要直接取自各媒体公开的新闻源，未经人工编辑，详情请以原文为准。")
-    issue = {
-        "date": today.isoformat(),
-        "weekday": "星期" + "一二三四五六日"[today.weekday()],
-        "label": "自动更新",
-        "coverage": f"收录纽约时间 {start.month} 月 {start.day} 日 {start:%H:%M} 以后发布的报道",
-        "headline": headline,
-        "lede": lede,
-        "top": top[:5],
-        "note": note,
-        "auto": {"generated_at": now.isoformat(timespec="seconds"), "claude": used_ai},
-        "sections": secs,
-    }
-    path = os.path.join(ROOT, "data", f"{today.isoformat()}.json")
-    with open(path, "w", encoding="utf-8") as f:
-        json.dump(issue, f, ensure_ascii=False, indent=2)
-    log(f"wrote {path} (claude={used_ai})")
+
+def apply_main(path):
+    """Use the file Claude Code wrote in the workflow (subscription token)."""
+    try:
+        with open(os.path.join(WORK, "state.json"), encoding="utf-8") as f:
+            state = json.load(f)
+        offered = {sid: [dict(it, date=dt.datetime.fromisoformat(it["date"])) for it in lst]
+                   for sid, lst in state["offered"].items()}
+        with open(path, encoding="utf-8") as f:
+            out = json.load(f)
+        write_issue(state["st"], *apply_claude(out, offered), state["markets"], "subscription")
+    except Exception as ex:
+        log(f"could not use Claude's output, keeping the feed text: {ex}")
+
+
+def main():
+    if len(sys.argv) == 3 and sys.argv[1] == "apply":
+        apply_main(sys.argv[2])
+    else:
+        collect_main()
 
 
 if __name__ == "__main__":
