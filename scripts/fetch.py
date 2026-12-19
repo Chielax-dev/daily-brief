@@ -210,6 +210,8 @@ def good_image(url, credit=""):
         return None
     if re.search(r"logo|favicon|sprite|placeholder|default[-_]?(image|img|og)|blank\.gif|pixel\.|1x1", url, re.I):
         return None
+    # BBC feeds link 240px thumbnails; the same picture exists at 800px
+    url = re.sub(r"(ichef\.bbci\.co\.uk/(?:ace|news)/(?:standard|ws))/\d+/", r"\1/800/", url)
     return url
 
 
