@@ -2,8 +2,8 @@
   "date": "2026-12-19",
   "weekday": "星期六",
   "label": "自动更新",
-  "coverage": "收录纽约时间 12 月 17 日 23:34 以后发布的报道",
-  "headline": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
+  "coverage": "收录纽约时间 12 月 17 日 23:46 以后发布的报道",
+  "headline": "特朗普称2027将与金正恩会晤 警告削减驻韩美军",
   "lede": "本期从 12 家媒体和机构的公开新闻源中汇集了 31 条报道，分四个栏目整理，每条都附原文链接。",
   "top": [
     [
@@ -16,7 +16,7 @@
     ],
     [
       "时政要闻",
-      "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords"
+      "特朗普称2027将与金正恩会晤 警告削减驻韩美军"
     ],
     [
       "财经市场",
@@ -29,7 +29,7 @@
   ],
   "note": "本期由程序每天自动汇编，标题和摘要直接取自各媒体公开的新闻源，未经人工编辑，详情请以原文为准。",
   "auto": {
-    "generated_at": "2026-12-19T10:34:12+00:00",
+    "generated_at": "2026-12-19T10:46:15+00:00",
     "claude": false
   },
   "sections": [
@@ -226,10 +226,35 @@
       "tagline": "国际和各国政治的重要新闻。",
       "features": [
         {
-          "title": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
+          "title": "特朗普称2027将与金正恩会晤 警告削减驻韩美军",
           "body": [
-            "Yvette Cooper says prime minister has talked about need to debate ‘reasonable points’ raised by palace and build consensus • Can the House of Lords be abolished? Andy Burnham “welcomes” Buckingham Palace’s comments about his plans to abolish the House of Lords…"
+            "美国总统特朗普12月18日表示，预计明年会和朝鲜领导人金正恩会晤；同时，他还警告正在美国访问的韩国总统李在明，要求缩小贸易逆差，并声称美军可能会撤出韩国。"
           ],
+          "src": [
+            [
+              "德国之声中文",
+              "https://www.dw.com/zh/特朗普称2027将与金正恩会晤-警告削减驻韩美军/a-80265834?maca=chi-rss-chi-all-1127-rdf"
+            ]
+          ]
+        },
+        {
+          "title": "特朗普称台湾芯片“中国制造” 台湾外交部：错误论述",
+          "body": [
+            "美国总统特朗普谈及芯片出口管制时，称台湾生产的先进芯片“是在中国制造的”。台湾外交部周六驳斥这是错误论述，强调“台湾制造”就是“台湾制造”。美方官员表示，美国芯片出口政策和对台政策都没有改变。"
+          ],
+          "src": [
+            [
+              "德国之声中文",
+              "https://www.dw.com/zh/特朗普称台湾芯片-中国制造-台湾外交部：错误论述/a-80265754?maca=chi-rss-chi-all-1127-rdf"
+            ]
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
+          "body": "Yvette Cooper says prime minister has talked about need to debate ‘reasonable points’ raised by palace and build consensus • Can the House o…",
+          "date": "12/19 05:12",
           "src": [
             [
               "卫报",
@@ -239,18 +264,15 @@
         },
         {
           "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-          "body": [
-            "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs."
-          ],
+          "body": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
+          "date": "12/19 03:55",
           "src": [
             [
               "半岛电视台",
               "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss"
             ]
           ]
-        }
-      ],
-      "briefs": [
+        },
         {
           "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
           "body": "Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million.",
@@ -292,28 +314,6 @@
             [
               "卫报",
               "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato"
-            ]
-          ]
-        },
-        {
-          "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-          "body": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next ye…",
-          "date": "12/18 20:17",
-          "src": [
-            [
-              "卫报",
-              "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
-            ]
-          ]
-        },
-        {
-          "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
-          "body": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urgi…",
-          "date": "12/18 18:51",
-          "src": [
-            [
-              "NPR",
-              "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm"
             ]
           ]
         }
