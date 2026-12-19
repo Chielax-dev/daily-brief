@@ -231,7 +231,7 @@ def markets(m, lang):
     mx = max([abs(float(b["pct"])) for b in bars] + [0.01])
     rows = "".join(
         f'<div class="row"><span>{e(L(b["name"], lang))}<small>{e(L(b.get("when"), lang))}</small></span>'
-        f'<div class="bar"><i class="{"up" if b["pct"] >= 0 else "dn"}" style="width:{abs(b["pct"]) / mx * 100:.1f}%"></i></div>'
+        f'<div class="bt"><i class="{"up" if b["pct"] >= 0 else "dn"}" style="width:{abs(b["pct"]) / mx * 100:.1f}%"></i></div>'
         f'<b class="{"up" if b["pct"] >= 0 else "dn"}">{b["pct"]:+.2f}%</b></div>' for b in bars)
     src = m.get("src") or {}
     srch = (f'<p class="src">{e(T[lang]["data"])}: <a href="{url(src.get("url"))}" target="_blank" rel="noopener">'
@@ -359,8 +359,8 @@ background:radial-gradient(120% 90% at 100% 0%,color-mix(in srgb,var(--c) 55%,#f
 .bars h3{margin:0 0 4px;font-size:15px}
 .row{display:grid;grid-template-columns:9em minmax(0,1fr) 4.6em;gap:10px;align-items:center;margin:6px 0;font-size:13.5px}
 .row small{display:block;font-size:11px;color:var(--mut);line-height:1.2}
-.bar{height:12px;background:var(--soft);border-radius:3px;overflow:hidden}
-.bar i{display:block;height:100%;background:currentColor}
+.bt{height:12px;background:var(--soft);border-radius:3px;overflow:hidden}
+.bt i{display:block;height:100%;background:currentColor}
 .row b{text-align:right;font-variant-numeric:tabular-nums}
 .src{font-size:12.5px;color:var(--mut);margin:0}
 .src a{text-decoration:underline;text-underline-offset:2px}
