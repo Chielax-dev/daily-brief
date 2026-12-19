@@ -414,7 +414,8 @@ SYSTEM = """你是一份中文每日新闻早报的编辑。用户会给你今�
 - 其余是简讯：title 为中文标题，summary 写 1 句，key 留空字符串。
 - tagline：一句话概括该栏今天的主线。
 - headline：一句话的全期头条（30 字以内）；lede：2 句导语；top：5 条“今日要点”，label 为 2 到 6 字的短标签，text 一句话。这些都只能取自你选中的报道和市场数据。
-- 涉及“据报道”“据称”的内容照原样保留这种说法。"""
+- 涉及“据报道”“据称”的内容照原样保留这种说法。
+- 所有文字都是纯文本，不要用 Markdown（不要加 ** 或 # 等符号），页面会自动加粗要点。"""
 
 
 WORK = os.path.join(ROOT, ".work")
@@ -434,6 +435,12 @@ def claude_input(offered, mk):
             if mk else None}
 
 
+def plain_text(v):
+    """Claude sometimes adds Markdown; the page escapes text, so strip it."""
+    v = re.sub(r"\*\*|__|`", "", str(v or ""))
+    return re.sub(r"^\s*[#>*-]+\s*", "", v).strip()
+
+
 def apply_claude(out, offered):
     """Turn Claude's JSON into sections. Links and dates always come from the feeds, never from Claude."""
     secs = []
@@ -447,7 +454,7 @@ def apply_claude(out, offered):
             r = x.get("ref")
             if isinstance(r, int) and 0 <= r < len(offered[sid]) and r not in used and str(x.get("title", "")).strip():
                 used.add(r)
-                picks.append((offered[sid][r], {k: str(x.get(k, "")).strip() for k in ("title", "summary", "key")}))
+                picks.append((offered[sid][r], {k: plain_text(x.get(k, "")) for k in ("title", "summary", "key")}))
         picks = picks[:PER_SECTION]
         feats = []
         for it, x in picks[:2]:
@@ -457,12 +464,12 @@ def apply_claude(out, offered):
             feats.append(f)
         briefs = [{"title": x["title"], "body": x["summary"], "date": when(it["date"]),
                    "src": [[it["source"], it["link"]]]} for it, x in picks[2:]]
-        secs.append({"id": sid, "name": name, "tagline": str(got.get("tagline") or tag), "features": feats,
+        secs.append({"id": sid, "name": name, "tagline": plain_text(got.get("tagline")) or tag, "features": feats,
                      "briefs": briefs})
     if not all(s["features"] for s in secs if offered[s["id"]]):
         raise RuntimeError("Claude returned too few stories")
-    top = [[str(t.get("label", "")), str(t.get("text", ""))] for t in out.get("top", []) if isinstance(t, dict)][:5]
-    return secs, str(out.get("headline", "")), str(out.get("lede", "")), top
+    top = [[plain_text(t.get("label")), plain_text(t.get("text"))] for t in out.get("top", []) if isinstance(t, dict)][:5]
+    return secs, plain_text(out.get("headline")), plain_text(out.get("lede")), top
 
 
 def ai_issue_api(offered, mk):
