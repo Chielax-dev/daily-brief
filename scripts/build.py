@@ -104,8 +104,10 @@ def picture(it, sid, lang, cls=""):
     if img.get("src"):
         pic = (f'<img src="{url(img["src"])}" alt="" loading="lazy" decoding="async" '
                f'referrerpolicy="no-referrer" data-f>')
-    credit = img.get("credit") or it.get("source", "")
-    cap = f'<span class="cr">{e(T[lang]["img"])}: {e(credit)}</span>' if img.get("src") else ""
+    # the caption names the publisher in the page's language; the photographer credit stays in the tooltip
+    tip = f' title="{e(img["credit"])}"' if img.get("credit") else ""
+    cap = (f'<span class="cr"{tip}>{e(T[lang]["img"])}{"：" if lang == "zh" else ": "}{e(it.get("source", ""))}</span>'
+           if img.get("src") else "")
     return (f'<a class="pic {cls}" href="{url(it.get("link"))}" target="_blank" rel="noopener" tabindex="-1">'
             f'{cover}{pic}{cap}</a>')
 
