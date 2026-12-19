@@ -1,0 +1,678 @@
+{
+  "date": "2026-12-19",
+  "weekday": "星期六",
+  "label": "自动更新",
+  "coverage": "收录纽约时间 12 月 17 日 23:32 以后发布的报道",
+  "headline": "Powerful floods leave 11 dead and more missing in Ecuador",
+  "lede": "本期从 19 家媒体和机构的公开新闻源中汇集了 32 条报道，分四个栏目整理，每条都附原文链接。",
+  "top": [
+    [
+      "AI 动态",
+      "米哈游高明静谈 AI 创作：始终是辅助工具，无法取代人的灵感与判断"
+    ],
+    [
+      "大模型公司",
+      "月之暗面首款 Flash 级模型：Kimi K3.2 Flash 曝光，保留百万上下文"
+    ],
+    [
+      "时政要闻",
+      "Powerful floods leave 11 dead and more missing in Ecuador"
+    ],
+    [
+      "财经市场",
+      "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI"
+    ],
+    [
+      "美股",
+      "标普 500收于 7,301.33，+1.46%"
+    ]
+  ],
+  "note": "本期由程序每天自动汇编，标题和摘要直接取自各媒体公开的新闻源，未经人工编辑，详情请以原文为准。",
+  "auto": {
+    "generated_at": "2026-12-19T10:32:08+00:00",
+    "claude": false
+  },
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI 动态",
+      "tagline": "AI 产品、研究和产业的新进展。",
+      "features": [
+        {
+          "title": "米哈游高明静谈 AI 创作：始终是辅助工具，无法取代人的灵感与判断",
+          "body": [
+            "IT之家 12 月 19 日消息，据扬子晚报，12 月 17 日，2026 年度游戏行业精选案例成果交流会在上海市西岸国际会展中心举行。 本次游戏论坛上，AI 一词出现的频率很高，谈及 AI 技术在游戏研发中的应用变化，米哈游公共事务总监高明静表示，前些年 AI 更多停留在概念层面与单点工具属性，如今已经深度融入内容生产的全流程管线。 高明静介绍，米哈游始终以积极拥抱、审慎把关的态度应用 AI 技术， 目前 AI 已覆盖研发管线的多个环节 ，帮助团队从重复性工作中释放精力，聚焦更核心的创意创作。"
+          ],
+          "src": [
+            [
+              "IT之家",
+              "https://www.ithome.com/1/044/548.htm"
+            ]
+          ]
+        },
+        {
+          "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+          "body": [
+            "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
+          ],
+          "src": [
+            [
+              "TechCrunch",
+              "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+            ]
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+          "body": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particul…",
+          "date": "12/18 17:37",
+          "src": [
+            [
+              "The Verge",
+              "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+            ]
+          ]
+        },
+        {
+          "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+          "body": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+          "date": "12/18 12:59",
+          "src": [
+            [
+              "Ars Technica",
+              "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/"
+            ]
+          ]
+        },
+        {
+          "title": "马斯克再谈中国市场：最大且最具挑战性，对中国怀有极大的敬意",
+          "body": "IT之家 12 月 19 日消息，特斯拉 CEO 埃隆・马斯克今日在 X 上谈及中国市场时表示，中国是世界上最大、最具挑战性的市场，并称自己对中国怀有极大的敬意。 IT之家注意到，此次互动源于一位网友发布的帖子。",
+          "date": "12/19 04:44",
+          "src": [
+            [
+              "IT之家",
+              "https://www.ithome.com/1/044/544.htm"
+            ]
+          ]
+        },
+        {
+          "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+          "body": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+          "date": "12/18 17:19",
+          "src": [
+            [
+              "TechCrunch",
+              "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+            ]
+          ]
+        },
+        {
+          "title": "韩国公布 AI for All 上线三天数据：日均用户 203.3 万，三家企业瓜分 1700 亿韩元 GPU 补贴",
+          "body": "IT之家 12 月 19 日消息，据首尔经济日报报道，韩国科学技术信息通信部 12 月 19 日表示，政府联合 SK 电讯、KT、Kakao 牵头三大财团共建的公共 AI 服务“AI for All”（“全民 AI”），自 12 月 15 日正式上线后三天内累计下载 120 万次…",
+          "date": "12/19 04:21",
+          "src": [
+            [
+              "IT之家",
+              "https://www.ithome.com/1/044/536.htm"
+            ]
+          ]
+        },
+        {
+          "title": "高通宣布完成收购自动驾驶技术公司 aiMotive，扩充 Snapdragon Ride 技术组合",
+          "body": "IT之家 12 月 19 日消息，高通于 12 月 15 日宣布，已完成对自动驾驶技术公司 aiMotive 的收购。此次交易将进一步扩充高通 Snapdragon Ride 高级驾驶辅助系统（ADAS）及自动驾驶技术组合，整合自动驾驶软件、仿真、数据处理和人工智能等技术能力。",
+          "date": "12/19 03:40",
+          "src": [
+            [
+              "IT之家",
+              "https://www.ithome.com/1/044/529.htm"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "labs",
+      "name": "大模型公司",
+      "tagline": "OpenAI、Anthropic、Google、Meta、DeepSeek 等模型公司的动向。",
+      "features": [
+        {
+          "title": "月之暗面首款 Flash 级模型：Kimi K3.2 Flash 曝光，保留百万上下文",
+          "body": [
+            "IT之家 12 月 19 日消息，X 平台博主 @lyraxana 爆料称，Kimi K3.2 Flash 已经部署，目前正由早期测试者进行测试。 据悉，这是月之暗面推出的首款 Flash 级模型，在保留 1M 完整上下文窗口的同时，具备了视觉、视频处理及推理能力。 博主此前还表示，Kimi K3.2 在内部完成了最后一个关键节点，预计于本月发布。 IT之家注意到，晚点 LatePost 此前爆料， 月之暗面近期将发布首款 Flash 模型 ， 这款 Flash 模型将能用国产芯片推理 。"
+          ],
+          "src": [
+            [
+              "IT之家",
+              "https://www.ithome.com/1/044/543.htm"
+            ]
+          ]
+        },
+        {
+          "title": "ChatGPT’s Skydive voice control is now on Windows",
+          "body": [
+            "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today."
+          ],
+          "src": [
+            [
+              "The Verge",
+              "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+            ]
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+          "body": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+          "date": "12/18 16:59",
+          "src": [
+            [
+              "Ars Technica",
+              "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
+            ]
+          ]
+        },
+        {
+          "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+          "body": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions…",
+          "date": "12/18 15:48",
+          "src": [
+            [
+              "TechCrunch",
+              "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+            ]
+          ]
+        },
+        {
+          "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "body": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+          "date": "12/18 11:00",
+          "src": [
+            [
+              "Google",
+              "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+            ]
+          ]
+        },
+        {
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "body": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can…",
+          "date": "12/18 06:30",
+          "src": [
+            [
+              "OpenAI",
+              "https://openai.com/index/human-oversight-of-ai-research"
+            ]
+          ]
+        },
+        {
+          "title": "The shocking methane math of the data center boom",
+          "body": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially b…",
+          "date": "12/18 05:00",
+          "src": [
+            [
+              "MIT Technology Review",
+              "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
+            ]
+          ]
+        },
+        {
+          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "body": "",
+          "date": "12/18 00:00",
+          "src": [
+            [
+              "Hugging Face",
+              "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "时政要闻",
+      "tagline": "国际和各国政治的重要新闻。",
+      "features": [
+        {
+          "title": "Powerful floods leave 11 dead and more missing in Ecuador",
+          "body": [
+            "Intense flooding in western Ecuadoran towns of San Vicente and Manta is linked to El Nino storms."
+          ],
+          "src": [
+            [
+              "半岛电视台",
+              "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss"
+            ]
+          ]
+        },
+        {
+          "title": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
+          "body": [
+            "Yvette Cooper says prime minister has talked about need to debate ‘reasonable points’ raised by palace and build consensus • Can the House of Lords be abolished? Andy Burnham “welcomes” Buckingham Palace’s comments about his plans to abolish the House of Lords…"
+          ],
+          "src": [
+            [
+              "卫报",
+              "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords"
+            ]
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "梁傑財紐約舉殯，數百人出席悼念",
+          "body": "「我們今天站在這裏，不是因為仇恨，而是因為愛。」梁傑財的表弟向出席追悼會的民眾說。在場人士包括移民，以及許多與梁傑財素未謀面的人。",
+          "date": "12/19 04:25",
+          "src": [
+            [
+              "BBC 中文",
+              "https://www.bbc.com/zhongwen/articles/cq62p2533lw4o/trad?at_medium=RSS&at_campaign=rss"
+            ]
+          ]
+        },
+        {
+          "title": "Chinese premiere of Dune: Part Three cancelled",
+          "body": "Cinemas in several Chinese cities have also pulled advance screenings.",
+          "date": "12/19 03:04",
+          "src": [
+            [
+              "BBC",
+              "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
+            ]
+          ]
+        },
+        {
+          "title": "为什么这位经济学家表示德国应向东南欧学习？",
+          "body": "保加利亚裔德国经济学家克列夫认为，在应对危机的问题上，长期养尊处优的德国人应当学习东欧人接受新生事物的意愿和韧性。",
+          "date": "12/19 02:40",
+          "src": [
+            [
+              "德国之声中文",
+              "https://www.dw.com/zh/为什么这位经济学家表示德国应向东南欧学习？/a-80262815?maca=chi-rss-chi-all-1127-rdf"
+            ]
+          ]
+        },
+        {
+          "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
+          "body": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urgi…",
+          "date": "12/18 18:51",
+          "src": [
+            [
+              "NPR",
+              "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm"
+            ]
+          ]
+        },
+        {
+          "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
+          "body": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct wi…",
+          "date": "12/18 18:47",
+          "src": [
+            [
+              "NPR 政治",
+              "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash"
+            ]
+          ]
+        },
+        {
+          "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+          "body": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
+          "date": "12/19 03:55",
+          "src": [
+            [
+              "半岛电视台",
+              "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "财经市场",
+      "tagline": "市场行情、公司和宏观经济。",
+      "features": [
+        {
+          "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+          "body": [
+            "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform."
+          ],
+          "src": [
+            [
+              "CNBC",
+              "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
+            ]
+          ]
+        },
+        {
+          "title": "Late Christmas shopping surge 'essential' says retail association",
+          "body": [
+            "The Scottish Retail Consortium says trading has been hit by the cost of living crisis."
+          ],
+          "src": [
+            [
+              "BBC 商业",
+              "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss"
+            ]
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+          "body": "“I cannot get my head around spending.”",
+          "date": "12/18 19:15",
+          "src": [
+            [
+              "MarketWatch",
+              "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories"
+            ]
+          ]
+        },
+        {
+          "title": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
+          "body": "The chair of Zohran Mamdani’s economic board speaks on what the next two years could hold as demands for corporate accountability sweep the…",
+          "date": "12/18 06:00",
+          "src": [
+            [
+              "卫报商业",
+              "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections"
+            ]
+          ]
+        },
+        {
+          "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+          "body": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
+          "date": "12/19 01:00",
+          "src": [
+            [
+              "CNBC",
+              "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html"
+            ]
+          ]
+        },
+        {
+          "title": "Is it still affordable to study in Bristol?",
+          "body": "Students explain how they cope with life one of the UK's least affordable places to rent.",
+          "date": "12/19 02:20",
+          "src": [
+            [
+              "BBC 商业",
+              "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss"
+            ]
+          ]
+        },
+        {
+          "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+          "body": "“He’s promised to pay me back in full by the end of March.”",
+          "date": "12/18 18:45",
+          "src": [
+            [
+              "MarketWatch",
+              "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories"
+            ]
+          ]
+        },
+        {
+          "title": "Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free",
+          "body": "Undercover investigation reveals gruelling 12-hour shifts at warehouses in Midlands run by Shein and TikTok supplier Super Smart Service ‘It…",
+          "date": "12/18 01:00",
+          "src": [
+            [
+              "卫报商业",
+              "https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work"
+            ]
+          ]
+        }
+      ],
+      "markets": {
+        "asof": "美股为 12 月 18 日收盘；其他市场为各自最近一个交易日",
+        "figures": [
+          [
+            "标普 500",
+            "7,301.33",
+            "+1.46%"
+          ],
+          [
+            "道琼斯",
+            "49,574.63",
+            "+1.23%"
+          ],
+          [
+            "纳斯达克",
+            "24,888.18",
+            "+1.92%"
+          ],
+          [
+            "10 年期美债",
+            "4.98%",
+            "+1 基点"
+          ],
+          [
+            "黄金",
+            "3,677.90",
+            "-1.52%"
+          ],
+          [
+            "WTI 原油",
+            "81.25",
+            "-0.32%"
+          ],
+          [
+            "比特币",
+            "45,703",
+            "+2.08%"
+          ],
+          [
+            "美元兑日元",
+            "161.50",
+            "-0.40%"
+          ]
+        ],
+        "bars": [
+          [
+            "标普 500",
+            1.46,
+            "12 月 18 日收盘"
+          ],
+          [
+            "纳斯达克",
+            1.92,
+            "12 月 18 日收盘"
+          ],
+          [
+            "道琼斯",
+            1.23,
+            "12 月 18 日收盘"
+          ],
+          [
+            "罗素 2000",
+            0.72,
+            "12 月 18 日收盘"
+          ],
+          [
+            "欧洲斯托克 50",
+            1.15,
+            "12 月 18 日收盘"
+          ],
+          [
+            "日经 225",
+            1.2,
+            "12 月 18 日收盘"
+          ],
+          [
+            "恒生指数",
+            0.61,
+            "12 月 18 日收盘"
+          ],
+          [
+            "上证指数",
+            0.1,
+            "12 月 18 日收盘"
+          ]
+        ],
+        "src": [
+          [
+            "雅虎财经行情数据",
+            "https://finance.yahoo.com/markets/"
+          ]
+        ],
+        "kline": {
+          "title": "标普 500 指数日 K 线（近 20 个交易日）",
+          "ohlc": [
+            [
+              "2026-11-20",
+              7150.39,
+              7198.67,
+              6882.66,
+              6910.39
+            ],
+            [
+              "2026-11-23",
+              7227.41,
+              7295.6,
+              7152.66,
+              7237.17
+            ],
+            [
+              "2026-11-24",
+              7172.33,
+              7223.95,
+              7138.93,
+              7201.09
+            ],
+            [
+              "2026-11-25",
+              7060.33,
+              7199.31,
+              6970.11,
+              7182.78
+            ],
+            [
+              "2026-11-27",
+              7262.61,
+              7304.1,
+              7211.46,
+              7297.49
+            ],
+            [
+              "2026-11-30",
+              7328.27,
+              7372.7,
+              7304.94,
+              7344.73
+            ],
+            [
+              "2026-12-01",
+              7368.47,
+              7417.36,
+              7350.23,
+              7404.2
+            ],
+            [
+              "2026-12-02",
+              7390.68,
+              7427.36,
+              7381.75,
+              7401.26
+            ],
+            [
+              "2026-12-03",
+              7356.76,
+              7421.78,
+              7345.47,
+              7405.98
+            ],
+            [
+              "2026-12-04",
+              7351.69,
+              7372.14,
+              7269.2,
+              7297.07
+            ],
+            [
+              "2026-12-07",
+              7259.1,
+              7265.63,
+              7200.67,
+              7222.54
+            ],
+            [
+              "2026-12-08",
+              7235.29,
+              7270.1,
+              7204.89,
+              7257.08
+            ],
+            [
+              "2026-12-09",
+              7239.39,
+              7287.51,
+              7157.31,
+              7258.07
+            ],
+            [
+              "2026-12-10",
+              7206.08,
+              7266.13,
+              7038.67,
+              7046.57
+            ],
+            [
+              "2026-12-11",
+              7035.73,
+              7124.74,
+              7029.13,
+              7066.17
+            ],
+            [
+              "2026-12-14",
+              7081.46,
+              7126.6,
+              6983.69,
+              6984.58
+            ],
+            [
+              "2026-12-15",
+              7019.08,
+              7025.14,
+              6893.32,
+              6893.46
+            ],
+            [
+              "2026-12-16",
+              6929.51,
+              6993.77,
+              6885.91,
+              6974.08
+            ],
+            [
+              "2026-12-17",
+              7055.47,
+              7198.5,
+              7055.47,
+              7196.6
+            ],
+            [
+              "2026-12-18",
+              7199.26,
+              7317.13,
+              7181.06,
+              7301.33
+            ]
+          ],
+          "note": "红色为收涨，绿色为收跌。数据每天自动更新。",
+          "src": [
+            [
+              "雅虎财经标普 500 行情",
+              "https://finance.yahoo.com/quote/%5EGSPC/history/"
+            ]
+          ]
+        }
+      }
+    }
+  ]
+}
