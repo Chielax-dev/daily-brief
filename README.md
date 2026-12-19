@@ -1,8 +1,9 @@
 # 每日早报
 
-每天早上自动更新的中文新闻早报，分四个栏目：**AI 动态**、**大模型公司**、**时政要闻**、**财经市场**。顶部有栏目导航和今日要点；每条重点报道先给一句加粗要点，再展开；财经栏有标普 500 日 K 线图和主要市场数据；每条新闻都附原文链接。
+每天早上自动更新的中英文双语资讯站，分六块：**头条**、**AI 与科技**、**商业与市场**、**国际**、**中国**、**科学与健康**。每条资讯配图并附原文链接；财经栏有主要市场数据和标普 500 日 K 线图。
 
-- 最新一期：https://chielax-dev.github.io/daily-brief/
+- 中文版：https://chielax-dev.github.io/daily-brief/
+- English edition: https://chielax-dev.github.io/daily-brief/en/
 - 往期目录：https://chielax-dev.github.io/daily-brief/archive.html
 
 ## 目录结构
@@ -13,7 +14,8 @@
 | `scripts/fetch.py` | 抓取新闻源和行情数据，写出当天的 `data/YYYY-MM-DD.json` |
 | `scripts/build.py` | 生成网页的脚本，只用 Python 标准库 |
 | `data/YYYY-MM-DD.json` | 每期的内容数据 |
-| `index.html`、`briefs/`、`archive.html` | 生成的网页 |
+| `index.html`、`briefs/`、`archive.html` | 中文版网页（生成） |
+| `en/` | 英文版网页（生成） |
 
 自动更新的做法见 [docs/ROUTINE.md](docs/ROUTINE.md)。手动生成一期：
 

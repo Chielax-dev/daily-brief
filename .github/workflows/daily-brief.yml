@@ -54,7 +54,7 @@ jobs:
             读取 .work/instructions.md，严格按其中的要求完成任务：根据 .work/candidates.json 写出 .work/claude.json。
             只写 .work/claude.json 这一个文件。
           claude_args: |
-            --max-turns 8
+            --max-turns 12
             --allowedTools Read,Write
 
       - name: Use Claude's text
@@ -74,7 +74,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data briefs index.html archive.html
+          git add data briefs en index.html archive.html
           if git diff --cached --quiet; then
             echo "Nothing changed."
             exit 0
