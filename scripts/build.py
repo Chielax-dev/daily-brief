@@ -66,15 +66,17 @@ def feature(f):
     body = "".join(f"<p>{e(p)}</p>" for p in f.get("body", []))
     key = f'<p class="key"><span>要点</span>{e(f["key"])}</p>' if f.get("key") else ""
     first = f.get("src", [[None, None]])[0][1]
-    return (f'<article class="feat"><div class="txt"><h3>{e(f["title"])}</h3>{key}<div class="body">{body}</div>'
-            f'{sources(f.get("src"))}</div>{figure(f.get("img"), "cover", first)}</article>')
+    fig = figure(f.get("img"), "cover", first)
+    return (f'<article class="feat{"" if fig else " nofig"}"><div class="txt"><h3>{e(f["title"])}</h3>{key}'
+            f'<div class="body">{body}</div>{sources(f.get("src"))}</div>{fig}</article>')
 
 
 def brief(b):
     date = f'<span class="date">{e(b["date"])}</span>' if b.get("date") else ""
     thumb = figure(b.get("img"), "thumb", b.get("src", [[None, None]])[0][1]) if b.get("img") else ""
+    body = f'<p>{e(b["body"])}</p>' if b.get("body") else ""
     return (f'<li class="{"has" if thumb else ""}">{thumb}<div><h4>{e(b["title"])}{date}</h4>'
-            f'<p>{e(b.get("body", ""))}</p>{sources(b.get("src"))}</div></li>')
+            f'{body}{sources(b.get("src"))}</div></li>')
 
 
 def fmt(v):
@@ -217,6 +219,7 @@ h1{font-size:clamp(28px,4.4vw,44px);line-height:1.2;margin:0 0 14px;font-weight:
 .feats{display:grid;gap:clamp(22px,3vw,34px)}
 .feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.62fr);gap:clamp(16px,3vw,32px);align-items:start}
 @media(max-width:760px){.feat{grid-template-columns:minmax(0,1fr)}.feat figure{order:-1}}
+.feat.nofig{grid-template-columns:minmax(0,1fr)}
 .feat h3{font-size:clamp(19px,2.2vw,22px);line-height:1.4;margin:0 0 10px}
 .key{margin:0 0 12px;font-weight:700;font-size:16.5px;line-height:1.6}
 .key span{display:inline-block;font-size:12.5px;font-weight:700;color:var(--bg);background:var(--acc);border-radius:4px;padding:0 6px;margin-right:8px;line-height:1.7;vertical-align:1px}
@@ -359,8 +362,8 @@ def issue_html(d, root, counter=True):
 <section class="w keys" aria-label="今日要点"><div><h2>今日要点</h2><ol>{top}</ol></div></section>
 <main class="w">{"".join(section(s, i + 1) for i, s in enumerate(secs))}</main>
 <footer><div class="w">
-<p>{e(d.get("coverage", ""))}。每条内容都来自所附原文，部分条目引用的是新闻汇总页面，标明“据报道”“据称”的内容尚未得到官方确认。</p>
-<p>照片只用允许转载的图片（如维基共享资源），并注明作者和许可；没有可转载照片的新闻配数据图卡。图卡和 K 线图的数字都来自所附来源。访问统计由第三方服务“不蒜子”提供。</p>
+<p>{e(d.get("coverage", ""))}。{e(d["note"]) if d.get("note") else "每条内容都来自所附原文，部分条目引用的是新闻汇总页面，标明“据报道”“据称”的内容尚未得到官方确认。"}</p>
+<p>{"本站每天早上自动更新。不转载新闻正文和新闻社照片；K 线图和行情数字来自所注明的公开行情数据。" if d.get("auto") else "照片只用允许转载的图片（如维基共享资源），并注明作者和许可；没有可转载照片的新闻配数据图卡。图卡和 K 线图的数字都来自所附来源。"}访问统计由第三方服务“不蒜子”提供。</p>
 <p><a href="{root}archive.html">查看往期早报</a></p>
 </div></footer>"""
     return page(f'{SITE_NAME} · {cn_date(d["date"])}', body, DESC, counter)
