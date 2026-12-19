@@ -2,9 +2,9 @@
   "date": "2026-12-19",
   "weekday": "星期六",
   "label": "自动更新",
-  "coverage": "收录纽约时间 12 月 17 日 23:32 以后发布的报道",
-  "headline": "Powerful floods leave 11 dead and more missing in Ecuador",
-  "lede": "本期从 19 家媒体和机构的公开新闻源中汇集了 32 条报道，分四个栏目整理，每条都附原文链接。",
+  "coverage": "收录纽约时间 12 月 17 日 23:34 以后发布的报道",
+  "headline": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
+  "lede": "本期从 12 家媒体和机构的公开新闻源中汇集了 31 条报道，分四个栏目整理，每条都附原文链接。",
   "top": [
     [
       "AI 动态",
@@ -16,11 +16,11 @@
     ],
     [
       "时政要闻",
-      "Powerful floods leave 11 dead and more missing in Ecuador"
+      "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords"
     ],
     [
       "财经市场",
-      "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI"
+      "Anthropic soars 12% to close above $2 trillion market cap for the first time"
     ],
     [
       "美股",
@@ -29,7 +29,7 @@
   ],
   "note": "本期由程序每天自动汇编，标题和摘要直接取自各媒体公开的新闻源，未经人工编辑，详情请以原文为准。",
   "auto": {
-    "generated_at": "2026-12-19T10:32:08+00:00",
+    "generated_at": "2026-12-19T10:34:12+00:00",
     "claude": false
   },
   "sections": [
@@ -51,19 +51,52 @@
           ]
         },
         {
-          "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+          "title": "韩国公布 AI for All 上线三天数据：日均用户 203.3 万，三家企业瓜分 1700 亿韩元 GPU 补贴",
           "body": [
-            "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
+            "IT之家 12 月 19 日消息，据首尔经济日报报道，韩国科学技术信息通信部 12 月 19 日表示，政府联合 SK 电讯、KT、Kakao 牵头三大财团共建的公共 AI 服务“AI for All”（“全民 AI”），自 12 月 15 日正式上线后三天内累计下载 120 万次， 日均用户 203.3 万人 ，活跃用户 63.1 万人。 报道称，作为该服务的特色公共功能，日均证书签发量为 15,032 份，KTX 车票预订量为 2,659 笔。"
           ],
+          "src": [
+            [
+              "IT之家",
+              "https://www.ithome.com/1/044/536.htm"
+            ]
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "高通宣布完成收购自动驾驶技术公司 aiMotive，扩充 Snapdragon Ride 技术组合",
+          "body": "IT之家 12 月 19 日消息，高通于 12 月 15 日宣布，已完成对自动驾驶技术公司 aiMotive 的收购。此次交易将进一步扩充高通 Snapdragon Ride 高级驾驶辅助系统（ADAS）及自动驾驶技术组合，整合自动驾驶软件、仿真、数据处理和人工智能等技术能力。",
+          "date": "12/19 03:40",
+          "src": [
+            [
+              "IT之家",
+              "https://www.ithome.com/1/044/529.htm"
+            ]
+          ]
+        },
+        {
+          "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+          "body": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity do…",
+          "date": "12/18 18:43",
           "src": [
             [
               "TechCrunch",
               "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
             ]
           ]
-        }
-      ],
-      "briefs": [
+        },
+        {
+          "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+          "body": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+          "date": "12/18 17:19",
+          "src": [
+            [
+              "TechCrunch",
+              "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+            ]
+          ]
+        },
         {
           "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
           "body": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particul…",
@@ -83,50 +116,6 @@
             [
               "Ars Technica",
               "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/"
-            ]
-          ]
-        },
-        {
-          "title": "马斯克再谈中国市场：最大且最具挑战性，对中国怀有极大的敬意",
-          "body": "IT之家 12 月 19 日消息，特斯拉 CEO 埃隆・马斯克今日在 X 上谈及中国市场时表示，中国是世界上最大、最具挑战性的市场，并称自己对中国怀有极大的敬意。 IT之家注意到，此次互动源于一位网友发布的帖子。",
-          "date": "12/19 04:44",
-          "src": [
-            [
-              "IT之家",
-              "https://www.ithome.com/1/044/544.htm"
-            ]
-          ]
-        },
-        {
-          "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-          "body": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-          "date": "12/18 17:19",
-          "src": [
-            [
-              "TechCrunch",
-              "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
-            ]
-          ]
-        },
-        {
-          "title": "韩国公布 AI for All 上线三天数据：日均用户 203.3 万，三家企业瓜分 1700 亿韩元 GPU 补贴",
-          "body": "IT之家 12 月 19 日消息，据首尔经济日报报道，韩国科学技术信息通信部 12 月 19 日表示，政府联合 SK 电讯、KT、Kakao 牵头三大财团共建的公共 AI 服务“AI for All”（“全民 AI”），自 12 月 15 日正式上线后三天内累计下载 120 万次…",
-          "date": "12/19 04:21",
-          "src": [
-            [
-              "IT之家",
-              "https://www.ithome.com/1/044/536.htm"
-            ]
-          ]
-        },
-        {
-          "title": "高通宣布完成收购自动驾驶技术公司 aiMotive，扩充 Snapdragon Ride 技术组合",
-          "body": "IT之家 12 月 19 日消息，高通于 12 月 15 日宣布，已完成对自动驾驶技术公司 aiMotive 的收购。此次交易将进一步扩充高通 Snapdragon Ride 高级驾驶辅助系统（ADAS）及自动驾驶技术组合，整合自动驾驶软件、仿真、数据处理和人工智能等技术能力。",
-          "date": "12/19 03:40",
-          "src": [
-            [
-              "IT之家",
-              "https://www.ithome.com/1/044/529.htm"
             ]
           ]
         }
@@ -150,82 +139,82 @@
           ]
         },
         {
-          "title": "ChatGPT’s Skydive voice control is now on Windows",
+          "title": "最高 97.6%：DeepSeek 披露 V4 系列 AI 大模型 KV 缓存平均命中率",
           "body": [
-            "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today."
+            "IT之家 12 月 19 日消息，在最新开源存储系统 3FS 技术论文中， 深度求索（DeepSeek）公开了 V4 系列大模型生产环境下的 KV 缓存实测数据。 根据论文表述， 整套 3FS 多集群总存储规模达到 1EiB，折合约 115 万 TB ，为了摆脱完全依赖昂贵内存做缓存的局限，其中专门划出 100PiB 存储空间用于存放大模型推理 KV 缓存。"
           ],
           "src": [
             [
-              "The Verge",
-              "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+              "IT之家",
+              "https://www.ithome.com/1/044/511.htm"
             ]
           ]
         }
       ],
       "briefs": [
         {
-          "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-          "body": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
-          "date": "12/18 16:59",
+          "title": "DeepSeek 更新自研分布式文件系统 3FS，首次公开系统论文",
+          "body": "IT之家 12 月 19 日消息，深度求索（DeepSeek）昨日（12 月 18 日）更新自研开源分布式文件系统 3FS（Fire-Flyer File System，2025 年 2 月首次开源）， 并将 GitHub 默认分支迁移至 vnext。",
+          "date": "12/19 01:49",
+          "src": [
+            [
+              "IT之家",
+              "https://www.ithome.com/1/044/502.htm"
+            ]
+          ]
+        },
+        {
+          "title": "ChatGPT’s Skydive voice control is now on Windows",
+          "body": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop…",
+          "date": "12/18 18:04",
+          "src": [
+            [
+              "The Verge",
+              "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+            ]
+          ]
+        },
+        {
+          "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+          "body": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+          "date": "12/18 11:33",
           "src": [
             [
               "Ars Technica",
-              "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
+              "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/"
             ]
           ]
         },
         {
-          "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-          "body": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions…",
-          "date": "12/18 15:48",
-          "src": [
-            [
-              "TechCrunch",
-              "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
-            ]
-          ]
-        },
-        {
-          "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "body": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+          "title": "OpenAI adds live video chat to ChatGPT",
+          "body": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
           "date": "12/18 11:00",
           "src": [
             [
-              "Google",
-              "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+              "TechCrunch",
+              "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
             ]
           ]
         },
         {
-          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-          "body": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can…",
-          "date": "12/18 06:30",
+          "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+          "body": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology.",
+          "date": "12/18 08:00",
+          "src": [
+            [
+              "The Verge",
+              "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+            ]
+          ]
+        },
+        {
+          "title": "How we built Intelligent UI in ChatGPT",
+          "body": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native rend…",
+          "date": "12/18 03:00",
           "src": [
             [
               "OpenAI",
-              "https://openai.com/index/human-oversight-of-ai-research"
-            ]
-          ]
-        },
-        {
-          "title": "The shocking methane math of the data center boom",
-          "body": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially b…",
-          "date": "12/18 05:00",
-          "src": [
-            [
-              "MIT Technology Review",
-              "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
-            ]
-          ]
-        },
-        {
-          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-          "body": "",
-          "date": "12/18 00:00",
-          "src": [
-            [
-              "Hugging Face",
-              "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+              "https://openai.com/index/how-we-built-intelligent-ui"
             ]
           ]
         }
@@ -237,18 +226,6 @@
       "tagline": "国际和各国政治的重要新闻。",
       "features": [
         {
-          "title": "Powerful floods leave 11 dead and more missing in Ecuador",
-          "body": [
-            "Intense flooding in western Ecuadoran towns of San Vicente and Manta is linked to El Nino storms."
-          ],
-          "src": [
-            [
-              "半岛电视台",
-              "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss"
-            ]
-          ]
-        },
-        {
           "title": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
           "body": [
             "Yvette Cooper says prime minister has talked about need to debate ‘reasonable points’ raised by palace and build consensus • Can the House of Lords be abolished? Andy Burnham “welcomes” Buckingham Palace’s comments about his plans to abolish the House of Lords…"
@@ -259,39 +236,73 @@
               "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords"
             ]
           ]
+        },
+        {
+          "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+          "body": [
+            "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs."
+          ],
+          "src": [
+            [
+              "半岛电视台",
+              "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss"
+            ]
+          ]
         }
       ],
       "briefs": [
         {
-          "title": "梁傑財紐約舉殯，數百人出席悼念",
-          "body": "「我們今天站在這裏，不是因為仇恨，而是因為愛。」梁傑財的表弟向出席追悼會的民眾說。在場人士包括移民，以及許多與梁傑財素未謀面的人。",
-          "date": "12/19 04:25",
+          "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
+          "body": "Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million.",
+          "date": "12/19 03:41",
           "src": [
             [
-              "BBC 中文",
-              "https://www.bbc.com/zhongwen/articles/cq62p2533lw4o/trad?at_medium=RSS&at_campaign=rss"
+              "半岛电视台",
+              "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss"
             ]
           ]
         },
         {
-          "title": "Chinese premiere of Dune: Part Three cancelled",
-          "body": "Cinemas in several Chinese cities have also pulled advance screenings.",
-          "date": "12/19 03:04",
+          "title": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
+          "body": "Hashem Khudair's modest strawberry farm seeks to revive Gaza's agricultural spirit after years of destruction from war.",
+          "date": "12/19 03:11",
+          "src": [
+            [
+              "半岛电视台",
+              "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss"
+            ]
+          ]
+        },
+        {
+          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "body": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+          "date": "12/19 00:13",
           "src": [
             [
               "BBC",
-              "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
+              "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
             ]
           ]
         },
         {
-          "title": "为什么这位经济学家表示德国应向东南欧学习？",
-          "body": "保加利亚裔德国经济学家克列夫认为，在应对危机的问题上，长期养尊处优的德国人应当学习东欧人接受新生事物的意愿和韧性。",
-          "date": "12/19 02:40",
+          "title": "Will Russia attack Europe? Spy agencies on what could happen next",
+          "body": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the f…",
+          "date": "12/19 00:00",
           "src": [
             [
-              "德国之声中文",
-              "https://www.dw.com/zh/为什么这位经济学家表示德国应向东南欧学习？/a-80262815?maca=chi-rss-chi-all-1127-rdf"
+              "卫报",
+              "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato"
+            ]
+          ]
+        },
+        {
+          "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+          "body": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next ye…",
+          "date": "12/18 20:17",
+          "src": [
+            [
+              "卫报",
+              "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
             ]
           ]
         },
@@ -305,28 +316,6 @@
               "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm"
             ]
           ]
-        },
-        {
-          "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
-          "body": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct wi…",
-          "date": "12/18 18:47",
-          "src": [
-            [
-              "NPR 政治",
-              "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash"
-            ]
-          ]
-        },
-        {
-          "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-          "body": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
-          "date": "12/19 03:55",
-          "src": [
-            [
-              "半岛电视台",
-              "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss"
-            ]
-          ]
         }
       ]
     },
@@ -336,94 +325,94 @@
       "tagline": "市场行情、公司和宏观经济。",
       "features": [
         {
-          "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+          "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
           "body": [
-            "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform."
+            "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut."
           ],
           "src": [
             [
               "CNBC",
-              "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
+              "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
             ]
           ]
         },
         {
-          "title": "Late Christmas shopping surge 'essential' says retail association",
+          "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
           "body": [
-            "The Scottish Retail Consortium says trading has been hit by the cost of living crisis."
+            "Nvidia’s stock performance ranks second-to-last in a major chip index for the year."
           ],
           "src": [
             [
-              "BBC 商业",
-              "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss"
+              "MarketWatch",
+              "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories"
             ]
           ]
         }
       ],
       "briefs": [
         {
-          "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-          "body": "“I cannot get my head around spending.”",
-          "date": "12/18 19:15",
+          "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
+          "body": "You’ve heard of a run on a bank. But one of the biggest threats to Wall Street firms in 2026 has been a run on the rainmaker.",
+          "date": "12/18 15:47",
           "src": [
             [
               "MarketWatch",
-              "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories"
+              "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories"
             ]
           ]
         },
         {
-          "title": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
-          "body": "The chair of Zohran Mamdani’s economic board speaks on what the next two years could hold as demands for corporate accountability sweep the…",
-          "date": "12/18 06:00",
-          "src": [
-            [
-              "卫报商业",
-              "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections"
-            ]
-          ]
-        },
-        {
-          "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
-          "body": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
-          "date": "12/19 01:00",
+          "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+          "body": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+          "date": "12/18 14:54",
           "src": [
             [
               "CNBC",
-              "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html"
+              "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
             ]
           ]
         },
         {
-          "title": "Is it still affordable to study in Bristol?",
-          "body": "Students explain how they cope with life one of the UK's least affordable places to rent.",
-          "date": "12/19 02:20",
+          "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+          "body": "The central bank's famous \"dot plot\" faces an uncertain future.",
+          "date": "12/18 12:11",
           "src": [
             [
-              "BBC 商业",
-              "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss"
+              "CNBC",
+              "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
             ]
           ]
         },
         {
-          "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-          "body": "“He’s promised to pay me back in full by the end of March.”",
-          "date": "12/18 18:45",
+          "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+          "body": "Just seven other U.S. companies have ever cleared that market-cap threshold.",
+          "date": "12/18 18:12",
           "src": [
             [
               "MarketWatch",
-              "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories"
+              "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories"
             ]
           ]
         },
         {
-          "title": "Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free",
-          "body": "Undercover investigation reveals gruelling 12-hour shifts at warehouses in Midlands run by Shein and TikTok supplier Super Smart Service ‘It…",
-          "date": "12/18 01:00",
+          "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+          "body": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+          "date": "12/18 03:12",
           "src": [
             [
-              "卫报商业",
-              "https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work"
+              "BBC 商业",
+              "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
+            ]
+          ]
+        },
+        {
+          "title": "Gas bills to rise by £237 a year from January",
+          "body": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
+          "date": "12/18 16:26",
+          "src": [
+            [
+              "BBC 商业",
+              "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss"
             ]
           ]
         }
