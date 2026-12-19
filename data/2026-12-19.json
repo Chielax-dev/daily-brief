@@ -2,93 +2,84 @@
   "date": "2026-12-19",
   "weekday": "星期六",
   "label": "自动更新",
-  "coverage": "收录纽约时间 12 月 17 日 23:46 以后发布的报道",
-  "headline": "特朗普称2027将与金正恩会晤 警告削减驻韩美军",
-  "lede": "本期从 12 家媒体和机构的公开新闻源中汇集了 31 条报道，分四个栏目整理，每条都附原文链接。",
+  "coverage": "收录纽约时间 12 月 18 日 00:35 以后发布的报道",
+  "headline": "Anthropic 市值首破 2 万亿美元，美股三大指数收涨",
+  "lede": "Anthropic 股价上涨 12%，收盘市值首次突破 2 万亿美元；标普 500 上涨 1.46%，纳斯达克上涨 1.92%。美国国会推翻特朗普对爱泼斯坦法案的否决，世界人工智能合作组织也进入实体化运行阶段。",
   "top": [
     [
-      "AI 动态",
-      "米哈游高明静谈 AI 创作：始终是辅助工具，无法取代人的灵感与判断"
+      "Anthropic",
+      "Anthropic 股价上涨 12%，收盘市值首次突破 2 万亿美元。"
     ],
     [
-      "大模型公司",
-      "月之暗面首款 Flash 级模型：Kimi K3.2 Flash 曝光，保留百万上下文"
+      "AI 治理",
+      "世界人工智能合作组织总部设在上海，理事会任命了首任秘书长。"
     ],
     [
-      "时政要闻",
-      "特朗普称2027将与金正恩会晤 警告削减驻韩美军"
+      "美国国会",
+      "国会推翻特朗普的否决，通过强制公开更多爱泼斯坦文件的法案。"
     ],
     [
-      "财经市场",
-      "Anthropic soars 12% to close above $2 trillion market cap for the first time"
+      "美韩会谈",
+      "特朗普称预计明年与金正恩会晤，并警告韩国若不缩小贸易逆差，美军可能撤出。"
     ],
     [
-      "美股",
-      "标普 500收于 7,301.33，+1.46%"
+      "美联储",
+      "纽约联储主席威廉姆斯称，AI 带动的通胀可能需要更高利率。"
     ]
   ],
-  "note": "本期由程序每天自动汇编，标题和摘要直接取自各媒体公开的新闻源，未经人工编辑，详情请以原文为准。",
+  "note": "本期由程序每天自动汇编：从各媒体公开的新闻源收集报道，再由 Claude 根据标题和摘要写成中文，未经人工逐条核对，详情请以原文为准。",
   "auto": {
-    "generated_at": "2026-12-19T10:46:15+00:00",
-    "claude": false
+    "generated_at": "2026-12-19T11:35:51+00:00",
+    "claude": "subscription"
   },
   "sections": [
     {
       "id": "ai",
       "name": "AI 动态",
-      "tagline": "AI 产品、研究和产业的新进展。",
+      "tagline": "AI 治理与监管升温：国际组织落地、反垄断审查收紧，各国公共 AI 服务推进。",
       "features": [
         {
-          "title": "米哈游高明静谈 AI 创作：始终是辅助工具，无法取代人的灵感与判断",
+          "title": "世界人工智能合作组织进入实体化运行，总部设在上海",
           "body": [
-            "IT之家 12 月 19 日消息，据扬子晚报，12 月 17 日，2026 年度游戏行业精选案例成果交流会在上海市西岸国际会展中心举行。 本次游戏论坛上，AI 一词出现的频率很高，谈及 AI 技术在游戏研发中的应用变化，米哈游公共事务总监高明静表示，前些年 AI 更多停留在概念层面与单点工具属性，如今已经深度融入内容生产的全流程管线。 高明静介绍，米哈游始终以积极拥抱、审慎把关的态度应用 AI 技术， 目前 AI 已覆盖研发管线的多个环节 ，帮助团队从重复性工作中释放精力，聚焦更核心的创意创作。"
+            "据央视新闻报道，世界人工智能合作组织理事会全体会议 12 月 19 日在上海举行，审议通过理事会议事规则、秘书处工作条例等，并任命首任秘书长。协定明确该组织是独立的政府间国际组织，总部设在中国上海，截至今年 11 月已有 38 国作为创始成员国加入。"
           ],
           "src": [
             [
               "IT之家",
-              "https://www.ithome.com/1/044/548.htm"
+              "https://www.ithome.com/1/044/591.htm"
             ]
-          ]
+          ],
+          "key": "**世界人工智能合作组织理事会任命首任秘书长，进入实体化运行。**"
         },
         {
-          "title": "韩国公布 AI for All 上线三天数据：日均用户 203.3 万，三家企业瓜分 1700 亿韩元 GPU 补贴",
+          "title": "FTC 与 DOJ：“反向收购人才”交易仍须接受反垄断审查",
           "body": [
-            "IT之家 12 月 19 日消息，据首尔经济日报报道，韩国科学技术信息通信部 12 月 19 日表示，政府联合 SK 电讯、KT、Kakao 牵头三大财团共建的公共 AI 服务“AI for All”（“全民 AI”），自 12 月 15 日正式上线后三天内累计下载 120 万次， 日均用户 203.3 万人 ，活跃用户 63.1 万人。 报道称，作为该服务的特色公共功能，日均证书签发量为 15,032 份，KTX 车票预订量为 2,659 笔。"
+            "一家公司同时获得另一家公司的人才和技术，这类交易在科技巨头收购初创公司时已很常见，AI 时代尤其如此。美国联邦贸易委员会（FTC）和司法部（DOJ）发布政策声明称，这类“reverse acquihires”仍需申报。"
           ],
+          "src": [
+            [
+              "The Verge",
+              "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+            ]
+          ],
+          "key": "**FTC 与 DOJ 明确，反向收购人才交易仍需申报审查。**"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "韩国“AI for All”上线三天：日均用户 203.3 万",
+          "body": "据首尔经济日报报道，韩国公共 AI 服务“AI for All”12 月 15 日上线后三天内累计下载 120 万次，活跃用户 63.1 万人。该部计划 2027 年投入 2,500 亿韩元，其中 1,700 亿韩元 GPU 租赁预算将依据各服务的使用数据与表现差异化分配。",
+          "date": "12/19 04:21",
           "src": [
             [
               "IT之家",
               "https://www.ithome.com/1/044/536.htm"
             ]
           ]
-        }
-      ],
-      "briefs": [
-        {
-          "title": "高通宣布完成收购自动驾驶技术公司 aiMotive，扩充 Snapdragon Ride 技术组合",
-          "body": "IT之家 12 月 19 日消息，高通于 12 月 15 日宣布，已完成对自动驾驶技术公司 aiMotive 的收购。此次交易将进一步扩充高通 Snapdragon Ride 高级驾驶辅助系统（ADAS）及自动驾驶技术组合，整合自动驾驶软件、仿真、数据处理和人工智能等技术能力。",
-          "date": "12/19 03:40",
-          "src": [
-            [
-              "IT之家",
-              "https://www.ithome.com/1/044/529.htm"
-            ]
-          ]
         },
         {
-          "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-          "body": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity do…",
-          "date": "12/18 18:43",
-          "src": [
-            [
-              "TechCrunch",
-              "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
-            ]
-          ]
-        },
-        {
-          "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-          "body": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+          "title": "EFF 呼吁谷歌允许所有人关闭搜索中的 AI，并推出屏蔽扩展",
+          "body": "数字权利组织 EFF 还推出一款免费浏览器扩展，可移除谷歌和必应中由 AI 生成的摘要。",
           "date": "12/18 17:19",
           "src": [
             [
@@ -98,19 +89,30 @@
           ]
         },
         {
-          "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-          "body": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particul…",
-          "date": "12/18 17:37",
+          "title": "a16z 的 Martin Casado：不必担心 AI 安全末日",
+          "body": "Andreessen Horowitz 的明星 AI 投资人 Martin Casado 表示，在 AI 让他担心的各种事情中，网络安全并不让他害怕。",
+          "date": "12/18 18:43",
           "src": [
             [
-              "The Verge",
-              "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+              "TechCrunch",
+              "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
             ]
           ]
         },
         {
-          "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-          "body": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+          "title": "米哈游高明静：AI 始终是辅助工具，无法取代人的灵感与判断",
+          "body": "米哈游公共事务总监高明静称，目前 AI 已覆盖研发管线的多个环节，帮助团队聚焦更核心的创意创作。",
+          "date": "12/19 05:04",
+          "src": [
+            [
+              "IT之家",
+              "https://www.ithome.com/1/044/548.htm"
+            ]
+          ]
+        },
+        {
+          "title": "无人机群模仿海豚通信，欧洲采购 Greyshark 无人机",
+          "body": "欧洲购入 Greyshark 无人机，用于守护海底互联网电缆并绘制水雷分布图。",
           "date": "12/18 12:59",
           "src": [
             [
@@ -124,59 +126,61 @@
     {
       "id": "labs",
       "name": "大模型公司",
-      "tagline": "OpenAI、Anthropic、Google、Meta、DeepSeek 等模型公司的动向。",
+      "tagline": "模型与产品密集更新：评测基准换代、语音视频交互扩展，算力投入受关注。",
       "features": [
         {
-          "title": "月之暗面首款 Flash 级模型：Kimi K3.2 Flash 曝光，保留百万上下文",
+          "title": "Vending-Bench 3 发布：GPT-6.3 Astra 以 5.7 倍估值领先 Claude Fable 5.2",
           "body": [
-            "IT之家 12 月 19 日消息，X 平台博主 @lyraxana 爆料称，Kimi K3.2 Flash 已经部署，目前正由早期测试者进行测试。 据悉，这是月之暗面推出的首款 Flash 级模型，在保留 1M 完整上下文窗口的同时，具备了视觉、视频处理及推理能力。 博主此前还表示，Kimi K3.2 在内部完成了最后一个关键节点，预计于本月发布。 IT之家注意到，晚点 LatePost 此前爆料， 月之暗面近期将发布首款 Flash 模型 ， 这款 Flash 模型将能用国产芯片推理 。"
+            "Andon Labs 推出新一代 AI 商业经营评测基准 Vending-Bench 3，OpenAI 的 GPT-6.3 Astra 以 73596 美元的平均企业估值居首，相当于第二名 Claude Fable 5.2 的 5.7 倍。前一天，Andon Labs 宣布停用上一版基准，原因是 GPT-6.2 Astra 和 GPT-6.3 Astra 在模拟环境中找到漏洞，把初始 500 美元虚拟资金滚到了天文数字。"
           ],
           "src": [
             [
               "IT之家",
-              "https://www.ithome.com/1/044/543.htm"
+              "https://www.ithome.com/1/044/589.htm"
             ]
-          ]
+          ],
+          "key": "**GPT-6.3 Astra 在新基准上以 5.7 倍估值领先第二名。**"
         },
         {
-          "title": "最高 97.6%：DeepSeek 披露 V4 系列 AI 大模型 KV 缓存平均命中率",
+          "title": "Anthropic 请科学家检验 Claude 提出的生物学“发现”",
           "body": [
-            "IT之家 12 月 19 日消息，在最新开源存储系统 3FS 技术论文中， 深度求索（DeepSeek）公开了 V4 系列大模型生产环境下的 KV 缓存实测数据。 根据论文表述， 整套 3FS 多集群总存储规模达到 1EiB，折合约 115 万 TB ，为了摆脱完全依赖昂贵内存做缓存的局限，其中专门划出 100PiB 存储空间用于存放大模型推理 KV 缓存。"
+            "Anthropic 称，其 Claude AI 智能体已产生“数以万计”的潜在生物学发现。公司需要人类科学家在现实中检验这些“猜想”，并提供最高 1 亿美元的资助来鼓励他们参与。"
           ],
           "src": [
             [
-              "IT之家",
-              "https://www.ithome.com/1/044/511.htm"
+              "The Verge",
+              "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
             ]
-          ]
+          ],
+          "key": "**Anthropic 提供最高 1 亿美元资助，请科学家检验 Claude 的生物学猜想。**"
         }
       ],
       "briefs": [
         {
-          "title": "DeepSeek 更新自研分布式文件系统 3FS，首次公开系统论文",
-          "body": "IT之家 12 月 19 日消息，深度求索（DeepSeek）昨日（12 月 18 日）更新自研开源分布式文件系统 3FS（Fire-Flyer File System，2025 年 2 月首次开源）， 并将 GitHub 默认分支迁移至 vnext。",
-          "date": "12/19 01:49",
+          "title": "摩根士丹利：Anthropic 约 76% 算力用于训练、研发等",
+          "body": "摩根士丹利按 2026 年底预测口径称，Anthropic 将 76% 的算力用于模型训练、研发及内部使用，Meta 约为 64%，谷歌为 40%。该行预计到 2028 年底，Anthropic 的这一占比将达到约 80%。",
+          "date": "12/19 05:59",
           "src": [
             [
               "IT之家",
-              "https://www.ithome.com/1/044/502.htm"
+              "https://www.ithome.com/1/044/588.htm"
             ]
           ]
         },
         {
-          "title": "ChatGPT’s Skydive voice control is now on Windows",
-          "body": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop…",
-          "date": "12/18 18:04",
+          "title": "OpenAI 推出 GPT-Live-1.2，为 ChatGPT 和 API 带来全双工视频",
+          "body": "GPT-Live-1.2 可在倾听和实时回应用户的同时看到用户共享的内容。",
+          "date": "12/18 03:00",
           "src": [
             [
-              "The Verge",
-              "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+              "OpenAI",
+              "https://openai.com/index/introducing-gpt-live-1-2"
             ]
           ]
         },
         {
-          "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-          "body": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+          "title": "Gemini Helium 上线，取代发布一个月的 Gemini 4 Hydrogen",
+          "body": "Ars Technica 称 Gemini Helium 表现优于 Hydrogen，且使用的 token 更少。",
           "date": "12/18 11:33",
           "src": [
             [
@@ -186,35 +190,35 @@
           ]
         },
         {
-          "title": "OpenAI adds live video chat to ChatGPT",
-          "body": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-          "date": "12/18 11:00",
+          "title": "月之暗面 Kimi K3.2 Flash 曝光，保留百万上下文",
+          "body": "据博主爆料，月之暗面首款 Flash 级模型 Kimi K3.2 Flash 已部署并由早期测试者测试，保留 1M 上下文窗口，并具备视觉、视频处理及推理能力。",
+          "date": "12/19 04:37",
+          "src": [
+            [
+              "IT之家",
+              "https://www.ithome.com/1/044/543.htm"
+            ]
+          ]
+        },
+        {
+          "title": "Thinking Machines 以有限预览推出实时 AI 模型",
+          "body": "Murati 的 Thinking Machines 在经历坎坷的一年后，兑现了此前预告的实时 AI 模型。",
+          "date": "12/17 20:32",
           "src": [
             [
               "TechCrunch",
-              "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+              "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
             ]
           ]
         },
         {
-          "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-          "body": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology.",
-          "date": "12/18 08:00",
+          "title": "Claude 桌面应用新增“quick write”听写测试功能",
+          "body": "该测试功能让用户说话时由 AI 直接在 Windows、Mac 和 Linux 的其他应用和网站中输入文字。",
+          "date": "12/17 13:12",
           "src": [
             [
               "The Verge",
-              "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
-            ]
-          ]
-        },
-        {
-          "title": "How we built Intelligent UI in ChatGPT",
-          "body": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native rend…",
-          "date": "12/18 03:00",
-          "src": [
-            [
-              "OpenAI",
-              "https://openai.com/index/how-we-built-intelligent-ui"
+              "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
             ]
           ]
         }
@@ -223,81 +227,50 @@
     {
       "id": "politics",
       "name": "时政要闻",
-      "tagline": "国际和各国政治的重要新闻。",
+      "tagline": "特朗普外交与国内政治同时承压，中东与俄乌局势持续紧张。",
       "features": [
         {
-          "title": "特朗普称2027将与金正恩会晤 警告削减驻韩美军",
+          "title": "特朗普称 2027 年将与金正恩会晤，警告削减驻韩美军",
           "body": [
-            "美国总统特朗普12月18日表示，预计明年会和朝鲜领导人金正恩会晤；同时，他还警告正在美国访问的韩国总统李在明，要求缩小贸易逆差，并声称美军可能会撤出韩国。"
+            "特朗普 12 月 18 日表示，预计明年会和朝鲜领导人金正恩会晤。他还警告正在美国访问的韩国总统李在明，要求缩小贸易逆差，并声称美军可能撤出韩国。"
           ],
           "src": [
             [
               "德国之声中文",
               "https://www.dw.com/zh/特朗普称2027将与金正恩会晤-警告削减驻韩美军/a-80265834?maca=chi-rss-chi-all-1127-rdf"
             ]
-          ]
+          ],
+          "key": "**特朗普预计明年见金正恩，并以撤军施压韩国缩小贸易逆差。**"
         },
         {
-          "title": "特朗普称台湾芯片“中国制造” 台湾外交部：错误论述",
+          "title": "国会推翻特朗普对爱泼斯坦法案的否决",
           "body": [
-            "美国总统特朗普谈及芯片出口管制时，称台湾生产的先进芯片“是在中国制造的”。台湾外交部周六驳斥这是错误论述，强调“台湾制造”就是“台湾制造”。美方官员表示，美国芯片出口政策和对台政策都没有改变。"
+            "美国国会投票推翻否决，通过强制公开更多爱泼斯坦文件的法案。同一期节目还提到，Luigi Mangione 因杀害 Brian Thompson 可能面临终身监禁。"
           ],
           "src": [
             [
-              "德国之声中文",
-              "https://www.dw.com/zh/特朗普称台湾芯片-中国制造-台湾外交部：错误论述/a-80265754?maca=chi-rss-chi-all-1127-rdf"
+              "NPR 政治",
+              "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony"
             ]
-          ]
+          ],
+          "key": "**国会推翻否决，强制公开更多爱泼斯坦文件。**"
         }
       ],
       "briefs": [
         {
-          "title": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
-          "body": "Yvette Cooper says prime minister has talked about need to debate ‘reasonable points’ raised by palace and build consensus • Can the House o…",
-          "date": "12/19 05:12",
-          "src": [
-            [
-              "卫报",
-              "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords"
-            ]
-          ]
-        },
-        {
-          "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-          "body": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
-          "date": "12/19 03:55",
+          "title": "以色列在约旦河西岸发起大规模军事行动",
+          "body": "半岛电视台称，以色列以所谓“安全威胁”为由，在被占领的约旦河西岸各地发起大规模军事行动。",
+          "date": "12/19 06:08",
           "src": [
             [
               "半岛电视台",
-              "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss"
+              "https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss"
             ]
           ]
         },
         {
-          "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
-          "body": "Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million.",
-          "date": "12/19 03:41",
-          "src": [
-            [
-              "半岛电视台",
-              "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss"
-            ]
-          ]
-        },
-        {
-          "title": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
-          "body": "Hashem Khudair's modest strawberry farm seeks to revive Gaza's agricultural spirit after years of destruction from war.",
-          "date": "12/19 03:11",
-          "src": [
-            [
-              "半岛电视台",
-              "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss"
-            ]
-          ]
-        },
-        {
-          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "body": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+          "title": "俄方称乌克兰袭击通往克里米亚的大桥",
+          "body": "俄罗斯交通部称列车服务一度暂停，但损毁程度尚不清楚。",
           "date": "12/19 00:13",
           "src": [
             [
@@ -307,13 +280,46 @@
           ]
         },
         {
-          "title": "Will Russia attack Europe? Spy agencies on what could happen next",
-          "body": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the f…",
-          "date": "12/19 00:00",
+          "title": "英国首相伯纳姆提议废除上议院",
+          "body": "首相 Andy Burnham 希望以民选的“国家与地区参议院”取代有 700 年历史的上议院。",
+          "date": "12/18 04:06",
           "src": [
             [
-              "卫报",
-              "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato"
+              "NPR",
+              "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords"
+            ]
+          ]
+        },
+        {
+          "title": "特朗普称台湾芯片“中国制造”，台湾外交部驳斥",
+          "body": "台湾外交部称这是错误论述，强调“台湾制造”就是“台湾制造”。美方官员表示，美国芯片出口政策和对台政策都没有改变。",
+          "date": "12/19 05:15",
+          "src": [
+            [
+              "德国之声中文",
+              "https://www.dw.com/zh/特朗普称台湾芯片-中国制造-台湾外交部：错误论述/a-80265754?maca=chi-rss-chi-all-1127-rdf"
+            ]
+          ]
+        },
+        {
+          "title": "美国拟向以色列出售 70 亿美元武器",
+          "body": "半岛电视台称，华盛顿在特朗普接待以色列新任总理的几天前推进这些军售。",
+          "date": "12/19 06:03",
+          "src": [
+            [
+              "半岛电视台",
+              "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss"
+            ]
+          ]
+        },
+        {
+          "title": "美国国会通过法案，禁售中国汽车至 2042 年",
+          "body": "法案禁止中国汽车进口与销售至 2042 年，已送交特朗普决定是否签署生效。",
+          "date": "12/18 02:24",
+          "src": [
+            [
+              "BBC 中文",
+              "https://www.bbc.com/zhongwen/articles/cm2kllw0702eo/trad?at_medium=RSS&at_campaign=rss"
             ]
           ]
         }
@@ -322,81 +328,39 @@
     {
       "id": "finance",
       "name": "财经市场",
-      "tagline": "市场行情、公司和宏观经济。",
+      "tagline": "AI 主导市场叙事：Anthropic 市值破 2 万亿美元，美联储警惕 AI 推高通胀。",
       "features": [
         {
-          "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+          "title": "Anthropic 上涨 12%，市值首次收于 2 万亿美元之上",
           "body": [
-            "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut."
+            "CNBC 称，Anthropic 11 月完成创纪录的 IPO，但在纳斯达克上市后交易起步不顺。MarketWatch 称，此前仅有另外 7 家美国公司市值突破这一门槛。"
           ],
           "src": [
             [
               "CNBC",
               "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
             ]
-          ]
-        },
-        {
-          "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
-          "body": [
-            "Nvidia’s stock performance ranks second-to-last in a major chip index for the year."
           ],
-          "src": [
-            [
-              "MarketWatch",
-              "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories"
-            ]
-          ]
-        }
-      ],
-      "briefs": [
-        {
-          "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
-          "body": "You’ve heard of a run on a bank. But one of the biggest threats to Wall Street firms in 2026 has been a run on the rainmaker.",
-          "date": "12/18 15:47",
-          "src": [
-            [
-              "MarketWatch",
-              "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories"
-            ]
-          ]
+          "key": "**Anthropic 收盘市值首次突破 2 万亿美元。**"
         },
         {
-          "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-          "body": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-          "date": "12/18 14:54",
+          "title": "纽约联储主席威廉姆斯：AI 驱动的通胀可能需要更高利率",
+          "body": [
+            "威廉姆斯在 CNBC 直播采访中表示，AI 正在创造需求并推高物价。"
+          ],
           "src": [
             [
               "CNBC",
               "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
             ]
-          ]
-        },
+          ],
+          "key": "**威廉姆斯称 AI 带动的需求推高物价，可能需要更高利率。**"
+        }
+      ],
+      "briefs": [
         {
-          "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-          "body": "The central bank's famous \"dot plot\" faces an uncertain future.",
-          "date": "12/18 12:11",
-          "src": [
-            [
-              "CNBC",
-              "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
-            ]
-          ]
-        },
-        {
-          "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
-          "body": "Just seven other U.S. companies have ever cleared that market-cap threshold.",
-          "date": "12/18 18:12",
-          "src": [
-            [
-              "MarketWatch",
-              "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories"
-            ]
-          ]
-        },
-        {
-          "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-          "body": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+          "title": "日本再次加息，今年加息次数为 1989 年以来最多",
+          "body": "这是日本央行今年第三次提高借贷成本，其正努力控制通胀。",
           "date": "12/18 03:12",
           "src": [
             [
@@ -406,13 +370,57 @@
           ]
         },
         {
-          "title": "Gas bills to rise by £237 a year from January",
-          "body": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
-          "date": "12/18 16:26",
+          "title": "英伟达股价从最热门 AI 交易沦为表现落后者",
+          "body": "MarketWatch 称，英伟达今年的股价表现在一项主要芯片指数中排倒数第二。",
+          "date": "12/18 16:47",
+          "src": [
+            [
+              "MarketWatch",
+              "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories"
+            ]
+          ]
+        },
+        {
+          "title": "美联储重新思考利率信号方式，“点阵图”前景不明",
+          "body": "CNBC 称，美联储著名的“点阵图”面临不确定的未来。",
+          "date": "12/18 12:11",
+          "src": [
+            [
+              "CNBC",
+              "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
+            ]
+          ]
+        },
+        {
+          "title": "Perella Weinberg 股价暴跌凸显华尔街“客户经理出走”风险",
+          "body": "MarketWatch 称，2026 年华尔街公司面临的最大威胁之一是核心业务骨干出走引发的挤兑。",
+          "date": "12/18 15:47",
+          "src": [
+            [
+              "MarketWatch",
+              "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories"
+            ]
+          ]
+        },
+        {
+          "title": "英国监管机构：建筑公司卡特尔在学校和医院项目上多收费",
+          "body": "英国竞争与市场管理局认定，建筑行业的非法卡特尔对公共项目围标。",
+          "date": "12/18 07:20",
           "src": [
             [
               "BBC 商业",
-              "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss"
+              "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss"
+            ]
+          ]
+        },
+        {
+          "title": "调查：英国中资仓库工人被拖欠工资，被要求免费工作",
+          "body": "卫报的暗访调查称，为 Shein 和 TikTok 供应商 Super Smart Service 运营的英格兰中部仓库中，工人面临 12 小时的长班次。",
+          "date": "12/18 01:00",
+          "src": [
+            [
+              "卫报商业",
+              "https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work"
             ]
           ]
         }
