@@ -71,7 +71,7 @@ FEEDS = [
     ("finance", "MarketWatch", "https://feeds.content.dowjones.io/public/rss/mw_topstories", None),
     ("finance", "BBC 商业", "https://feeds.bbci.co.uk/news/business/rss.xml", None),
     ("finance", "卫报商业", "https://www.theguardian.com/business/rss", None),
-    ("finance", "雅虎财经", "https://finance.yahoo.com/news/rssindex", None),
+    ("finance", "MarketWatch 市场", "https://feeds.content.dowjones.io/public/rss/mw_marketpulse", None),
     ("finance", "FT中文网", "https://www.ftchinese.com/rss/news", None),
 ]
 
@@ -82,6 +82,36 @@ LABS_RE = re.compile(
 AI_RE = re.compile(
     r"\bai\b|a\.i\.|artificial intelligence|machine learning|\bllm|chatbot|neural|人工智能|大模型|智能体|"
     r"生成式|机器学习|算力|\bagi\b|模型", re.I)
+
+
+TOPIC_RE = {
+    "ai": AI_RE,
+    "labs": LABS_RE,
+    "finance": re.compile(
+        r"stock|shares|market|wall street|s&p|nasdaq|\bdow\b|bond|yield|treasur|\bfed\b|federal reserve|inflation|"
+        r"interest rate|rate (cut|hike)|earnings|revenue|profit|\bgdp\b|econom|tariff|\boil\b|crude|gold|bitcoin|crypto|"
+        r"\bbank|\bipo\b|merger|acquisi|investor|股|市场|美联储|央行|利率|通胀|财报|营收|经济|关税|油价|金价|比特币|银行|并购|上市",
+        re.I),
+    "politics": re.compile(
+        r"president|prime minister|minister|government|election|parliament|congress|senate|\bhouse\b|\bwar\b|ceasefire|"
+        r"military|troops|sanction|diplomat|summit|treaty|protest|court|\bvote|trump|putin|\bxi\b|zelensky|iran|israel|"
+        r"gaza|ukraine|russia|china|nato|\bun\b|总统|总理|政府|选举|议会|国会|战争|停火|军|制裁|外交|峰会|抗议|法院|投票|"
+        r"特朗普|普京|习近平|伊朗|以色列|加沙|乌克兰|俄罗斯|联合国",
+        re.I),
+}
+# advice columns, listicles, reviews and other non-news
+JUNK_RE = re.compile(
+    r"^[‘'“\"]|\bmy (wife|husband|brother|sister|mother|father|son|daughter|partner|kids?)\b|\bI (retired|want|have|am)\b|"
+    r"year in review|how to |\bbest\b.*\b(deals?|gifts?)\b|gift guide|\bdeals?\b.*\boff\b|\bquiz\b|crossword|"
+    r"horoscope|\bpodcast\b|\bwatch:|live updates?:", re.I)
+
+
+def score(it, sec):
+    hay = f'{it["title"]} {it["summary"]}'
+    s = min(3, len(TOPIC_RE[sec].findall(hay)))
+    if JUNK_RE.search(it["title"]):
+        s -= 6
+    return s
 
 
 def log(*a):
@@ -134,7 +164,13 @@ def local(tag):
 
 
 def parse_feed(raw):
-    root = ET.fromstring(raw)
+    try:
+        root = ET.fromstring(raw)
+    except ET.ParseError:
+        text = raw.decode("utf-8", "replace")
+        text = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", text)
+        text = re.sub(r"&(?!(?:[a-zA-Z]+|#\d+|#x[0-9a-fA-F]+);)", "&amp;", text)
+        root = ET.fromstring(text.encode("utf-8"))
     out = []
     for el in root.iter():
         if local(el.tag) not in ("item", "entry"):
@@ -211,16 +247,17 @@ def collect(now):
     return pools
 
 
-def diverse(pool, n):
-    """Newest first, but spread across sources; keep some Chinese sources when there are any."""
-    by_src = {}
-    for it in pool:
-        by_src.setdefault(it["source"], []).append(it)
-    out = []
-    while len(out) < n and any(by_src.values()):
-        for src in list(by_src):
-            if by_src[src] and len(out) < n:
-                out.append(by_src[src].pop(0))
+def diverse(pool, n, per_source=3):
+    """Most on-topic first, then newest; at most a few stories from one source."""
+    ranked = sorted(pool, key=lambda it: (score(it, it["section"]), it["date"]), reverse=True)
+    out, count = [], {}
+    for it in ranked:
+        if len(out) >= n:
+            break
+        if score(it, it["section"]) < 0 or count.get(it["source"], 0) >= per_source:
+            continue
+        count[it["source"]] = count.get(it["source"], 0) + 1
+        out.append(it)
     return out
 
 
