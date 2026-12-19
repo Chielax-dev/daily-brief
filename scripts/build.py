@@ -56,6 +56,18 @@ ICONS = {  # 24x24 line icons
 }
 
 
+SOURCE_NAMES = {  # source names shown in each edition
+    "IT之家": ("IT之家", "IT Home"), "德国之声中文": ("德国之声中文", "DW Chinese"), "BBC 中文": ("BBC 中文", "BBC Chinese"),
+    "FT中文网": ("FT中文网", "FT Chinese"), "The Guardian": ("卫报", "The Guardian"), "Al Jazeera": ("半岛电视台", "Al Jazeera"),
+    "SCMP": ("南华早报", "SCMP"), "MIT Technology Review": ("麻省理工科技评论", "MIT Technology Review"),
+}
+
+
+def src_name(name, lang):
+    pair = SOURCE_NAMES.get(name)
+    return (pair[0] if lang == "zh" else pair[1]) if pair else (name or "")
+
+
 def e(s):
     return html.escape(str(s), quote=True)
 
@@ -99,14 +111,14 @@ def picture(it, sid, lang, cls=""):
     """The story's picture over a generated cover; the cover shows when there is no picture or it fails to load."""
     img = it.get("image") or {}
     cover = (f'<div class="gen" style="--c:{COLORS.get(sid, "#444")}">{icon(sid, "gi")}'
-             f'<span>{e(it.get("source", ""))}</span></div>')
+             f'<span>{e(src_name(it.get("source"), lang))}</span></div>')
     pic = ""
     if img.get("src"):
         pic = (f'<img src="{url(img["src"])}" alt="" loading="lazy" decoding="async" '
                f'referrerpolicy="no-referrer" data-f>')
     # the caption names the publisher in the page's language; the photographer credit stays in the tooltip
     tip = f' title="{e(img["credit"])}"' if img.get("credit") else ""
-    cap = (f'<span class="cr"{tip}>{e(T[lang]["img"])}{"：" if lang == "zh" else ": "}{e(it.get("source", ""))}</span>'
+    cap = (f'<span class="cr"{tip}>{e(T[lang]["img"])}{"：" if lang == "zh" else ": "}{e(src_name(it.get("source"), lang))}</span>'
            if img.get("src") else "")
     return (f'<a class="pic {cls}" href="{url(it.get("link"))}" target="_blank" rel="noopener" tabindex="-1">'
             f'{cover}{pic}{cap}</a>')
@@ -114,7 +126,7 @@ def picture(it, sid, lang, cls=""):
 
 def meta(it, lang):
     t = short_time(it.get("date"), lang)
-    return (f'<p class="meta"><a href="{url(it.get("link"))}" target="_blank" rel="noopener">{e(it.get("source", ""))}</a>'
+    return (f'<p class="meta"><a href="{url(it.get("link"))}" target="_blank" rel="noopener">{e(src_name(it.get("source"), lang))}</a>'
             f'{f"<span>{e(t)}</span>" if t else ""}</p>')
 
 
