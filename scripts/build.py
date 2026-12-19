@@ -21,6 +21,12 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# The person shown as the site's creator (header byline and footer card). Change these to update every page.
+CREATOR = {
+    "name": "Chielax",
+    "avatar": "https://github.com/Chielax-dev.png?size=96",
+    "url": "https://github.com/Chielax-dev",
+}
 COUNTER_JS = "https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"
 LANGS = ("zh", "en")
 
@@ -31,6 +37,7 @@ T = {
            "page_pv": "本期阅读 {} 次", "site_pv": "本站累计访问 {} 次", "site_uv": "访客 {} 人",
            "kl_title": "标普 500 指数日 K 线（近 {} 个交易日）", "kl_note": "红色为收涨，绿色为收跌。",
            "bars": "主要股指涨跌幅", "src": "来源", "data": "数据",
+           "by": "由 {} 编辑", "creator": "创作者", "creator_line": "每日早报由 {} 创建和编辑，每天早上自动更新。",
            "foot": "本站每天早上自动更新，不转载新闻正文；配图来自各报道发布方提供的缩略图，没有可用图片时用自动生成的封面。"
                    "行情和 K 线数据来自所注明的公开行情数据。访问统计由第三方服务“不蒜子”提供。"},
     "en": {"site": "Daily Brief", "archive": "Archive", "keys": "Key points", "top": "Top stories", "key": "Key",
@@ -39,6 +46,7 @@ T = {
            "page_pv": "{} views of this issue", "site_pv": "{} site visits", "site_uv": "{} visitors",
            "kl_title": "S&P 500 daily candles (last {} sessions)", "kl_note": "Green: closed up. Red: closed down.",
            "bars": "Major indexes, daily change", "src": "Source", "data": "Data",
+           "by": "Curated by {}", "creator": "Creator", "creator_line": "Daily Brief is created and curated by {}, and updated automatically every morning.",
            "foot": "Updated automatically every morning. No article text is reproduced; pictures are the publishers' own "
                    "thumbnails, or a generated cover when none is usable. Market data and candles come from the public "
                    "market data named. Visit counts by the third-party service Busuanzi."},
@@ -266,11 +274,21 @@ nav.bar .w{display:flex;align-items:center;gap:14px;height:56px}
 .links a{flex:none;font-size:14.5px;font-weight:600;color:var(--mut);padding:7px 11px;border-radius:999px;min-height:38px;display:inline-flex;align-items:center;gap:6px}
 .links a:hover,.links a[aria-current]{color:var(--ink);background:var(--soft);text-decoration:none}
 .links a .dot{width:7px;height:7px;border-radius:50%;background:var(--c)}
-.lang{flex:none;font-size:13.5px;font-weight:700;border:1px solid var(--rule);border-radius:999px;padding:6px 12px}
-.lang:hover{text-decoration:none;background:var(--soft)}
-@media(max-width:640px){nav.bar .w{height:auto;flex-wrap:wrap;padding-block:8px 6px;gap:6px 10px}.links{order:3;flex-basis:100%}.lang{margin-left:auto}}
+.lsw{flex:none;display:inline-flex;border:1.5px solid var(--ink);border-radius:999px;overflow:hidden;font-size:13.5px;font-weight:800}
+.lsw a{padding:6px 13px;min-height:34px;display:inline-flex;align-items:center;letter-spacing:.02em}
+.lsw a:hover{text-decoration:none;background:var(--soft)}
+.lsw a.on{background:var(--ink);color:var(--bg)}
+@media(max-width:640px){nav.bar .w{height:auto;flex-wrap:wrap;padding-block:8px 6px;gap:6px 10px}.links{order:3;flex-basis:100%}.lsw{margin-left:auto}}
+.by{display:inline-flex;align-items:center;gap:7px;color:var(--ink);font-weight:600}
+.av{border-radius:50%;background:var(--soft);object-fit:cover;flex:none}
+.by .av{width:22px;height:22px}
+.author{display:flex;gap:14px;align-items:center;background:var(--card);border-radius:14px;padding:14px 16px;margin-bottom:16px;max-width:560px}
+.author .av{width:48px;height:48px}
+.author b{font-size:16px;color:var(--ink);margin-right:8px}
+.author span{font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.08em}
+.author p{margin:2px 0 0;font-size:13.5px}
 .hd{padding-block:clamp(22px,4vw,40px) 6px}
-.dl{margin:0 0 8px;color:var(--mut);font-size:14px;display:flex;flex-wrap:wrap;gap:4px 12px}
+.dl{margin:0 0 8px;color:var(--mut);font-size:14px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px}
 .dl .tag{color:var(--acc);font-weight:700}
 h1{font:800 clamp(28px,4.2vw,46px)/1.18 var(--serif);margin:0 0 12px;max-width:26ch;letter-spacing:-.005em}
 html[lang=en] h1{max-width:32ch}
@@ -412,9 +430,29 @@ DESC = {"zh": "每天早上自动更新的中英文双语资讯站：头条、AI
 
 def nav(lang, links, switch_href, home_href):
     t = T[lang]
+    zh_href, en_href = ("#", switch_href) if lang == "zh" else (switch_href, "#")
+    pill = (f'<div class="lsw" role="group" aria-label="Language / 语言">'
+            f'<a href="{zh_href}" lang="zh-Hans"{" aria-current=page class=on" if lang == "zh" else ""}>中文</a>'
+            f'<a href="{en_href}" lang="en"{" aria-current=page class=on" if lang == "en" else ""}>EN</a></div>')
     return (f'<nav class="bar" aria-label="{e(t["site"])}"><div class="w"><a class="logo" href="{home_href}">{e(t["site"])}</a>'
-            f'<div class="links">{links}</div><a class="lang" href="{switch_href}" hreflang="{"en" if lang == "zh" else "zh-Hans"}">'
-            f'{e(t["switch"])}</a></div></nav>')
+            f'<div class="links">{links}</div>{pill}</div></nav>')
+
+
+def avatar(size):
+    return (f'<img class="av" src="{url(CREATOR["avatar"])}" alt="" width="{size}" height="{size}" '
+            f'loading="lazy" referrerpolicy="no-referrer">')
+
+
+def byline(lang):
+    return (f'<a class="by" href="{url(CREATOR["url"])}" target="_blank" rel="noopener">{avatar(22)}'
+            f'<span>{e(T[lang]["by"].format(CREATOR["name"]))}</span></a>')
+
+
+def author_card(lang):
+    t = T[lang]
+    return (f'<div class="author"><a href="{url(CREATOR["url"])}" target="_blank" rel="noopener">{avatar(48)}</a>'
+            f'<div><b><a href="{url(CREATOR["url"])}" target="_blank" rel="noopener">{e(CREATOR["name"])}</a></b>'
+            f'<span>{e(t["creator"])}</span><p>{e(t["creator_line"].format(CREATOR["name"]))}</p></div></div>')
 
 
 def has_lang(d, lang):
@@ -439,7 +477,7 @@ def issue_html(d, lang, root, switch_href, counter_on=True):
     claude = (d.get("auto") or {}).get("claude")
     body = f"""{nav(lang, links, switch_href, root + "index.html")}
 <header class="w hd" id="top">
-<p class="dl"><span>{e(long_date(d["date"], lang))}</span></p>
+<p class="dl"><span>{e(long_date(d["date"], lang))}</span>{byline(lang)}</p>
 <h1>{e(L(d.get("headline"), lang))}</h1>
 <p class="lede">{e(L(d.get("lede"), lang))}</p>
 {counter(lang, True)}
@@ -447,6 +485,7 @@ def issue_html(d, lang, root, switch_href, counter_on=True):
 <div class="w top"><div class="leads">{hero}</div>{keysh}</div>
 <main class="w">{body_secs}</main>
 <footer><div class="w">
+{author_card(lang)}
 <p>{e(L(d.get("coverage"), lang))}. {e(L(d.get("note"), lang))}</p>
 <p>{e(t["foot"])}</p>
 <p><a href="{root}archive.html">{e(t["archive_title"])}</a></p>
@@ -460,8 +499,9 @@ def archive_html(lang, entries, switch_href):
     rows = "".join(f'<li><a href="{href}">{e(long_date(date, lang))}</a><p>{e(head)}</p></li>'
                    for date, head, href in entries)
     body = f"""{nav(lang, f'<a href="index.html">{e(t["latest"])}</a>', switch_href, "index.html")}
-<header class="w hd"><h1>{e(t["archive_title"])}</h1>{counter(lang, False)}</header>
-<main class="w"><ul class="arch">{rows}</ul></main>"""
+<header class="w hd"><p class="dl">{byline(lang)}</p><h1>{e(t["archive_title"])}</h1>{counter(lang, False)}</header>
+<main class="w"><ul class="arch">{rows}</ul></main>
+<footer><div class="w">{author_card(lang)}</div></footer>"""
     return page(lang, f'{t["site"]} · {t["archive"]}', body, DESC[lang])
 
 

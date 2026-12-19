@@ -27,11 +27,21 @@ nav.bar .w{display:flex;align-items:center;gap:14px;height:56px}
 .links a{flex:none;font-size:14.5px;font-weight:600;color:var(--mut);padding:7px 11px;border-radius:999px;min-height:38px;display:inline-flex;align-items:center;gap:6px}
 .links a:hover,.links a[aria-current]{color:var(--ink);background:var(--soft);text-decoration:none}
 .links a .dot{width:7px;height:7px;border-radius:50%;background:var(--c)}
-.lang{flex:none;font-size:13.5px;font-weight:700;border:1px solid var(--rule);border-radius:999px;padding:6px 12px}
-.lang:hover{text-decoration:none;background:var(--soft)}
-@media(max-width:640px){nav.bar .w{height:auto;flex-wrap:wrap;padding-block:8px 6px;gap:6px 10px}.links{order:3;flex-basis:100%}.lang{margin-left:auto}}
+.lsw{flex:none;display:inline-flex;border:1.5px solid var(--ink);border-radius:999px;overflow:hidden;font-size:13.5px;font-weight:800}
+.lsw a{padding:6px 13px;min-height:34px;display:inline-flex;align-items:center;letter-spacing:.02em}
+.lsw a:hover{text-decoration:none;background:var(--soft)}
+.lsw a.on{background:var(--ink);color:var(--bg)}
+@media(max-width:640px){nav.bar .w{height:auto;flex-wrap:wrap;padding-block:8px 6px;gap:6px 10px}.links{order:3;flex-basis:100%}.lsw{margin-left:auto}}
+.by{display:inline-flex;align-items:center;gap:7px;color:var(--ink);font-weight:600}
+.av{border-radius:50%;background:var(--soft);object-fit:cover;flex:none}
+.by .av{width:22px;height:22px}
+.author{display:flex;gap:14px;align-items:center;background:var(--card);border-radius:14px;padding:14px 16px;margin-bottom:16px;max-width:560px}
+.author .av{width:48px;height:48px}
+.author b{font-size:16px;color:var(--ink);margin-right:8px}
+.author span{font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.08em}
+.author p{margin:2px 0 0;font-size:13.5px}
 .hd{padding-block:clamp(22px,4vw,40px) 6px}
-.dl{margin:0 0 8px;color:var(--mut);font-size:14px;display:flex;flex-wrap:wrap;gap:4px 12px}
+.dl{margin:0 0 8px;color:var(--mut);font-size:14px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px}
 .dl .tag{color:var(--acc);font-weight:700}
 h1{font:800 clamp(28px,4.2vw,46px)/1.18 var(--serif);margin:0 0 12px;max-width:26ch;letter-spacing:-.005em}
 html[lang=en] h1{max-width:32ch}
@@ -118,9 +128,10 @@ footer a{text-decoration:underline}
 </style>
 </head>
 <body>
-<nav class="bar" aria-label="每日早报"><div class="w"><a class="logo" href="index.html">每日早报</a><div class="links"><a href="index.html">最新一期</a></div><a class="lang" href="en/archive.html" hreflang="en">English</a></div></nav>
-<header class="w hd"><h1>往期早报</h1><p class="cnt">本站累计访问 <b id="busuanzi_value_site_pv">—</b> 次 · 访客 <b id="busuanzi_value_site_uv">—</b> 人</p></header>
+<nav class="bar" aria-label="每日早报"><div class="w"><a class="logo" href="index.html">每日早报</a><div class="links"><a href="index.html">最新一期</a></div><div class="lsw" role="group" aria-label="Language / 语言"><a href="#" lang="zh-Hans" aria-current=page class=on>中文</a><a href="en/archive.html" lang="en">EN</a></div></div></nav>
+<header class="w hd"><p class="dl"><a class="by" href="https://github.com/Chielax-dev" target="_blank" rel="noopener"><img class="av" src="https://github.com/Chielax-dev.png?size=96" alt="" width="22" height="22" loading="lazy" referrerpolicy="no-referrer"><span>由 Chielax 编辑</span></a></p><h1>往期早报</h1><p class="cnt">本站累计访问 <b id="busuanzi_value_site_pv">—</b> 次 · 访客 <b id="busuanzi_value_site_uv">—</b> 人</p></header>
 <main class="w"><ul class="arch"><li><a href="briefs/2026-12-19.html">2026 年 12 月 19 日 星期六</a><p>Anthropic市值首破2万亿美元，美国国会推翻特朗普否决，以色列在西岸展开大规模行动</p></li><li><a href="briefs/2026-12-15.html">2026 年 12 月 15 日 星期二</a><p>美股全线收跌约 1%，G20 峰会把伊朗问题推上台面</p></li></ul></main>
+<footer><div class="w"><div class="author"><a href="https://github.com/Chielax-dev" target="_blank" rel="noopener"><img class="av" src="https://github.com/Chielax-dev.png?size=96" alt="" width="48" height="48" loading="lazy" referrerpolicy="no-referrer"></a><div><b><a href="https://github.com/Chielax-dev" target="_blank" rel="noopener">Chielax</a></b><span>创作者</span><p>每日早报由 Chielax 创建和编辑，每天早上自动更新。</p></div></div></div></footer>
 <script>
 {
 const fail=i=>i.closest('.pic')?.classList.add('noimg');
