@@ -2,68 +2,68 @@
  "v": 2,
  "date": "2026-12-20",
  "auto": {
-  "generated_at": "2026-12-20T09:03:55+00:00",
+  "generated_at": "2026-12-20T15:54:06+00:00",
   "claude": "subscription"
  },
  "coverage": {
-  "zh": "收录纽约时间 12 月 18 日 22:03 以后发布的报道",
-  "en": "Stories published after Dec 18, 22:03 New York time"
+  "zh": "收录纽约时间 12 月 19 日 04:54 以后发布的报道",
+  "en": "Stories published after Dec 19, 04:54 New York time"
  },
  "note": {
   "zh": "本期由程序自动汇编：从各媒体公开的新闻源收集报道，由 Claude 根据标题和摘要写成中英文两版，未经人工逐条核对，详情请以原文为准。",
   "en": "Compiled automatically every evening: stories come from publishers' public news feeds, and Claude writes the English and Chinese editions from their headlines and summaries without line-by-line human review. See the original articles for details."
  },
  "headline": {
-  "zh": "以色列爆发迄今最大规模反政府示威，Anthropic 研究限制引发开源社区反弹",
-  "en": "Israel sees its biggest anti-government protest yet as Anthropic's research limits spark open-source backlash"
+  "zh": "OpenAI 称解决千禧年难题，乌克兰再袭克里米亚大桥，美股大幅反弹",
+  "en": "OpenAI Claims a Millennium Prize Solution, Ukraine Hits Kerch Bridge Again, Wall Street Rallies"
  },
  "lede": {
-  "zh": "以色列数千人封锁高速公路、点燃篝火，警方称43名警员受伤、45人被捕。美股在12月18日收盘时上涨，标普500指数涨1.46%，纳斯达克指数涨1.92%。",
-  "en": "Thousands of protesters in Israel blocked a highway and lit bonfires, with police saying 43 officers were injured and 45 people arrested. US stocks rose at the Dec 18 close, with the S&P 500 up 1.46% and the Nasdaq up 1.92%."
+  "zh": "OpenAI 称已解决又一道千禧年大奖难题，同时 Anthropic 限制 AI 研究的做法引发争议。乌克兰再次袭击克里米亚大桥，特拉维夫的反政府示威演变为暴力冲突，美股在12月18日收盘时大幅上涨。",
+  "en": "OpenAI says it has solved another Millennium Prize problem, while Anthropic's move to restrict AI research has drawn debate. Ukraine attacked the Kerch bridge again and anti-government protests in Tel Aviv turned violent, as US stocks closed sharply higher on Dec 18."
  },
  "top": {
   "zh": [
    [
-    "以色列示威",
-    "以色列迄今最大规模的反政府示威中，示威者封锁高速公路、点燃篝火，警方称43名警员受伤、45人被捕。"
+    "AI 数学",
+    "OpenAI 称已解决又一道千禧年大奖难题，但该说法尚待验证。"
    ],
    [
-    "开源反弹",
-    "针对 Anthropic 将限制用户开展大语言模型预训练研究，开源社区有人推出排除 Anthropic 的 MITNC 许可证。"
+    "AI 研究",
+    "Anthropic 限制 AI 研究的做法引发争议，英伟达官方账号公开表示困惑。"
    ],
    [
-    "美股上涨",
-    "美股在12月18日收盘时上涨，标普500指数报7,301.33点，涨1.46%，纳斯达克指数涨1.92%。"
+    "克里米亚",
+    "乌克兰三天内第二次袭击克里米亚大桥，欧洲多地接连出现事件，俄欧紧张局势升级。"
    ],
    [
-    "爱泼斯坦案",
-    "国会推翻了特朗普对《爱泼斯坦文件透明法案》的否决。"
+    "以色列",
+    "特拉维夫的反政府示威演变为暴力冲突，至少45人受伤，其中多为警察。"
    ],
    [
-    "科研反腐",
-    "中国科技部和国家科研基金的资金把关人接连被查，反腐风暴从国防专家扩大到知名民用科研人员。"
+    "美股",
+    "标普500指数12月18日收盘上涨1.46%至7,301.33点，纳斯达克上涨1.92%。"
    ]
   ],
   "en": [
    [
-    "Israel protest",
-    "In Israel's biggest anti-government protest yet, demonstrators blocked a highway and lit bonfires, and police say 43 officers were injured and 45 people arrested."
+    "AI math",
+    "OpenAI says it has solved another Millennium Prize problem, though the claim has yet to be verified."
    ],
    [
-    "Open-source backlash",
-    "After Anthropic said it would limit users' LLM pretraining research in its next Opus model, someone in the open-source community released the MITNC license that excludes Anthropic."
+    "AI research",
+    "Anthropic's restriction of AI research has sparked debate, and Nvidia's official account said it was confused by such limits."
    ],
    [
-    "Stocks rise",
-    "US stocks rose at the Dec 18 close, with the S&P 500 at 7,301.33, up 1.46%, and the Nasdaq up 1.92%."
+    "Crimea",
+    "Ukraine attacked the Kerch bridge for the second time in three days as incidents across Europe pointed to rising Russia-Europe tensions."
    ],
    [
-    "Epstein veto",
-    "Congress overrode President Trump's veto of the Epstein Files Transparency Act."
+    "Israel",
+    "Anti-government protests in Tel Aviv turned violent, with at least 45 people injured, many of them officers."
    ],
    [
-    "Science crackdown",
-    "Corruption probes into key funding gatekeepers at China's science ministry and national research fund show the crackdown widening from defence specialists to prominent civilian researchers."
+    "Markets",
+    "The S&P 500 closed up 1.46% at 7,301.33 on Dec 18, and the Nasdaq rose 1.92%."
    ]
   ]
  },
@@ -73,56 +73,72 @@
    "items": [
     {
      "title": {
-      "zh": "开源社区推出“MIT + NO Claude”许可证，限制 Anthropic 使用相关成果",
-      "en": "Open-source community launches 'MIT + NO Claude' license restricting Anthropic's use of covered work"
+      "zh": "OpenAI 称解决又一道千禧年大奖难题",
+      "en": "OpenAI Claims to Have Solved Another Millennium Prize Problem"
      },
      "summary": {
-      "zh": "针对 Anthropic 宣布将在下一代 Opus 模型中限制用户开展大语言模型预训练研究，开源社区有人推出名为 MITNC 的新许可证。该许可证在 MIT 许可证基础上，将 Anthropic 及其关联方、员工，以及 Claude、Claude Code 等产品列为排除对象，禁止其使用相关代码、论文、数据集、模型权重等进行训练、微调和评估。MITNC-1.0 属于源代码可用许可证，而非严格意义上的 OSI 开源许可证。",
-      "en": "In response to Anthropic's announcement that its next-generation Opus model will restrict users from doing LLM pretraining research, someone in the open-source community released a new license called MITNC. Built on the MIT license, it excludes Anthropic, its affiliates and employees, and products such as Claude and Claude Code, barring them from using the code, papers, datasets or model weights for training, fine-tuning and evaluation. MITNC-1.0 is a source-available license, not a strict OSI open-source license."
+      "zh": "OpenAI 表示已解决数学领域最棘手的未解难题之一，这一难题数十年来一直困扰着一些世界顶尖数学家。如果得到验证，这将为不断增加的 AI 突破性成果再添一例。这些成果正迅速改变该领域，让数学家们难以跟上。",
+      "en": "OpenAI says it has solved one of mathematics' most fiendish open problems, one that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements. These have rapidly upended the field and left mathematicians struggling to keep up."
      },
      "key": {
-      "zh": "开源社区以新许可证回应 Anthropic 的预训练研究限制。",
-      "en": "Open-source community answers Anthropic's pretraining-research limits with a new license."
+      "zh": "OpenAI 称解决难题，尚待验证",
+      "en": "OpenAI's claimed solution awaits verification"
      },
-     "source": "IT之家",
-     "link": "https://www.ithome.com/1/044/724.htm",
-     "date": "2026-12-20T02:09-05:00",
-     "image": {
-      "src": "https://img.ithome.com/newsuploadfiles/2026/12/85854353-bcf0-4f89-adc6-9b9e631f4049.jpg",
-      "credit": ""
-     },
+     "source": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+     "date": "2026-12-20T06:59-05:00",
+     "image": null,
      "lead": true
     },
     {
      "title": {
-      "zh": "Robinhood 推出智能体交易，支持 ChatGPT、Muse、Grok Bot",
-      "en": "Robinhood launches agentic trading for ChatGPT, Muse and Grok Bot"
+      "zh": "Anthropic 限制 AI 研究，是为了安全还是为了“削弱”对手？",
+      "en": "Is Anthropic Restricting AI Research for Safety, or to 'Kneecap' Competitors?"
      },
      "summary": {
-      "zh": "Robinhood 于12月17日宣布在 Muse、ChatGPT 和 Grok Bot 中推出智能体交易。用户可将智能体连接到 Robinhood MCP 服务器，用于研究资产、分析投资组合或支出、提议或发起交易。交易只能在与其他资产相互独立的专用账户中进行，通过 Muse 连接器和 ChatGPT 插件进行的所有智能体交易均需人工批准。",
-      "en": "Robinhood announced on Dec 17 that it is launching agentic trading in Muse, ChatGPT and Grok Bot. Users can connect their agents to the Robinhood MCP server to research assets, analyze portfolios or spending, and propose or initiate trades. Trading can only happen in a dedicated account kept separate from the customer's other assets, and all agentic trades through the Muse connector and ChatGPT plugin require human approval."
+      "zh": "TechCrunch 就 Anthropic 限制 AI 研究的做法提出疑问：这究竟是出于安全考虑，还是为了削弱竞争对手。Anthropic 表示，预计这一做法不会受欢迎。",
+      "en": "TechCrunch asks whether Anthropic's restrictions on AI research are about safety or about kneecapping its competitors. Anthropic said it expects this approach to be unpopular."
      },
      "key": {
-      "zh": "智能体只能动用隔离账户内的资金，部分交易需人工批准。",
-      "en": "Agents can only use funds in an isolated account, with human approval required for some trades."
+      "zh": "Anthropic 称其做法预计不受欢迎",
+      "en": "Anthropic expects its approach to be unpopular"
+     },
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+     "date": "2026-12-19T15:05-05:00",
+     "image": null,
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "英伟达官号称“试图限制研究让我们感到困惑”",
+      "en": "Nvidia Account Says Attempts to Restrict Research Leave It Confused"
+     },
+     "summary": {
+      "zh": "Anthropic 宣布限制 AI 研究后，英伟达官方 X 账号“NVIDIA AI”发文称“试图限制研究让我们感到困惑”，并配上黄仁勋此前的受访视频。埃隆·马斯克在帖下留言表示赞同。该视频是黄仁勋今年3月参加《Lex Fridman》播客的片段。",
+      "en": "After Anthropic announced limits on AI research, Nvidia's official X account 'NVIDIA AI' posted that attempts to restrict research confuse it, with an earlier interview video of CEO Jensen Huang. Elon Musk replied in agreement. The video is a clip from Huang's appearance on the Lex Fridman podcast in March."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
      },
      "source": "IT之家",
-     "link": "https://www.ithome.com/1/044/716.htm",
-     "date": "2026-12-20T01:49-05:00",
+     "link": "https://www.ithome.com/1/044/836.htm",
+     "date": "2026-12-20T09:45-05:00",
      "image": {
-      "src": "https://img.ithome.com/newsuploadfiles/2026/12/65d6986c-21c1-4345-a610-2e4c646084ca.png",
+      "src": "https://img.ithome.com/newsuploadfiles/2026/12/b702841a-9677-44bc-b21e-01b93eac789e.png",
       "credit": ""
      },
      "lead": false
     },
     {
      "title": {
-      "zh": "OpenAI 推出支持全双工视频的 GPT-Live-1.2",
-      "en": "OpenAI introduces GPT-Live-1.2 with full-duplex video"
+      "zh": "GPT-Live-1.2 发布，支持全双工视频",
+      "en": "OpenAI Introduces GPT-Live-1.2 with Full-Duplex Video"
      },
      "summary": {
-      "zh": "GPT-Live-1.2 为 ChatGPT 和 OpenAI API 带来全双工视频。它可以在倾听和实时回应用户的同时看到用户分享的内容。",
-      "en": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what users share while listening and responding in real time."
+      "zh": "GPT-Live-1.2 将全双工视频带入 ChatGPT 和 OpenAI API。它可以在倾听并实时回应用户的同时，看到用户分享的内容。",
+      "en": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
      },
      "key": {
       "zh": "",
@@ -139,34 +155,56 @@
     },
     {
      "title": {
-      "zh": "Grok Build 云端智能体新增 macOS 虚拟机和安卓模拟器支持",
-      "en": "Grok Build cloud agent adds macOS virtual machines and Android emulator support"
+      "zh": "北京人形中试验证平台实现“机器人造机器人”",
+      "en": "Beijing Humanoid Pilot Platform Achieves 'Robots Building Robots'"
      },
      "summary": {
-      "zh": "Grok Build 云端智能体新增 Beta 版 macOS 独立虚拟机，预装 Xcode 和 iOS 模拟器，智能体可自主构建、测试应用并提供截图和录屏。Linux 平台还新增嵌套虚拟化支持，可运行带完整硬件加速的安卓模拟器。",
-      "en": "The Grok Build cloud agent adds a beta standalone macOS virtual machine with Xcode and the iOS simulator preinstalled, where the agent can build and test apps and provide screenshots and screen recordings. On Linux it also adds nested virtualization, allowing Android emulators to run with full hardware acceleration."
+      "zh": "据新华社报道，北京人形机器人创新中心 CTO 唐剑介绍，该中试验证平台已实现“机器人造机器人”，完成头部轴承压装、芯片安装、航插头装配等7项核心工艺的自主精密作业。",
+      "en": "Xinhua reports that the CTO of the Beijing humanoid robot innovation center said its pilot verification platform has achieved 'robots building robots'. It autonomously performs seven core processes, including head bearing press-fitting, chip installation and aviation connector assembly."
      },
      "key": {
       "zh": "",
       "en": ""
      },
      "source": "IT之家",
-     "link": "https://www.ithome.com/1/044/775.htm",
-     "date": "2026-12-20T03:40-05:00",
+     "link": "https://www.ithome.com/1/044/835.htm",
+     "date": "2026-12-20T09:24-05:00",
      "image": {
-      "src": "https://img.ithome.com/newsuploadfiles/2026/12/a7548629-6e86-4f7a-8b74-4e9608da5808.png",
+      "src": "https://img.ithome.com/newsuploadfiles/2026/12/3a8eb702-3ee3-40fe-9ae6-12da0ab7958c.jpg?x-bce-process=image/watermark,text_QUnnlJ_miJA,type_RlpMYW5UaW5nSGVpU0JHQg==,size_28,color_ffffffdd,skw_1,skc_00000051,g_7,blr_50,bls_50,x_11,y_11",
       "credit": ""
      },
      "lead": false
     },
     {
      "title": {
-      "zh": "FAA 举报人称 AI 工具仓促推行，令空管员“困惑且沮丧”",
-      "en": "FAA whistleblower says AI rollout has left air traffic controllers 'confused and frustrated'"
+      "zh": "消息称 LG 电子击败博通，获得 Meta 视频编码 ASIC 芯片设计订单",
+      "en": "LG Reportedly Beats Broadcom to Design Meta's Video Encoding ASIC"
      },
      "summary": {
-      "zh": "一名联邦航空管理局空管员表示，名为 SMART 系统的 AI 工具被“仓促整合”，让他的同事们感到“困惑且沮丧”。",
-      "en": "An air traffic controller with the FAA said the hasty integration of an AI tool called the SMART system has left his colleagues confused and frustrated."
+      "zh": "据《韩国经济日报》报道，LG 电子正为 Meta 开发用于 Instagram 视频编码和转码的 ASIC 芯片，预计2027年下半年完成开发。报道称，LG 在二代芯片上战胜博通赢得了设计订单。",
+      "en": "The Korea Economic Daily reports that LG Electronics is developing an ASIC for Meta for Instagram video encoding and transcoding, expected to be completed in the second half of 2027. LG reportedly beat Broadcom to win the design order for the second-generation chip."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "IT之家",
+     "link": "https://www.ithome.com/1/044/828.htm",
+     "date": "2026-12-20T08:24-05:00",
+     "image": {
+      "src": "https://img.ithome.com/newsuploadfiles/2026/7/c1f4b93a-4a39-4e56-b228-25a4804bbf86.png",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "FAA 举报人称 AI 推广令空管员“困惑且沮丧”",
+      "en": "FAA Whistleblower Says AI Rollout Leaves Air Traffic Controllers 'Confused and Frustrated'"
+     },
+     "summary": {
+      "zh": "一名美国联邦航空管理局的空管员称，名为 SMART 系统的 AI 工具被“仓促整合”，让同事们感到“困惑且沮丧”。",
+      "en": "An air traffic controller with the FAA said the 'hasty integration' of an AI tool called the SMART system has left his colleagues 'confused and frustrated'."
      },
      "key": {
       "zh": "",
@@ -183,12 +221,12 @@
     },
     {
      "title": {
-      "zh": "OpenAI 衡量智能体参与的 AI 研究中的人类监督",
-      "en": "OpenAI measures human oversight of agent-mediated AI research"
+      "zh": "OpenAI 衡量人类对智能体 AI 研究的监督程度",
+      "en": "OpenAI Measures Human Oversight of Agent-Mediated AI Research"
      },
      "summary": {
-      "zh": "OpenAI 追踪 Codex 在设计实验时所做的决定，以及研究人员能多大程度上识别这些决定，以此衡量 AI 研究中的人类监督。",
-      "en": "OpenAI measures human oversight in AI research by tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+      "zh": "OpenAI 衡量 AI 研究中的人类监督，追踪 Codex 在设计实验时做出的决策，以及研究人员能识别这些决策的频率。",
+      "en": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
      },
      "key": {
       "zh": "",
@@ -206,11 +244,11 @@
     {
      "title": {
       "zh": "OpenAI 介绍 ChatGPT 中“智能界面”的构建方式",
-      "en": "OpenAI explains how it built Intelligent UI in ChatGPT"
+      "en": "How OpenAI Built Intelligent UI in ChatGPT"
      },
      "summary": {
-      "zh": "OpenAI 介绍了 ChatGPT 中 Intelligent UI 的构建方式，涉及新的响应格式、服务器端编译器、客户端运行时和各平台原生渲染器。",
-      "en": "OpenAI describes how it built Intelligent UI in ChatGPT using a new response format, a server-side compiler, a client runtime and platform-native renderers."
+      "zh": "OpenAI 介绍了如何借助新的响应格式、服务器端编译器、客户端运行时和平台原生渲染器，在 ChatGPT 中构建“智能界面”。",
+      "en": "OpenAI explains how it built Intelligent UI in ChatGPT using a new response format, a server-side compiler, a client runtime and platform-native renderers."
      },
      "key": {
       "zh": "",
@@ -227,12 +265,12 @@
     },
     {
      "title": {
-      "zh": "The Verge 年终回顾：AI 变强了，反弹也更猛了",
-      "en": "The Verge's year-end review: AI got better, and the backlash got worse"
+      "zh": "AI 变强的一年，反弹也更强烈",
+      "en": "The Year AI Got Better, and the Backlash Got Worse"
      },
      "summary": {
-      "zh": "The Verge 资深 AI 记者 Hayden Field 参与年终 AI 回顾，回答读者的提问。文中称，今年 AI 从聊天机器人走向智能体，模型能力大幅提升。",
-      "en": "Verge senior AI reporter Hayden Field joins an end-of-year AI review answering reader questions. The piece says this was the year AI went from chatbots to agents, as models became markedly more capable."
+      "zh": "The Verge 的 AI 记者 Hayden Field 回来做年终 AI 回顾。节目称，今年 AI 从聊天机器人走向智能体，模型能力大幅提升。",
+      "en": "The Verge's senior AI reporter Hayden Field returns for an end-of-year AI review. It says this was the year AI went from chatbots to agents and the models got shockingly more capable."
      },
      "key": {
       "zh": "",
@@ -249,8 +287,8 @@
     }
    ],
    "tagline": {
-    "zh": "Anthropic 的研究限制引发开源社区反弹，各家继续推出智能体相关功能。",
-    "en": "Anthropic's research limits drew an open-source backlash while firms kept rolling out agent features."
+    "zh": "OpenAI 的数学突破说法与 Anthropic 限制 AI 研究的争论，是今天 AI 领域的两条主线。",
+    "en": "OpenAI's math claim and the argument over Anthropic's limits on AI research are today's two main AI threads."
    },
    "name": {
     "zh": "AI 与科技",
@@ -262,16 +300,57 @@
    "items": [
     {
      "title": {
-      "zh": "从暴跌到反弹：华尔街动荡一周的回顾",
-      "en": "From market rout to rally: Wall Street's wild week in stocks"
+      "zh": "股市冲出回调区间，看多者为何仍不乐观",
+      "en": "Stocks Surge Out of Correction Territory, and Why That's Bad News for Bulls"
      },
      "summary": {
-      "zh": "CNBC 回顾了华尔街动荡的一周。报道称，上周的波动再次说明，持有充足现金，并在他人抛售时有纪律地投入，是有价值的。截至12月18日收盘，标普500指数报7,301.33点，上涨1.46%。",
-      "en": "CNBC looks back at Wall Street's wild week, saying the volatility reinforced the value of holding ample cash and having the discipline to deploy it when others are selling. At the Dec 18 close the S&P 500 stood at 7,301.33, up 1.46%."
+      "zh": "MarketWatch 称，股市刚刚冲出回调区间。逆向分析师仍认为市场趋势向下，并认为这对多头其实是坏消息。",
+      "en": "MarketWatch says stocks have just surged out of correction territory. Contrarian analysts continue to believe the market's trend is down, which they see as bad news for the bulls."
      },
      "key": {
-      "zh": "一周剧烈波动后，美股在12月18日收涨。",
-      "en": "US stocks closed higher on Dec 18 after a volatile week."
+      "zh": "逆向分析师仍认为趋势向下",
+      "en": "Contrarians still see a downtrend"
+     },
+     "source": "MarketWatch",
+     "link": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
+     "date": "2026-12-20T08:00-05:00",
+     "image": null,
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "美光如何成为美国最赚钱的公司之一",
+      "en": "How Micron Became One of America's Biggest Moneymakers"
+     },
+     "summary": {
+      "zh": "MarketWatch 用三张图表分析美光的盈利能力。在标普500成分股中，明年只有英伟达的营业利润预计超过美光。",
+      "en": "MarketWatch uses three charts to look at Micron's profitability. Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year."
+     },
+     "key": {
+      "zh": "明年仅英伟达营业利润预计超过美光",
+      "en": "Only Nvidia set to out-earn Micron next year"
+     },
+     "source": "MarketWatch",
+     "link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+     "date": "2026-12-20T10:01-05:00",
+     "image": {
+      "src": "https://images.mktw.net/im-37186273",
+      "credit": "MarketWatch photo illustration/iStockphoto"
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "从暴跌到反弹：华尔街动荡一周回顾",
+      "en": "From Market Rout to Rally: Navigating Wall Street's Wild Week"
+     },
+     "summary": {
+      "zh": "CNBC 称，上周的波动凸显了保持充足现金、并在他人抛售时有纪律地投入资金的价值。",
+      "en": "CNBC says last week's volatility reinforced the value of keeping ample cash and having the discipline to deploy it when others are selling."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
      },
      "source": "CNBC",
      "link": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
@@ -280,116 +359,75 @@
       "src": "https://image.cnbcfm.com/api/v1/image/108567410-17968362202026-12-09t170649z_1235528312_rc2d4pa4ecpt_rtrmadp_0_usa-stocks.jpeg?v=1796836295&w=1920&h=1080",
       "credit": ""
      },
-     "lead": true
-    },
-    {
-     "title": {
-      "zh": "美国士兵因马杜罗突袭行动相关 Polymarket 下注案被判电信欺诈罪",
-      "en": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid"
-     },
-     "summary": {
-      "zh": "Gannon Ken Van Dyke 在与马杜罗突袭行动相关的 Polymarket 下注案中被判电信欺诈罪成立。他被指控下注交易，另外四项指控被判无罪。",
-      "en": "Gannon Ken Van Dyke was convicted of wire fraud in the Polymarket bets case tied to the Maduro raid. He was acquitted of four other charges related to trades he was accused of placing."
-     },
-     "key": {
-      "zh": "一项电信欺诈罪名成立，另四项指控被判无罪。",
-      "en": "Convicted of wire fraud, acquitted of four other charges."
-     },
-     "source": "CNBC",
-     "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-     "date": "2026-12-18T23:28-05:00",
-     "image": {
-      "src": "https://image.cnbcfm.com/api/v1/image/108296877-1777038905299-Prediction_Markets_Explainer-26099732446186-AP.jpg?v=1777038976&w=1920&h=1080",
-      "credit": ""
-     },
      "lead": false
     },
     {
      "title": {
-      "zh": "美国银行称网络安全股是几乎任何情形下都能获胜的“反 AI 交易”",
-      "en": "BofA calls cybersecurity stocks a 'contra-AI trade' built to win in almost any scenario"
+      "zh": "股市能否上演18年未见的圣诞奇迹？",
+      "en": "Can Stocks Pull Off a Christmas Miracle Not Seen in 18 Years?"
      },
      "summary": {
-      "zh": "一位分析师称，无论 AI 支出加速、持平还是放缓，需求都会保持，因为强大的模型仍会落入攻击者手中。",
-      "en": "An analyst says demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers."
+      "zh": "MarketWatch 称，投资者在圣诞节前最大的愿望是12月能够不亏。",
+      "en": "MarketWatch says all investors want for Christmas is to break even in December."
      },
      "key": {
       "zh": "",
       "en": ""
      },
      "source": "MarketWatch",
-     "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-     "date": "2026-12-19T14:31-05:00",
-     "image": null,
+     "link": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
+     "date": "2026-12-20T09:59-05:00",
+     "image": {
+      "src": "https://images.mktw.net/im-07525768",
+      "credit": "MarketWatch photo illustration/iStockphoto"
+     },
      "lead": false
     },
     {
      "title": {
-      "zh": "借助 AI，《GTA VI》盗版主机版在 PC 上跑了起来",
-      "en": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI"
+      "zh": "航空公司前所未有地押注富裕旅客",
+      "en": "Airlines Bet on the Rich Like Never Before"
      },
      "summary": {
-      "zh": "在官方尚未发行 PC 版的情况下，玩家借助 AI 让《GTA VI》在 PC 上运行。分析师预计这对未来 PC 平台销量影响不大。",
-      "en": "With no official PC release, fans are using AI to get GTA VI running on PCs, though analysts expect little impact on future sales on the platform."
+      "zh": "包括联合航空和达美航空在内的航空公司表示，高端旅行是未来保持稳定利润的关键。",
+      "en": "Airlines including United and Delta say premium travel is the key to steady profits in the future."
      },
      "key": {
       "zh": "",
       "en": ""
      },
      "source": "CNBC",
-     "link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-     "date": "2026-12-19T09:59-05:00",
+     "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+     "date": "2026-12-20T08:08-05:00",
      "image": null,
      "lead": false
     },
     {
      "title": {
-      "zh": "我让 AI 机器人替我打电话，结果如何",
-      "en": "I asked an AI bot to make my phone calls. Here's what happened"
+      "zh": "AI 冲击网络安全，漏洞赏金猎人应对行业剧变",
+      "en": "As AI Upends Cybersecurity, Bug Bounty Hunters Navigate a Changing Industry"
      },
      "summary": {
-      "zh": "BBC 报道称，AI 机器人正代表人类拨打数以百万计的电话，但同时有警示。",
-      "en": "The BBC reports that AI bots are making phone calls on behalf of humans in their millions, but there is a warning."
+      "zh": "软件维护者担心，数量不断增加的漏洞会导致重大网络安全事件。2025年，Daniel Stenberg 等维护者开始描述一种令人担忧的趋势：AI 生成的“垃圾报告”看似专业，实则毫无意义。",
+      "en": "Software maintainers worry that an ever-increasing number of bugs will lead to major cybersecurity breaches. In 2025, maintainers like Daniel Stenberg began describing a worrying trend: AI-produced 'slop reports' that are just technical enough to be plausible but in the end nonsense."
      },
      "key": {
       "zh": "",
       "en": ""
      },
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-19T19:40-05:00",
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+     "date": "2026-12-20T09:00-05:00",
      "image": {
-      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
-      "credit": ""
-     },
-     "lead": false
-    },
-    {
-     "title": {
-      "zh": "食物银行缓解圣诞焦虑",
-      "en": "The food banks relieving Christmas anxiety"
-     },
-     "summary": {
-      "zh": "一家食物银行表示今年“异常繁忙，圣诞前后似乎更糟”。",
-      "en": "A food bank says it is incredibly busy this year and that it seems to get worse around Christmas time."
-     },
-     "key": {
-      "zh": "",
-      "en": ""
-     },
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-20T01:47-05:00",
-     "image": {
-      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/42f0/live/9c0d2f50-f96c-11f1-aa4a-73337801dd7a.jpg",
-      "credit": ""
+      "src": "https://i.guim.co.uk/img/media/82a7df93003efe65c8d2c6044b2c4d64bb620cc6/508_0_4770_3818/master/4770.jpg?width=700&quality=85&auto=format&fit=max&s=20e3429de03a2cea77c8c40a2dc9ff5b",
+      "credit": "Photograph: Mike Ngo Photography/wwwintechchat.com Photograph: Mike Ngo Photogra…"
      },
      "lead": false
     }
    ],
    "tagline": {
-    "zh": "一周剧烈波动后美股反弹，投资者话题转向现金与对冲 AI 的布局。",
-    "en": "Stocks rebounded after a volatile week, with talk turning to cash and hedges against AI spending."
+    "zh": "美股在剧烈波动的一周后反弹，但分析人士对后市仍有分歧。",
+    "en": "Stocks rebounded after a volatile week, but analysts remain split on what comes next."
    },
    "name": {
     "zh": "商业与市场",
@@ -724,77 +762,55 @@
    "items": [
     {
      "title": {
-      "zh": "以色列迄今最大规模反对新政府示威致数十人受伤",
-      "en": "Dozens injured at Israel's biggest protest yet against new government"
+      "zh": "乌克兰再袭克里米亚大桥，俄欧紧张局势升级",
+      "en": "Ukraine Launches Fresh Attack on Kerch Bridge as Russia-Europe Tensions Rise"
      },
      "summary": {
-      "zh": "示威者点燃篝火并封锁一条高速公路。警方称有43名警员受伤、45人被捕。据 NPR 报道，这是总理埃森科特本月上任以来规模最大的集会，当局还加强了对针对阿拉伯公民的暴力的警告。",
-      "en": "Demonstrators lit bonfires and blocked a highway, and police say 43 officers were injured and 45 people arrested. NPR reports it was the largest rally since Prime Minister Gadi Eisenkot took office earlier this month, and authorities stepped up warnings against violence targeting Arab citizens."
+      "zh": "周日，乌克兰三天内第二次袭击连接被并吞的克里米亚与俄罗斯的克里米亚大桥。与此同时，欧洲其他地方发生的一系列事件强烈显示，莫斯科正试图激进地加剧紧张局势，以削弱欧洲的支持。BBC 称，大桥上的铁路服务已暂停，官员正在检查结构是否受损。",
+      "en": "Ukraine attacked the Kerch bridge linking annexed Crimea to Russia for the second time in three days on Sunday. A series of incidents elsewhere in Europe strongly indicated that Moscow was seeking to aggressively heighten tensions to erode the continent's support. The BBC says rail services across the bridge are suspended while officials inspect it for damage."
      },
      "key": {
-      "zh": "警方称43名警员受伤、45人被捕。",
-      "en": "Police say 43 officers injured and 45 people arrested."
-     },
-     "source": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
-     "date": "2026-12-19T21:13-05:00",
-     "image": {
-      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26354012916098-1797727494.jpg?resize=1920%2C1440",
-      "credit": ""
-     },
-     "lead": true
-    },
-    {
-     "title": {
-      "zh": "国会推翻特朗普对爱泼斯坦文件法案的否决；卢特尼克在英伟达问题上遭严厉质询",
-      "en": "Congress overrides Trump's Epstein veto; Lutnick grilled on Nvidia"
-     },
-     "summary": {
-      "zh": "国会推翻了特朗普对《爱泼斯坦文件透明法案》的否决，此前他指责议员患有“爱泼斯坦怯场症”。商务部长卢特尼克则在有关英伟达的听证会上表现不佳。",
-      "en": "Congress overrode President Trump's veto of the Epstein Files Transparency Act after he accused lawmakers of having the 'Epstein yips.' Commerce Secretary Howard Lutnick had a rough hearing on Nvidia."
-     },
-     "key": {
-      "zh": "国会推翻了特朗普对该法案的否决。",
-      "en": "Congress overrode Trump's veto of the bill."
-     },
-     "source": "NPR",
-     "link": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia",
-     "date": "2026-12-19T07:37-05:00",
-     "image": {
-      "src": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
-      "credit": ""
-     },
-     "lead": true
-    },
-    {
-     "title": {
-      "zh": "美军打击疑似毒品船只，加勒比海4人死亡，太平洋3人幸存",
-      "en": "US strikes on alleged drug boats kill four in Caribbean while three survive in Pacific"
-     },
-     "summary": {
-      "zh": "美军称周六对加勒比海一艘小船的致命打击造成4人死亡，另一次针对东太平洋船只的袭击中有3人幸存。这是特朗普政府针对疑似毒贩的致命行动的最新两起。",
-      "en": "The US military says a lethal strike on a small boat in the Caribbean Sea on Saturday killed four people, while a separate attack on a vessel in the eastern Pacific left three survivors. They are the latest in the Trump administration's deadly campaign against alleged drug traffickers."
-     },
-     "key": {
-      "zh": "加勒比海4人死亡，东太平洋3人幸存。",
-      "en": "Four killed in the Caribbean; three survive in the Pacific."
+      "zh": "三天内第二次袭击克里米亚大桥",
+      "en": "Second Kerch bridge attack in three days"
      },
      "source": "The Guardian",
-     "link": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
-     "date": "2026-12-19T17:47-05:00",
+     "link": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+     "date": "2026-12-20T10:28-05:00",
      "image": {
-      "src": "https://i.guim.co.uk/img/media/70490da989c7b82acc4fce94e7a1c942e39275ff/296_180_2394_1917/master/2394.jpg?width=700&quality=85&auto=format&fit=max&s=3c6614508a2f255d149aa3cf9a9cd5df",
-      "credit": "Photograph: U.S. Southern Command Photograph: U.S."
+      "src": "https://i.guim.co.uk/img/media/3163c314c6715f970868debfa10e8bd805cd52d0/1627_0_7062_5650/master/7062.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=13a3991f15fe34252e23d52f7e6f7fea",
+      "credit": ""
      },
-     "lead": false
+     "lead": true
     },
     {
      "title": {
-      "zh": "罗马尼亚指责俄罗斯袭击其水域内三艘货船",
-      "en": "Romania accuses Russia of attacking three cargo ships in its waters"
+      "zh": "以色列安全部长指责内塔尼亚胡“煽动仇恨”，特拉维夫示威致至少45人受伤",
+      "en": "Israeli Security Minister Accuses Netanyahu of 'Inciting Hatred' Against Police Amid Protests"
      },
      "summary": {
-      "zh": "罗马尼亚指责俄罗斯袭击该北约国家水域内的三艘货船。欧洲各国对俄罗斯针对支持乌克兰国家的举动日益担忧。",
+      "zh": "特拉维夫一夜示威后，至少45人受伤，其中包括许多警察。警方出动水炮、骑警和闪光弹驱散人群。以色列安全部长指责内塔尼亚胡对警察“煽动仇恨”。",
+      "en": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv. Police used water cannon, mounted officers and stun grenades to disperse the crowds. Israel's security minister accused Netanyahu of 'inciting hatred' against police."
+     },
+     "key": {
+      "zh": "特拉维夫示威致至少45人受伤",
+      "en": "At least 45 injured in Tel Aviv protests"
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+     "date": "2026-12-20T10:28-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/fb1692c1fedc4ae4b626a6b466f224ff30f64ba8/371_0_4299_3440/master/4299.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=1112e04762a8845f0f8c8a0b44bb932d",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "罗马尼亚指责俄罗斯攻击其水域内三艘货船",
+      "en": "Romania Accuses Russia of Attacking Three Cargo Ships in Its Waters"
+     },
+     "summary": {
+      "zh": "罗马尼亚指责俄罗斯在这个北约国家的水域内攻击了三艘货船。欧洲各地对俄罗斯针对支持乌克兰国家的举动日益担忧。",
       "en": "Romania accuses Russia of attacking three cargo ships in the waters of the Nato country. Concern has been growing across Europe over Russian moves against countries backing Ukraine."
      },
      "key": {
@@ -812,12 +828,12 @@
     },
     {
      "title": {
-      "zh": "特朗普称2027年将与金正恩会晤，并警告可能削减驻韩美军",
-      "en": "Trump says he expects to meet Kim Jong Un in 2027, warns of cutting US troops in South Korea"
+      "zh": "特朗普称2027年将与金正恩会晤，警告可能削减驻韩美军",
+      "en": "Trump Says He Expects to Meet Kim Jong Un in 2027, Warns of Cutting US Troops in South Korea"
      },
      "summary": {
-      "zh": "特朗普12月18日表示预计明年会与金正恩会晤。他还警告访美的韩国总统李在明要缩小贸易逆差，并称美军可能撤出韩国。",
-      "en": "Trump said on Dec 18 he expects to meet Kim Jong Un next year. He also warned visiting South Korean President Lee Jae-myung to narrow the trade deficit and claimed US troops could withdraw from South Korea."
+      "zh": "特朗普12月18日表示，预计明年会和金正恩会晤。他还警告正在美国访问的韩国总统李在明，要求缩小贸易逆差，并称美军可能撤出韩国。",
+      "en": "Trump said on Dec 18 that he expects to meet Kim Jong Un next year. He also warned visiting South Korean President Lee Jae-myung to narrow the trade deficit and claimed US troops could leave South Korea."
      },
      "key": {
       "zh": "",
@@ -831,12 +847,75 @@
     },
     {
      "title": {
-      "zh": "日本批准大幅增加防卫开支，称面临“强烈危机感”",
-      "en": "Japan approves a major defence spending increase, citing a 'strong sense of crisis'"
+      "zh": "真主党支持者涌入贝鲁特举行反政府抗议",
+      "en": "Hezbollah Supporters Stream into Beirut for Anti-Government Protest"
      },
      "summary": {
-      "zh": "该计划称中国是日本“最大的战略挑战”，北京则指责东京威胁区域和平。",
-      "en": "The plan calls China Japan's 'greatest strategic challenge,' while Beijing accuses Tokyo of threatening regional peace."
+      "zh": "周日，数千名黎巴嫩真主党支持者在贝鲁特举行数周来最大规模的反政府示威，双方的权力斗争正在加剧。",
+      "en": "On Sunday, thousands of supporters of Hezbollah held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+     "date": "2026-12-20T08:41-05:00",
+     "image": {
+      "src": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7842x4411+0+587/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F8a%2Fcfce4f3242f59b2aa318f796a9ee%2Fap26354332692069.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "古巴警告美国入侵：特朗普会推翻其共产党政府吗？",
+      "en": "Cuba Warns Against US Invasion: Will Trump Topple Its Communist Government?"
+     },
+     "summary": {
+      "zh": "在有报道称美国可能采取军事行动之际，古巴总统迪亚斯-卡内尔表示，入侵者将面临“人间地狱”。",
+      "en": "Cuban President Diaz-Canel says invaders will face 'hell on earth' as reports of potential US military action circulate."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
+     "date": "2026-12-20T10:29-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "特朗普的伊朗困境：“不战不和”有效吗？",
+      "en": "Trump's Iran Dilemma: Is 'No War, No Peace' Working?"
+     },
+     "summary": {
+      "zh": "分析人士瓦利·纳斯尔认为，特朗普无法与伊朗签署协议，因为这在国内“政治代价高昂”。",
+      "en": "Analyst Vali Nasr argues that Trump cannot sign a deal with Iran because it would be 'politically costly' at home."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
+     "date": "2026-12-20T10:16-05:00",
+     "image": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797779749.jpg?resize=1920%2C1080&quality=80",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "日本批准大幅增加防卫开支，称面临“强烈危机感”",
+      "en": "Japan Approves Major Defense Spending Increase, Citing 'Strong Sense of Crisis'"
+     },
+     "summary": {
+      "zh": "日本批准大幅增加防卫开支。该计划称中国是日本“最大的战略挑战”，北京则指责东京威胁区域和平。",
+      "en": "Japan has approved a major increase in defense spending. The plan calls China Japan's 'greatest strategic challenge', and Beijing accuses Tokyo of threatening regional peace."
      },
      "key": {
       "zh": "",
@@ -854,11 +933,11 @@
     {
      "title": {
       "zh": "美国扩大出口管制清单，台湾实体罕见入列",
-      "en": "US expands export control list, with Taiwanese entities rarely included"
+      "en": "US Expands Export Control List, with Taiwanese Entities Rarely Included"
      },
      "summary": {
-      "zh": "美国商务部12月18日宣布在出口管制清单上新增47个企业及个人，多个台湾实体罕见入列。",
-      "en": "The US Commerce Department announced on Dec 18 that it added 47 companies and individuals to its export control list, with several Taiwanese entities included in a rare move."
+      "zh": "美国商务部12月18日宣布，在出口管制清单上新增47个企业及个人，多个台湾实体罕见入列。",
+      "en": "The US Commerce Department announced on Dec 18 that it added 47 companies and individuals to its export control list, with several Taiwanese entities rarely included."
      },
      "key": {
       "zh": "",
@@ -875,71 +954,27 @@
     },
     {
      "title": {
-      "zh": "伊拉克民兵抗议政府的解除武装令",
-      "en": "Iraqi militias protest government disarmament order"
+      "zh": "第119届国会收官：参议院通宵工作",
+      "en": "Senate Burns the Midnight Oil in Last Gasp of 119th Congress"
      },
      "summary": {
-      "zh": "伊拉克政府下达解除武装令后，真主党旅的支持者在巴士拉集会抗议。",
-      "en": "Supporters of Iraq's Kataib Hezbollah rallied in Basra after the government issued a disarmament order."
+      "zh": "参议院于周日凌晨结束今年的工作。他们通过了大学体育联邦改革法案，但未通过年度国防法案。",
+      "en": "The Senate wrapped up work for the year in the early hours of Sunday. It approved a federal overhaul for college sports but did not pass an annual defense bill."
      },
      "key": {
       "zh": "",
       "en": ""
      },
-     "source": "Al Jazeera",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
-     "date": "2026-12-19T20:00-05:00",
-     "image": {
-      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-1797728373.jpg?resize=1920%2C1080&quality=80",
-      "credit": ""
-     },
-     "lead": false
-    },
-    {
-     "title": {
-      "zh": "伯纳姆要求针对查尔斯国王的匿名爆料“立即停止”",
-      "en": "Burnham demands anonymous briefings against King Charles 'stop immediately'"
-     },
-     "summary": {
-      "zh": "围绕废除上议院计划的争议周六进一步升级，首相安迪·伯纳姆表示，未经授权的针对查尔斯国王的爆料必须“立即停止”，但他拒绝了展开泄密调查的呼吁。",
-      "en": "As the row over his plan to abolish the House of Lords deepened on Saturday, Andy Burnham said unauthorised briefings against King Charles must stop immediately, while resisting calls for a leak inquiry."
-     },
-     "key": {
-      "zh": "",
-      "en": ""
-     },
-     "source": "The Guardian",
-     "link": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
-     "date": "2026-12-19T15:11-05:00",
-     "image": {
-      "src": "https://i.guim.co.uk/img/media/583bcc1313ca61cbac4607d6d50a604fcb581226/369_0_4531_3624/master/4531.jpg?width=700&quality=85&auto=format&fit=max&s=cb7a3cffc2abd557127b21b87642774e",
-      "credit": "Photograph: Aaron Chown/PA Photograph: Aaron Chown/PA Photograph: Aaron Chown/PA"
-     },
-     "lead": false
-    },
-    {
-     "title": {
-      "zh": "四部门约谈哈尔滨官员，病猪肉事件追查升级",
-      "en": "Four agencies summon Harbin officials as the diseased pork probe escalates"
-     },
-     "summary": {
-      "zh": "在公众对食品安全普遍担忧后，中国四个部门约谈哈尔滨市政府相关官员，要求调查涉嫌非法屠宰和销售濒死病猪的事件。",
-      "en": "After widespread public concern over food safety, four Chinese agencies summoned Harbin city government officials and demanded an investigation into the alleged illegal slaughter and sale of dying diseased pigs."
-     },
-     "key": {
-      "zh": "",
-      "en": ""
-     },
-     "source": "德国之声中文",
-     "link": "https://www.dw.com/zh/四部门约谈哈尔滨官员，病猪肉事件追查升级/a-80265998?maca=chi-rss-chi-all-1127-rdf",
-     "date": "2026-12-19T06:50-05:00",
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+     "date": "2026-12-20T10:23-05:00",
      "image": null,
      "lead": false
     }
    ],
    "tagline": {
-    "zh": "以色列局势紧张，美国国会与白宫就爱泼斯坦文件交锋，欧洲安全担忧上升。",
-    "en": "Tension in Israel, a Congress-White House clash over the Epstein files, and rising security worries in Europe."
+    "zh": "俄乌冲突外溢欧洲、以色列示威转为暴力，是今天国际新闻的焦点。",
+    "en": "Spillover from the Russia-Ukraine war in Europe and violent protests in Israel dominate world news today."
    },
    "name": {
     "zh": "国际",
@@ -951,16 +986,16 @@
    "items": [
     {
      "title": {
-      "zh": "中国科研反腐扩大到民用研究人员，下一个是谁？",
-      "en": "China widens science corruption net to civilian researchers. So who is next?"
+      "zh": "中国科研反腐扩大到民用领域研究人员，下一个是谁？",
+      "en": "China Widens Science Corruption Net to Civilian Researchers. Who Is Next?"
      },
      "summary": {
-      "zh": "针对科技部和国家科研基金资金把关人的一系列腐败调查，表明科研高层将受到更深的冲击。这场历史性的整肃已从国防专家扩大到知名民用科研人员。",
-      "en": "A flurry of corruption investigations targeting key funding gatekeepers at China's science ministry and national research fund points to deeper fallout across top scientific ranks. The historic crackdown has expanded from defence specialists to prominent civilian researchers."
+      "zh": "针对科技部和国家科研基金关键资金把关人的一系列腐败调查，预示着中国科研高层将受到更深远的影响。这场历史性的整肃已从国防专家扩大到知名民用研究人员。",
+      "en": "A flurry of corruption investigations targeting key funding gatekeepers at China's science ministry and national research fund points to deeper fallout across the country's top scientific ranks. The historic crackdown has expanded from defence specialists to prominent civilian researchers."
      },
      "key": {
-      "zh": "科研反腐从国防领域扩大到民用研究人员。",
-      "en": "The science crackdown spreads from defence to civilian researchers."
+      "zh": "反腐从国防专家扩大到民用研究人员",
+      "en": "Crackdown spreads from defence to civilian researchers"
      },
      "source": "SCMP",
      "link": "https://www.scmp.com/news/china/politics/article/3378441/china-widens-science-corruption-net-civilian-researchers-so-who-next",
@@ -969,38 +1004,35 @@
       "src": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/29c204f6-b765-4418-92d1-fa1eb6a5c655_f0f6f756.jpg?itok=2JhRkj1u&v=1797490785",
       "credit": ""
      },
-     "lead": true
-    },
-    {
-     "title": {
-      "zh": "福建舰据称为舰载机配备鹰击-15超音速导弹",
-      "en": "China's Fujian carrier expands strike mix with YJ-15 supersonic missile"
-     },
-     "summary": {
-      "zh": "中国似乎已开始为舰载战斗机配备新型超音速反舰导弹，进一步扩大海军航空兵的打击能力。此举可能提升解放军海军舰载机在离中国海岸更远处威胁对手舰艇的能力。",
-      "en": "China appears to have begun arming its carrier-based fighters with a new supersonic anti-ship missile, expanding its naval aviation strike capabilities. The move could boost the PLA Navy's ability to hold adversary warships at risk further from China's shores."
-     },
-     "key": {
-      "zh": "舰载战斗机似乎已配备新型超音速反舰导弹。",
-      "en": "Carrier fighters appear to be armed with a new supersonic anti-ship missile."
-     },
-     "source": "SCMP",
-     "link": "https://www.scmp.com/news/china/military/article/3378483/chinas-fujian-carrier-expands-long-range-strike-mix-yj-15-supersonic-missile",
-     "date": "2026-12-19T09:00-05:00",
-     "image": {
-      "src": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/3824fc25-8e69-4dcd-bf9d-34299f69217f_af2e60d7.jpg?itok=42oYnb8a&v=1797498860",
-      "credit": ""
-     },
      "lead": false
     },
     {
      "title": {
-      "zh": "私家屋顶设基站年酬500美元，台湾当局警告国安风险",
-      "en": "Rooftop base stations pay US$500 a year; Taiwan warns of security risk"
+      "zh": "上半年飙涨、下半年暴跌：中国 AI 泡沫已濒临破裂？",
+      "en": "Surge in the First Half, Slump in the Second: Is China's AI Bubble Close to Bursting?"
      },
      "summary": {
-      "zh": "美资高精度定位服务商 Geodnet 招募台湾民众在自家屋顶安装卫星基站，年酬劳500美元。台湾国安局警告，此举恐有利于中国日后攻台的军事行动，因为该公司核心技术主管曾任职于与军工有关联的中国企业。",
-      "en": "US-owned high-precision positioning provider Geodnet has recruited Taiwanese residents to install satellite base stations on their rooftops for US$500 a year. Taiwan's National Security Bureau warns this could aid a future Chinese military attack on Taiwan, as the firm's core technology head previously worked for a Chinese company linked to the defence industry."
+      "zh": "中国投入巨资发展人工智能，但回报不足，同时需要防范可能来自美国的冲击。文章质疑北京的“低成本”AI 战略能否经受住这两重考验。",
+      "en": "China is investing heavily in artificial intelligence but returns are insufficient, and it must guard against possible shocks from the US. The article asks whether Beijing's 'low-cost' AI strategy can withstand both tests."
+     },
+     "key": {
+      "zh": "AI 投入大、回报不足",
+      "en": "Heavy AI spending, insufficient returns"
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/上半年飙涨-下半年暴跌：中国ai泡沫已濒临破裂？/a-80256758?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-20T03:17-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "私家屋顶设基站每年酬金500美元，台湾政府警告国安风险",
+      "en": "$500 a Year for Rooftop Base Stations: Taiwan Warns of Security Risk"
+     },
+     "summary": {
+      "zh": "美资高精度定位服务商 Geodnet 招募台湾民众在自家屋顶安装卫星基站，酬劳为每年500美元。台湾国安局警告，此举恐有利于中国将来攻台的军事行动，因为该公司核心技术主管曾供职于与军工有关联的中国企业。",
+      "en": "US-owned high-precision positioning provider Geodnet recruited Taiwanese residents to install satellite base stations on their rooftops for $500 a year. Taiwan's National Security Bureau warned this could help any future Chinese military action against Taiwan, as the firm's core technical head once worked for a Chinese company linked to the defense industry."
      },
      "key": {
       "zh": "",
@@ -1014,31 +1046,12 @@
     },
     {
      "title": {
-      "zh": "上半年飙涨、下半年暴跌：中国 AI 泡沫已濒临破裂？",
-      "en": "Surge in the first half, slump in the second: is China's AI bubble close to bursting?"
+      "zh": "墙外文摘：九合一选战刚落幕，北京已在备战2028",
+      "en": "Overseas Digest: Taiwan's Local Elections Just Ended, and Beijing Is Already Preparing for 2028"
      },
      "summary": {
-      "zh": "中国投入巨资发展人工智能但回报不足，同时需要防范可能来自美国的冲击。报道质疑北京的“低成本”AI 战略能否经受住这两重考验。",
-      "en": "China is investing heavily in AI with insufficient returns, while also needing to guard against possible shocks from the US. The report asks whether Beijing's low-cost AI strategy can withstand both tests."
-     },
-     "key": {
-      "zh": "",
-      "en": ""
-     },
-     "source": "德国之声中文",
-     "link": "https://www.dw.com/zh/上半年飙涨-下半年暴跌：中国ai泡沫已濒临破裂？/a-80256758?maca=chi-rss-chi-all-1127-rdf",
-     "date": "2026-12-20T03:17-05:00",
-     "image": null,
-     "lead": false
-    },
-    {
-     "title": {
-      "zh": "九合一选举刚落幕，北京已在备战2028",
-      "en": "With Taiwan's local elections just over, Beijing is already preparing for 2028"
-     },
-     "summary": {
-      "zh": "九合一选举结束两天后，国民党副主席张荣恭便率团赴北京。有评论指出，选后中台办报上去的是“选得不错”，王沪宁检视后判定不满意，九合一只是2028的预演。",
-      "en": "Two days after the nine-in-one elections, KMT vice chairman Chang Jung-kung led a delegation to Beijing. Commentators say the Taiwan Affairs Office reported the results as 'went well,' but Wang Huning was not satisfied after reviewing them, and the local elections were only a rehearsal for 2028."
+      "zh": "九合一选举结束两天后，国民党副主席张荣恭便率团赴北京。有评论指出，北京为这场选举设了工作小组，并判定选果不够理想，九合一只是2028的预演。",
+      "en": "Two days after the local elections, KMT vice chairman Chang Jung-kung led a delegation to Beijing. Commentary says Beijing set up a working group for the election and judged the result unsatisfactory, with the local elections only a rehearsal for 2028."
      },
      "key": {
       "zh": "",
@@ -1049,11 +1062,55 @@
      "date": "2026-12-20T03:57-05:00",
      "image": null,
      "lead": false
+    },
+    {
+     "title": {
+      "zh": "非洲商贩为何抵制中国折扣零售商",
+      "en": "Why African Traders Are Pushing Back Against Chinese Discount Retailers"
+     },
+     "summary": {
+      "zh": "中国折扣零售商好多宝8月在尼日利亚北部城市卡诺开业时，每件商品1,900奈拉（约合1.40美元）的价格吸引顾客蜂拥而至。但靠销售中国商品为生的尼日利亚商人并不高兴。",
+      "en": "Customers swarmed Chinese discount retailer Haoduobao when it opened in Kano, northern Nigeria, in August, drawn by a pitch of 1,900 naira (about US$1.40) per item. But Nigerian merchants who make their living selling Chinese goods were not happy."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "SCMP",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3378663/why-african-traders-are-pushing-back-against-chinese-discount-retailers",
+     "date": "2026-12-20T05:00-05:00",
+     "image": {
+      "src": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/d7e90c88-a9ec-4f42-8e41-dd4b404edbe7_3409f98e.jpg?itok=rTFSE2OL&v=1797601391",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "FDA 批准中国籍人士用漂白剂注射癌症患者的临床试验",
+      "en": "FDA Approves Trial for Chinese National to Inject Cancer Patients with Bleach"
+     },
+     "summary": {
+      "zh": "美国食品药品监督管理局批准了一项临床试验，将向多达100名晚期癌症患者的肿瘤内直接注射高浓度漂白剂溶液。发起人刘学武自称“独立发明者”，使用的是二氧化氯。",
+      "en": "The US FDA has green-lit a clinical trial in which highly concentrated bleach solution would be injected directly into the tumors of up to 100 patients with advanced-stage cancer. Xuewu Liu, who calls himself 'an independent inventor', would use chlorine dioxide."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach",
+     "date": "2026-12-20T08:10-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/cc199185147afdd154fe78c7b6968f499bdf90f3/1451_0_4549_3642/master/4549.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=719a6923e38676dcd2296bbdb49c2f94",
+      "credit": ""
+     },
+     "lead": false
     }
    ],
    "tagline": {
-    "zh": "科研反腐范围扩大，军事、两岸与 AI 投资话题同时受关注。",
-    "en": "The science corruption crackdown widens, alongside attention on military, cross-strait and AI-investment stories."
+    "zh": "科研反腐扩大、AI 投资回报受质疑，以及台海相关动向，构成今天的中国话题。",
+    "en": "A widening science corruption probe, doubts over AI returns and cross-strait developments shape today's China news."
    },
    "name": {
     "zh": "中国",
@@ -1065,60 +1122,16 @@
    "items": [
     {
      "title": {
-      "zh": "你的声音可能揭示大脑和身体的衰老速度",
-      "en": "Your voice may reveal how fast your brain and body are aging"
-     },
-     "summary": {
-      "zh": "科学家开发出一种由 AI 驱动的“语音时钟”，可提供有关生物衰老、大脑健康和痴呆的线索。研究人员分析了近3,000人的语音，发现声音和语言模式看起来比实际年龄更老的人，也显示出加速衰老和认知功能较差的迹象。",
-      "en": "Scientists have developed an AI-powered speech clock that reveals clues about biological aging, brain health and dementia. Analyzing speech from nearly 3,000 people, researchers found that those whose voices and speech patterns appeared older than their actual age also showed signs of accelerated aging and poorer cognitive function."
-     },
-     "key": {
-      "zh": "声音显得更老的人，衰老迹象更明显。",
-      "en": "People whose voices sound older show more signs of aging."
-     },
-     "source": "ScienceDaily",
-     "link": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
-     "date": "2026-12-18T05:47-05:00",
-     "image": {
-      "src": "https://www.sciencedaily.com/images/1920/man-speaks-letters.webp",
-      "credit": ""
-     },
-     "lead": false
-    },
-    {
-     "title": {
-      "zh": "维生素B3为患致命遗传病的儿童带来意外希望",
-      "en": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease"
-     },
-     "summary": {
-      "zh": "研究人员发现，大剂量维生素B3可能帮助患有严重遗传病的儿童，度过由常见疾病引发的可能致命的并发症。这为一种曾被认为基本无法治疗的疾病带来了新希望。",
-      "en": "Researchers have found that high-dose vitamin B3 may help children with a devastating genetic disorder survive potentially deadly complications triggered by common illnesses. It offers new hope for a condition once considered largely untreatable."
-     },
-     "key": {
-      "zh": "大剂量维生素B3或帮助患儿度过致命并发症。",
-      "en": "High-dose vitamin B3 may help children survive deadly complications."
-     },
-     "source": "ScienceDaily",
-     "link": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm",
-     "date": "2026-12-17T07:58-05:00",
-     "image": {
-      "src": "https://www.sciencedaily.com/images/1920/niacin-vitamin-b3-supplement-bottle-capsules.webp",
-      "credit": ""
-     },
-     "lead": false
-    },
-    {
-     "title": {
       "zh": "加州禁止石英台面加工",
-      "en": "California bans quartz countertop fabrication"
+      "en": "California Bans Quartz Countertop Fabrication"
      },
      "summary": {
-      "zh": "加州监管部门批准禁止加工石英台面，此前矽肺病病例近期增多。工人在切割或打磨该材料时吸入粉尘会患上这种肺病。",
-      "en": "California regulators approved a ban on fabricating quartz countertops following a recent rise in cases of silicosis, a lung disease workers get from breathing in the dust when cutting or polishing the material."
+      "zh": "加州监管机构批准了一项禁止加工石英台面的规定。此前，硅肺病病例近期有所增加；工人在切割或打磨这种材料时吸入粉尘会患上这种肺病。",
+      "en": "California regulators have approved a ban on the fabrication of quartz countertops. This follows a recent rise in cases of silicosis, a lung disease workers get from breathing in the dust when cutting or polishing the material."
      },
      "key": {
-      "zh": "",
-      "en": ""
+      "zh": "硅肺病病例增加后加州出台禁令",
+      "en": "California bans it after rise in silicosis cases"
      },
      "source": "NPR",
      "link": "https://www.npr.org/2026/12/19/nx-s1-6085467/california-bans-quartz-countertop-fabrication",
@@ -1131,34 +1144,78 @@
     },
     {
      "title": {
-      "zh": "远古“阴茎蠕虫”藏着动物生命起源的遗传秘密",
-      "en": "Ancient 'penis worms' hold genetic secrets from the dawn of animal life"
+      "zh": "你的声音或许能揭示大脑和身体的衰老速度",
+      "en": "Your Voice May Reveal How Fast Your Brain and Body Are Aging"
      },
      "summary": {
-      "zh": "基因组保存得异常完好的古老海洋蠕虫，正帮助科学家探索可追溯到5.4亿年前的动物进化秘密。其DNA中的一项意外发现，挑战了关于基因变化如何推动进化创新的长期观念。",
-      "en": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover secrets of animal evolution stretching back 540 million years. A surprising discovery in their DNA challenges long-held beliefs about how genetic changes drive evolutionary innovation."
+      "zh": "科学家开发出一种 AI 驱动的“语音时钟”，可为生物衰老、大脑健康和痴呆提供线索。研究人员分析了近3,000人的语音，发现声音和说话模式显得比实际年龄更老的人，也表现出加速衰老和认知功能较差的迹象。",
+      "en": "Scientists have developed an AI-powered 'speech clock' that offers clues about biological aging, brain health and dementia. Analyzing speech from nearly 3,000 people, researchers found that those whose voices and speech patterns appeared older than their actual age also showed signs of accelerated aging and poorer cognitive function."
      },
      "key": {
-      "zh": "",
-      "en": ""
+      "zh": "声音显老者衰老更快、认知更差",
+      "en": "Older-sounding voices linked to faster aging"
      },
      "source": "ScienceDaily",
-     "link": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
-     "date": "2026-12-17T06:43-05:00",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+     "date": "2026-12-18T05:47-05:00",
      "image": {
-      "src": "https://www.sciencedaily.com/images/1920/priapulid-worm-priapulus-caudatus.webp",
+      "src": "https://www.sciencedaily.com/images/1920/man-speaks-letters.webp",
       "credit": ""
      },
      "lead": false
     },
     {
      "title": {
-      "zh": "“亚军”资助计划面临削减，欧洲科研经费受威胁",
-      "en": "European research funding under threat as 'runner up' schemes face budget cuts"
+      "zh": "蜜蜂精液含有对抗致命寄生虫的“秘密武器”",
+      "en": "Honeybee Semen Contains a Secret Weapon Against a Deadly Parasite"
      },
      "summary": {
-      "zh": "旨在挽救未能获得欧洲研究理事会资助的优秀研究的资助计划，正面临压力。",
-      "en": "Funding programmes designed to rescue excellent research that misses out on European Research Council grants are under pressure."
+      "zh": "加州大学河滨分校的研究人员发现，雄蜂在精液中产生保护性酸，以防止微孢子虫（Nosema）传播。这种寄生虫会损害肠道，可能使蜜蜂从内部饿死。",
+      "en": "Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema. The parasite damages the gut and can cause bees to starve from the inside out."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+     "date": "2026-12-18T23:11-05:00",
+     "image": {
+      "src": "https://www.sciencedaily.com/images/1920/honey-bee-close-up.webp",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "科学家揭示减重过快的隐藏代价",
+      "en": "Scientists Reveal the Hidden Cost of Losing Weight Too Quickly"
+     },
+     "summary": {
+      "zh": "研究发现，与较温和的饮食相比，严格限制热量的男性在早期减重中，蛋白质所占比例超过两倍。这种损失可能影响骨骼肌和重要器官，进而损害力量和身体功能。",
+      "en": "Researchers found that protein accounted for more than twice the proportion of early weight loss in men on a severely calorie-restricted diet compared with a more moderate one. This loss could affect skeletal muscle and vital organs, potentially compromising strength and physical function."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
+     "date": "2026-12-18T08:09-05:00",
+     "image": {
+      "src": "https://www.sciencedaily.com/images/1920/human-nutrition-male-muscle-body-biochemistry.webp",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "欧洲研究资金受威胁，“备选”计划面临预算削减",
+      "en": "European Research Funding Under Threat as 'Runner-Up' Schemes Face Budget Cuts"
+     },
+     "summary": {
+      "zh": "用于挽救未能获得欧洲研究理事会资助的优秀研究的资助计划正面临压力。",
+      "en": "Funding programmes designed to rescue excellent research that misses out on grants from the European Research Council are under pressure."
      },
      "key": {
       "zh": "",
@@ -1176,11 +1233,11 @@
     {
      "title": {
       "zh": "AI 玩具及儿童发展专家为何担忧",
-      "en": "AI toys and why child development experts are concerned about them"
+      "en": "AI Toys and Why Child Development Experts Are Concerned"
      },
      "summary": {
-      "zh": "市面上出现大量新的 AI 陪伴玩具，一些专家提醒家长在给孩子购买前三思。",
-      "en": "A slew of new AI companion toys is on the market, and some experts warn parents to think twice before buying them for their kids."
+      "zh": "市场上出现大量新的 AI 陪伴玩具，一些专家提醒家长在给孩子购买前三思。",
+      "en": "There is a slew of new AI companion toys on the market, and some experts warn parents to think twice before buying them for their kids."
      },
      "key": {
       "zh": "",
@@ -1197,8 +1254,8 @@
     }
    ],
    "tagline": {
-    "zh": "衰老、遗传病与进化研究有新进展，欧洲科研经费面临压力。",
-    "en": "New findings on ageing, a genetic disease and evolution, while European research funding is under pressure."
+    "zh": "加州禁止石英台面加工、语音衰老研究和减重代价研究，是今天的科学与健康要点。",
+    "en": "California's quartz countertop ban and new studies on speech and aging and on rapid weight loss lead science and health today."
    },
    "name": {
     "zh": "科学与健康",
