@@ -4,7 +4,8 @@
 Runs as the last step of .github/workflows/daily-brief.yml when the repository
 secret PACHAT_TOKEN is set. Reads data/<New York date>.json and posts the
 headline and the five key points (top.zh) with a link to the site. The opKey
-is per day, so a second run on the same day does not post again.
+is per issue build (date plus the time the issue was generated), so a retry of the
+same build never posts twice, while tonight's issue still posts after a manual run.
 The token is read from the environment and is never printed.
 """
 import datetime as dt
@@ -46,8 +47,9 @@ def main():
         return 0
     with open(path, encoding="utf-8") as f:
         d = json.load(f)
+    stamp = "".join(ch for ch in str((d.get("auto") or {}).get("generated_at", "")) if ch.isdigit())[:14]
     body = {"text": message(d), "tldr": "今天每日早报的 5 条要点",
-            "opKey": f"daily-brief-{date}", "ignoreNew": True}
+            "opKey": f"daily-brief-{date}-{stamp}", "ignoreNew": True}
     req = urllib.request.Request(
         GROUP_URL, data=json.dumps(body, ensure_ascii=False).encode("utf-8"), method="POST",
         headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json",

@@ -31,4 +31,4 @@ python3 scripts/fetch.py && python3 scripts/build.py
 
 ## 发到 Pachat 群（可选）
 
-仓库里存了名为 `PACHAT_TOKEN` 的 Actions secret 后，每次出新一期，工作流最后一步会把当天的标题和 5 条要点发到 Pachat 群，并附网站链接（`scripts/post_pachat.py`）。同一天重复运行只发一次；发帖失败不影响网站更新。没有这个 secret 时这一步自动跳过。
+仓库里存了名为 `PACHAT_TOKEN` 的 Actions secret 后，每次出新一期，工作流最后一步会把当天的标题和 5 条要点发到 Pachat 群，并附网站链接（`scripts/post_pachat.py`）。每出一期发一次，同一期重试不会重复发；发帖失败不影响网站更新。没有这个 secret 时这一步自动跳过。

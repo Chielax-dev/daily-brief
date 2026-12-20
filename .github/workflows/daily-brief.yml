@@ -117,7 +117,7 @@ jobs:
 
       - name: Post the key points to the Pachat group
         # Runs only when the repository secret PACHAT_TOKEN is set. A Pachat
-        # failure never stops the site from updating. One post per day (opKey).
+        # failure never stops the site from updating. One post per issue build (opKey).
         if: env.PACHAT_TOKEN != ''
         continue-on-error: true
         run: python3 scripts/post_pachat.py
