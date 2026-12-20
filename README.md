@@ -1,6 +1,6 @@
 # 每日早报
 
-每天早上自动更新的中英文双语资讯站，分六块：**头条**、**AI 与科技**、**商业与市场**、**国际**、**中国**、**科学与健康**。每条资讯配图并附原文链接；财经栏有主要市场数据和标普 500 日 K 线图。
+每天晚上自动更新的中英文双语资讯站，分六块：**头条**、**AI 与科技**、**商业与市场**、**国际**、**中国**、**科学与健康**。每条资讯配图并附原文链接；财经栏有主要市场数据和标普 500 日 K 线图。
 
 - 中文版：https://chielax-dev.github.io/daily-brief/
 - English edition: https://chielax-dev.github.io/daily-brief/en/
@@ -10,7 +10,7 @@
 
 | 路径 | 作用 |
 | --- | --- |
-| `.github/workflows/daily-brief.yml` | 每天早上自动运行的 GitHub Actions 工作流 |
+| `.github/workflows/daily-brief.yml` | 每天晚上自动运行的 GitHub Actions 工作流 |
 | `scripts/fetch.py` | 抓取新闻源和行情数据，写出当天的 `data/YYYY-MM-DD.json` |
 | `scripts/build.py` | 生成网页的脚本，只用 Python 标准库 |
 | `data/YYYY-MM-DD.json` | 每期的内容数据 |

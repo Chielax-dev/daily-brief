@@ -37,8 +37,8 @@ T = {
            "page_pv": "本期阅读 {} 次", "site_pv": "本站累计访问 {} 次", "site_uv": "访客 {} 人",
            "kl_title": "标普 500 指数日 K 线（近 {} 个交易日）", "kl_note": "红色为收涨，绿色为收跌。",
            "bars": "主要股指涨跌幅", "src": "来源", "data": "数据",
-           "by": "由 {} 编辑", "creator": "创作者", "creator_line": "每日早报由 {} 创建和编辑，每天早上自动更新。",
-           "foot": "本站每天早上自动更新，不转载新闻正文；配图来自各报道发布方提供的缩略图，没有可用图片时用自动生成的封面。"
+           "by": "由 {} 编辑", "creator": "创作者", "creator_line": "每日早报由 {} 创建和编辑，每天晚上自动更新。",
+           "foot": "本站每天晚上自动更新，不转载新闻正文；配图来自各报道发布方提供的缩略图，没有可用图片时用自动生成的封面。"
                    "行情和 K 线数据来自所注明的公开行情数据。访问统计由第三方服务“不蒜子”提供。"},
     "en": {"site": "Daily Brief", "archive": "Archive", "keys": "Key points", "top": "Top stories", "key": "Key",
            "more": "More stories", "img": "Image", "switch": "中文", "markets": "Markets",
@@ -46,8 +46,8 @@ T = {
            "page_pv": "{} views of this issue", "site_pv": "{} site visits", "site_uv": "{} visitors",
            "kl_title": "S&P 500 daily candles (last {} sessions)", "kl_note": "Green: closed up. Red: closed down.",
            "bars": "Major indexes, daily change", "src": "Source", "data": "Data",
-           "by": "Curated by {}", "creator": "Creator", "creator_line": "Daily Brief is created and curated by {}, and updated automatically every morning.",
-           "foot": "Updated automatically every morning. No article text is reproduced; pictures are the publishers' own "
+           "by": "Curated by {}", "creator": "Creator", "creator_line": "Daily Brief is created and curated by {}, and updated automatically every evening.",
+           "foot": "Updated automatically every evening. No article text is reproduced; pictures are the publishers' own "
                    "thumbnails, or a generated cover when none is usable. Market data and candles come from the public "
                    "market data named. Visit counts by the third-party service Busuanzi."},
 }
@@ -424,8 +424,8 @@ def page(lang, title, body, desc, counter_on=True):
 """
 
 
-DESC = {"zh": "每天早上自动更新的中英文双语资讯站：头条、AI 与科技、商业与市场、国际、中国、科学与健康，每条配图并附原文链接，财经栏有标普 500 K 线图。",
-        "en": "A bilingual daily news site updated every morning: top stories, AI & Tech, Business & Markets, World, China and Science & Health, each with a picture and a link to the original, plus S&P 500 candles."}
+DESC = {"zh": "每天晚上自动更新的中英文双语资讯站：头条、AI 与科技、商业与市场、国际、中国、科学与健康，每条配图并附原文链接，财经栏有标普 500 K 线图。",
+        "en": "A bilingual daily news site updated every evening: top stories, AI & Tech, Business & Markets, World, China and Science & Health, each with a picture and a link to the original, plus S&P 500 candles."}
 
 
 def nav(lang, links, switch_href, home_href):

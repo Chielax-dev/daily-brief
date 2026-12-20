@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Collect today's news and market data and write data/<date>.json for build.py.
 
-Runs every morning in GitHub Actions (.github/workflows/daily-brief.yml).
+Runs every evening in GitHub Actions (.github/workflows/daily-brief.yml).
 
 Steps
 1. Read public RSS/Atom feeds of news outlets, AI labs and science publishers (FEEDS).
@@ -675,7 +675,7 @@ def write_issue(st, secs, texts, mk, how):
         "note": {"zh": ("本期由程序自动汇编：从各媒体公开的新闻源收集报道，由 Claude 根据标题和摘要写成中英文两版，"
                         "未经人工逐条核对，详情请以原文为准。") if how else
                        "本期由程序自动汇编，标题和摘要直接取自各媒体的中文新闻源，未经人工编辑，详情请以原文为准。",
-                 "en": ("Compiled automatically every morning: stories come from publishers' public news feeds, and "
+                 "en": ("Compiled automatically every evening: stories come from publishers' public news feeds, and "
                         "Claude writes the English and Chinese editions from their headlines and summaries without "
                         "line-by-line human review. See the original articles for details.") if how else
                        ("Compiled automatically from the English-language news feeds' own headlines and summaries, "
