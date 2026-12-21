@@ -25,21 +25,46 @@ jobs:
     outputs:
       go: ${{ steps.check.outputs.go }}
     steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: data
+
       - id: check
         env:
           EVENT: ${{ github.event_name }}
           CRON: ${{ github.event.schedule }}
         run: |
+          # Manual runs always go.
+          if [ "$EVENT" != "schedule" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; exit 0; fi
           # Pick the trigger by which cron fired, not by the clock, so a run that
           # GitHub starts late still goes. New York is UTC-5 in winter (EST) and
           # UTC-4 in summer (EDT).
           if [ "$(TZ=America/New_York date +%z)" = "-0500" ]; then want="17 2 * * *"; else want="17 1 * * *"; fi
-          if [ "$EVENT" != "schedule" ] || [ "$CRON" = "$want" ]; then
-            echo "go=true" >> "$GITHUB_OUTPUT"
-          else
+          if [ "$CRON" != "$want" ]; then
             echo "go=false" >> "$GITHUB_OUTPUT"
             echo "This trigger ($CRON) is not 9:17 PM in New York today, so it is skipped."
+            exit 0
           fi
+          # A scheduled run that GitHub starts late can land just after a manual
+          # run. Skip it (no new issue, no Pachat post) if an issue was generated
+          # in the last 6 hours.
+          python3 - <<'PY'
+          import datetime as dt, glob, json, os
+          latest = None
+          for f in glob.glob("data/*.json"):
+              try:
+                  t = (json.load(open(f, encoding="utf-8")).get("auto") or {}).get("generated_at")
+                  t = dt.datetime.fromisoformat(t) if t else None
+              except Exception:
+                  t = None
+              if t and (latest is None or t > latest):
+                  latest = t
+          now = dt.datetime.now(dt.timezone.utc)
+          go = latest is None or now - latest >= dt.timedelta(hours=6)
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              out.write(f"go={'true' if go else 'false'}\n")
+          print(f"Latest issue generated at {latest}; " + ("building a new one." if go else "less than 6 hours ago, so this run is skipped."))
+          PY
 
   build:
     needs: gate
