@@ -2,12 +2,12 @@ name: 每日早报
 
 on:
   schedule:
-    # 9:17 PM in New York all year. GitHub cron runs in UTC, so it fires at both
-    # 01:17 UTC (9:17 PM in summer, EDT) and 02:17 UTC (9:17 PM in winter, EST);
-    # the gate job below lets only the one that is 9:17 PM in New York go on.
+    # 5:17 PM in New York all year. GitHub cron runs in UTC, so it fires at both
+    # 21:17 UTC (5:17 PM in summer, EDT) and 22:17 UTC (5:17 PM in winter, EST);
+    # the gate job below lets only the one that is 5:17 PM in New York go on.
     # GitHub may start scheduled runs some minutes late.
-    - cron: "17 1 * * *"
-    - cron: "17 2 * * *"
+    - cron: "17 21 * * *"
+    - cron: "17 22 * * *"
   workflow_dispatch:
 
 permissions:
@@ -39,10 +39,10 @@ jobs:
           # Pick the trigger by which cron fired, not by the clock, so a run that
           # GitHub starts late still goes. New York is UTC-5 in winter (EST) and
           # UTC-4 in summer (EDT).
-          if [ "$(TZ=America/New_York date +%z)" = "-0500" ]; then want="17 2 * * *"; else want="17 1 * * *"; fi
+          if [ "$(TZ=America/New_York date +%z)" = "-0500" ]; then want="17 22 * * *"; else want="17 21 * * *"; fi
           if [ "$CRON" != "$want" ]; then
             echo "go=false" >> "$GITHUB_OUTPUT"
-            echo "This trigger ($CRON) is not 9:17 PM in New York today, so it is skipped."
+            echo "This trigger ($CRON) is not 5:17 PM in New York today, so it is skipped."
             exit 0
           fi
           # A scheduled run that GitHub starts late can land just after a manual
