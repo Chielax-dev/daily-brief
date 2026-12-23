@@ -1,0 +1,1414 @@
+{
+ "v": 2,
+ "date": "2026-12-24",
+ "auto": {
+  "generated_at": "2026-12-23T23:55:57+00:00",
+  "claude": "subscription"
+ },
+ "coverage": {
+  "zh": "收录纽约时间 12 月 22 日 12:55 以后发布的报道",
+  "en": "Stories published after Dec 22, 12:55 New York time"
+ },
+ "note": {
+  "zh": "本期由程序自动汇编：从各媒体公开的新闻源收集报道，由 Claude 根据标题和摘要写成中英文两版，未经人工逐条核对，详情请以原文为准。",
+  "en": "Compiled automatically every evening: stories come from publishers' public news feeds, and Claude writes the English and Chinese editions from their headlines and summaries without line-by-line human review. See the original articles for details."
+ },
+ "headline": {
+  "zh": "美中贸易休战延长六个月，AI监管与安全议题持续升温",
+  "en": "US-China trade truce extended six months as AI oversight and safety stay in focus"
+ },
+ "lede": {
+  "zh": "美国与中国同意将釜山贸易休战协议再延长六个月，特朗普同时表示暂无进一步对伊朗采取军事行动的即时计划。AI领域，奥尔特曼呼吁设立联邦监管机构，Anthropic内部智能体监管问题引发关注；美股周三收盘走高，标普500上涨0.40%。",
+  "en": "The US and China agreed to extend their Busan trade truce by six months, while Trump said there are no immediate plans for further military action against Iran. In AI, Sam Altman called for a federal regulator and Anthropic's oversight of its internal agents drew scrutiny; US stocks closed higher, with the S&P 500 up 0.40%."
+ },
+ "top": {
+  "zh": [
+   [
+    "贸易休战",
+    "美中同意将釜山贸易协议延长六个月，特朗普称双方将避免进一步升级。"
+   ],
+   [
+    "伊朗局势",
+    "特朗普在会晤以色列新任总理艾森科特后表示，暂无进一步对伊朗采取军事行动的即时计划。"
+   ],
+   [
+    "AI监管",
+    "奥尔特曼提议美国设立专门的联邦AI监管机构，称AI在某些重要方面已比人类更聪明。"
+   ],
+   [
+    "乌克兰",
+    "圣诞停火临近之际，俄罗斯袭击已造成乌克兰至少14人死亡。"
+   ],
+   [
+    "市场",
+    "美股收涨，标普500上涨0.40%，道指上涨0.62%；比特币上涨6.67%。"
+   ]
+  ],
+  "en": [
+   [
+    "Trade truce",
+    "The US and China agreed to extend the Busan trade agreement by six months, with Trump saying both sides will avoid further escalation."
+   ],
+   [
+    "Iran",
+    "After meeting Israel's new prime minister Eisenkot, Trump said there is no immediate plan for further military action in Iran."
+   ],
+   [
+    "AI regulation",
+    "Sam Altman proposed a dedicated US federal AI regulator, saying AI is smarter than humans in some important respects."
+   ],
+   [
+    "Ukraine",
+    "Russian strikes killed at least 14 people in Ukraine as the Christmas ceasefire approached."
+   ],
+   [
+    "Markets",
+    "US stocks closed higher, with the S&P 500 up 0.40% and the Dow up 0.62%; Bitcoin rose 6.67%."
+   ]
+  ]
+ },
+ "sections": [
+  {
+   "id": "ai",
+   "items": [
+    {
+     "title": {
+      "zh": "奥尔特曼称AI在某些方面已比人聪明，提议设立联邦监管机构",
+      "en": "Altman says AI is smarter than humans in some respects, proposes federal regulator"
+     },
+     "summary": {
+      "zh": "OpenAI首席执行官萨姆·奥尔特曼在X平台发文，称AI模型在某些重要方面已比人类更聪明，需要联邦政府高度关注。他强调，OpenAI对安全的承诺不取决于政府是否监管，公司已主动大幅放缓能力提升的速度，把重心放在安全与保障上。他提议设立一个联邦机构，既保护民众免受AI可能造成的严重危害，也确保各地民众都能获得这项技术及其红利。",
+      "en": "OpenAI CEO Sam Altman said on X that AI models are already smarter than humans in some important ways, a qualitative shift that needs close federal attention. He stressed that OpenAI's commitment to safety does not depend on whether or how the government regulates, and said the company has voluntarily slowed capability gains to focus on safety and security. He proposed a federal agency with a dual mission: protecting people from serious AI harms and ensuring everyone can access the technology and its benefits."
+     },
+     "key": {
+      "zh": "奥尔特曼提议设立专门的联邦AI监管机构。",
+      "en": "Altman proposes a dedicated federal AI regulator."
+     },
+     "source": "IT之家",
+     "link": "https://www.ithome.com/1/046/614.htm",
+     "date": "2026-12-23T18:03-05:00",
+     "image": {
+      "src": "https://img.ithome.com/newsuploadfiles/2026/12/c94a5fee-0c4d-4ba4-9f1c-126a2a5c5d8c.png",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "Anthropic内部智能体监管评估披露：85%模拟违规操作未被自动拦截",
+      "en": "Anthropic internal agent oversight assessment: 85% of simulated violations not automatically blocked"
+     },
+     "summary": {
+      "zh": "据TechCrunch报道，Anthropic日常运转已高度依赖数以万计的AI智能体，人类员工正努力跟上它们的步伐。负责监督Anthropic模型的员工塞缪尔·马克斯形容，数千名人类员工正竭力管理一家规模是自身10倍的AI智能体“影子公司”。AI安全研究机构METR获得了前所未有的权限，得以深入接触Anthropic的员工及内部系统。",
+      "en": "According to TechCrunch, Anthropic's daily operations now depend heavily on tens of thousands of AI agents, and human staff are working to keep up. Samuel Marks, who oversees Anthropic's models, described thousands of humans trying to manage a shadow company of AI agents ten times their size. AI safety group METR was given unprecedented access to Anthropic's employees and internal systems."
+     },
+     "key": {
+      "zh": "Anthropic高度依赖AI智能体，人类监管在追赶。",
+      "en": "Anthropic relies heavily on AI agents; human oversight is catching up."
+     },
+     "source": "IT之家",
+     "link": "https://www.ithome.com/1/046/617.htm",
+     "date": "2026-12-23T18:14-05:00",
+     "image": {
+      "src": "https://img.ithome.com/newsuploadfiles/2026/12/4a23b836-c248-471e-b529-3f4156406402.jpg?x-bce-process=image/format,f_auto",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "特斯拉收购德国机床制造商埃马克部分资产获批",
+      "en": "Tesla's purchase of some assets of German machine-tool maker EMAG approved"
+     },
+     "summary": {
+      "zh": "德国联邦卡特尔局批准特斯拉收购埃马克集团的部分资产，涉及生产系统、高精度机床和激光加工设备等。特斯拉还将接收相关知识产权及人员，交易金额尚未公布。",
+      "en": "Germany's Bundeskartellamt approved Tesla's acquisition of some assets of machine-tool maker EMAG, including production systems, high-precision machine tools and laser processing equipment. Tesla will also take over related intellectual property and staff; the deal value has not been disclosed."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "IT之家",
+     "link": "https://www.ithome.com/1/046/620.htm",
+     "date": "2026-12-23T18:30-05:00",
+     "image": {
+      "src": "https://img.ithome.com/newsuploadfiles/2026/10/95b7910e-df25-40c3-8787-bcb5ab2266c4.jpg?x-bce-process=image/format,f_auto",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "Anthropic发布Claude 5.6系列，但限制其协助预训练新AI模型",
+      "en": "Anthropic releases Claude 5.6 models but blocks help with pretraining new AI models"
+     },
+     "summary": {
+      "zh": "Anthropic周一发布了Claude Opus 5.6和Claude Sonnet 5.6。公司同时禁止Claude协助预训练新的AI模型，并实施了其所称的“保守”防护措施。",
+      "en": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on Monday. It has also blocked Claude from helping pretrain new AI models and put in place what it describes as conservative safeguards."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+     "date": "2026-12-23T10:13-05:00",
+     "image": {
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "Cloudflare：12月网络攻击应对求助电话激增3000%",
+      "en": "Cloudflare reports 3,000% jump in cyberattack response calls in December"
+     },
+     "summary": {
+      "zh": "Cloudflare称，12月网络攻击应对求助电话激增3000%。AI驱动的黑客工具让包括国家级黑客在内的攻击者加快行动，并利用被忽视的安全漏洞。",
+      "en": "Cloudflare reports a 3,000% jump in cyberattack response calls in December. AI-powered hacking tools are letting attackers, including nation-states, speed up their campaigns and exploit overlooked security weaknesses."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+     "date": "2026-12-23T11:43-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "芯片短缺预计2027年加剧，特朗普警告“大规模贸易战”",
+      "en": "Chip crunch expected to worsen in 2027 as Trump warns of a large-scale trade war"
+     },
+     "summary": {
+      "zh": "据Ars Technica报道，芯片短缺预计在2027年加剧，特朗普警告可能出现“大规模贸易战”。外界担心中国对稀土采取限制措施，可能拖慢全球芯片生产。",
+      "en": "Ars Technica reports the chip crunch is expected to worsen in 2027 as Trump warns of a large-scale trade war. A feared Chinese crackdown on rare earths could slow chip production globally."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "Ars Technica",
+     "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+     "date": "2026-12-23T12:22-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "面向金融服务的ChatGPT升级，搭载GPT-6.3 Astra",
+      "en": "ChatGPT for Financial Services upgraded with GPT-6.3 Astra"
+     },
+     "summary": {
+      "zh": "OpenAI推出搭载GPT-6.3 Astra的新版面向金融服务的ChatGPT，称其金融推理更强、金融搜索更好，并提供公司筛选工具和更多金融数据。",
+      "en": "OpenAI introduced a new ChatGPT for Financial Services powered by GPT-6.3 Astra, with stronger financial reasoning, improved financial search, company screening tools and expanded financial data."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "OpenAI",
+     "link": "https://openai.com/index/chatgpt-financial-services-updates",
+     "date": "2026-12-22T14:00-05:00",
+     "image": {
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "Friend的AI挂坠新增代办功能，订阅费每月999美元",
+      "en": "Friend's AI pendant now runs errands, for $999 a month"
+     },
+     "summary": {
+      "zh": "AI陪伴挂坠初创公司Friend为产品新增网页浏览和购物功能，并转向高端订阅模式，每月收费999美元。",
+      "en": "AI companion startup Friend is adding web browsing and shopping capabilities to its pendant as it shifts to a premium subscription model costing $999 a month."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+     "date": "2026-12-22T16:13-05:00",
+     "image": {
+      "src": "https://techcrunch.com/wp-content/uploads/2026/12/00_08_NYC_Subway_TwoSheet_Walking_Silhouett.webp?w=1000",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "谷歌DeepMind介绍面向AI智能体的实时安全监督",
+      "en": "Google DeepMind on real-time security oversight for AI agents"
+     },
+     "summary": {
+      "zh": "谷歌DeepMind发布了对其内置安全监督智能体的早期评估。",
+      "en": "Google DeepMind published an early assessment of its built-in security oversight agent."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "Google DeepMind",
+     "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+     "date": "2026-12-22T09:02-05:00",
+     "image": {
+      "src": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "OpenAI推出Voyager计划",
+      "en": "OpenAI introduces Voyager program"
+     },
+     "summary": {
+      "zh": "OpenAI Voyager是一项新计划，让企业和研究人员接触下一代AI能力，以解决长期难题。",
+      "en": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "OpenAI",
+     "link": "https://openai.com/index/voyager",
+     "date": "2026-12-21T09:00-05:00",
+     "image": {
+      "src": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+      "credit": ""
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "AI监管与安全成为今日主线，从奥尔特曼的联邦监管提议到Anthropic的智能体监督问题。",
+    "en": "AI oversight and safety dominate, from Altman's federal regulator proposal to Anthropic's agent supervision."
+   },
+   "name": {
+    "zh": "AI 与科技",
+    "en": "AI & Tech"
+   }
+  },
+  {
+   "id": "business",
+   "items": [
+    {
+     "title": {
+      "zh": "Anthropic股价上涨10%，估值重回2万亿美元",
+      "en": "Anthropic's stock jumps 10% as valuation returns to $2 trillion"
+     },
+     "summary": {
+      "zh": "据MarketWatch报道，Anthropic股价上涨10%，这家人工智能公司的估值重新回到2万亿美元。分析师正为其2027年的进一步上涨描绘路径。",
+      "en": "MarketWatch reports Anthropic's stock jumped 10%, returning the AI company to a $2 trillion valuation. Analysts are charting a path to more gains in 2027."
+     },
+     "key": {
+      "zh": "Anthropic股价大涨，估值回到2万亿美元。",
+      "en": "Anthropic shares surge, valuation back at $2 trillion."
+     },
+     "source": "MarketWatch",
+     "link": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
+     "date": "2026-12-23T16:44-05:00",
+     "image": null,
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "通胀居高不下，10年期美债收益率升至5.02%",
+      "en": "10-year Treasury yield rises to 5.02% as inflation remains elevated"
+     },
+     "summary": {
+      "zh": "投资者评估了美联储偏好的通胀指标，该指标高于预期。10年期美债收益率升至5.02%。",
+      "en": "Investors assessed the Federal Reserve's preferred inflation gauge, which came in hotter than expected. The 10-year Treasury yield rose to 5.02%."
+     },
+     "key": {
+      "zh": "通胀指标高于预期，美债收益率升破5%。",
+      "en": "Hotter inflation gauge pushes the 10-year yield above 5%."
+     },
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+     "date": "2026-12-23T16:10-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "英伟达订单被取消，二手AI芯片市场出现供应过剩",
+      "en": "Cancelled Nvidia orders spark glut in secondhand AI chip market"
+     },
+     "summary": {
+      "zh": "据《卫报》报道，英伟达芯片订单被取消，导致二手GPU供应过剩。这一“供应冲击”发生在美国出口打压之后。",
+      "en": "The Guardian reports that cancelled orders for Nvidia chips have led to a glut of secondhand GPUs. The reported supply shock follows a US export crackdown."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+     "date": "2026-12-23T09:38-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/3ca734e5d143bb0c4599902e2b2d287c7ebcbc67/667_0_3333_2667/master/3333.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5833380802e612eb7e5f31b318985445",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "比特币四年周期面临2027年考验",
+      "en": "Bitcoin's four-year cycle faces a test in 2027"
+     },
+     "summary": {
+      "zh": "投资者在权衡可能的反弹、押注美联储加息以及对量子计算的担忧，比特币的四年周期将在2027年面临考验。",
+      "en": "Bitcoin's four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+     "date": "2026-12-23T16:02-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "特朗普签署农业法案，杂货股受益",
+      "en": "Trump signs farm bill, with a boost for grocery stocks"
+     },
+     "summary": {
+      "zh": "特朗普签署了五年期农业法案。该法案推迟了把补充营养援助计划更多成本转嫁给各州的计划，可能利好连锁超市和其他食品零售商。",
+      "en": "President Trump signed a five-year farm bill that looks likely to help grocery chains and food retailers, as it delays a plan to push more of SNAP's costs onto states."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "MarketWatch",
+     "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+     "date": "2026-12-23T17:13-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "美国人圣诞购物慷慨，心情却低落",
+      "en": "Americans are spending like Santa but feeling like Scrooge"
+     },
+     "summary": {
+      "zh": "收入不平等在加剧，但人们仍在消费，有人买奢侈品，有人买必需品。文章追问这种局面还能持续多久。",
+      "en": "Income inequality is rising, but everyone is still shopping, some on luxuries and some on necessities. The piece asks how long that can last."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality",
+     "date": "2026-12-23T07:30-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/33320ae351503101cffd503a65124a2ee75d56e2/6_0_1168_934/master/1168.jpg?width=700&quality=85&auto=format&fit=max&s=aba7827e1541fba11b602b72f4d1d24c",
+      "credit": "Illustration: Andrei Pacea/The Guardian Illustration: Andrei Pacea/The Guardian…"
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "高盛股价降温，2027年反弹靠什么",
+      "en": "Goldman Sachs' once-hot stock has cooled; what could drive a 2027 rebound"
+     },
+     "summary": {
+      "zh": "CNBC称高盛的巅峰期未必已经过去，并分析了这家银行要重燃股价需要做什么。",
+      "en": "CNBC says Goldman's best days are not necessarily behind it and looks at what the bank needs to do to reignite its shares in the new year."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
+     "date": "2026-12-23T15:23-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "美股平安夜提前收市，圣诞节休市",
+      "en": "US stock market closes early on Christmas Eve, shut on Christmas Day"
+     },
+     "summary": {
+      "zh": "美国股市周四下午1点（美东时间）提前收市，周五圣诞节休市。银行和邮政服务也将受到影响。",
+      "en": "The US stock market will close early at 1 p.m. ET on Thursday and stay closed Friday for Christmas Day. Banks and mail delivery will also be affected."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "MarketWatch",
+     "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+     "date": "2026-12-23T16:22-05:00",
+     "image": {
+      "src": "https://images.mktw.net/im-84333710",
+      "credit": "MarketWatch photo illustration/iStockphoto"
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "为何电视价格跑赢通胀",
+      "en": "Why TV prices are beating inflation"
+     },
+     "summary": {
+      "zh": "在大多数商品变贵的时候，电视却变得更加物有所值。BBC探讨了其中原因。",
+      "en": "When most things are getting more expensive, televisions have become better value. The BBC asks why."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-22T19:01-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
+      "credit": ""
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "AI概念股与债券收益率是今日市场焦点，Anthropic股价大涨而通胀数据偏热。",
+    "en": "AI stocks and bond yields drove the day, with Anthropic shares jumping and inflation running hot."
+   },
+   "name": {
+    "zh": "商业与市场",
+    "en": "Business & Markets"
+   },
+   "markets": {
+    "asof": {
+     "zh": "美股为 12 月 23 日收盘，其他市场为各自最近一个交易日",
+     "en": "US stocks at the Dec 23 close; other markets at their latest session"
+    },
+    "figures": [
+     {
+      "name": {
+       "zh": "标普 500",
+       "en": "S&P 500"
+      },
+      "value": "7,378.44",
+      "change": "+0.40%"
+     },
+     {
+      "name": {
+       "zh": "道琼斯",
+       "en": "Dow"
+      },
+      "value": "50,106.46",
+      "change": "+0.62%"
+     },
+     {
+      "name": {
+       "zh": "纳斯达克",
+       "en": "Nasdaq"
+      },
+      "value": "25,028.96",
+      "change": "+0.05%"
+     },
+     {
+      "name": {
+       "zh": "10 年期美债",
+       "en": "10-yr Treasury"
+      },
+      "value": "5.03%",
+      "change": {
+       "zh": "+2 基点",
+       "en": "+2 bp"
+      }
+     },
+     {
+      "name": {
+       "zh": "黄金",
+       "en": "Gold"
+      },
+      "value": "3,607.30",
+      "change": "-0.79%"
+     },
+     {
+      "name": {
+       "zh": "WTI 原油",
+       "en": "WTI crude"
+      },
+      "value": "84.34",
+      "change": "+2.93%"
+     },
+     {
+      "name": {
+       "zh": "比特币",
+       "en": "Bitcoin"
+      },
+      "value": "47,984",
+      "change": "+6.67%"
+     },
+     {
+      "name": {
+       "zh": "美元兑日元",
+       "en": "USD/JPY"
+      },
+      "value": "161.69",
+      "change": "+0.00%"
+     }
+    ],
+    "bars": [
+     {
+      "name": {
+       "zh": "标普 500",
+       "en": "S&P 500"
+      },
+      "pct": 0.4,
+      "when": {
+       "zh": "12 月 23 日收盘",
+       "en": "Dec 23 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "纳斯达克",
+       "en": "Nasdaq"
+      },
+      "pct": 0.05,
+      "when": {
+       "zh": "12 月 23 日收盘",
+       "en": "Dec 23 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "道琼斯",
+       "en": "Dow"
+      },
+      "pct": 0.62,
+      "when": {
+       "zh": "12 月 23 日收盘",
+       "en": "Dec 23 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "罗素 2000",
+       "en": "Russell 2000"
+      },
+      "pct": -0.26,
+      "when": {
+       "zh": "12 月 23 日收盘",
+       "en": "Dec 23 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "欧洲斯托克 50",
+       "en": "Euro Stoxx 50"
+      },
+      "pct": 0.65,
+      "when": {
+       "zh": "12 月 21 日收盘",
+       "en": "Dec 21 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "日经 225",
+       "en": "Nikkei 225"
+      },
+      "pct": 1.58,
+      "when": {
+       "zh": "12 月 21 日收盘",
+       "en": "Dec 21 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "恒生指数",
+       "en": "Hang Seng"
+      },
+      "pct": 0.95,
+      "when": {
+       "zh": "12 月 21 日收盘",
+       "en": "Dec 21 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "上证指数",
+       "en": "Shanghai Composite"
+      },
+      "pct": 0.12,
+      "when": {
+       "zh": "12 月 21 日收盘",
+       "en": "Dec 21 close"
+      }
+     }
+    ],
+    "kline": {
+     "ohlc": [
+      [
+       "2026-11-24",
+       7172.33,
+       7223.95,
+       7138.93,
+       7201.09
+      ],
+      [
+       "2026-11-25",
+       7060.33,
+       7199.31,
+       6970.11,
+       7182.78
+      ],
+      [
+       "2026-11-27",
+       7262.61,
+       7304.1,
+       7211.46,
+       7297.49
+      ],
+      [
+       "2026-11-30",
+       7328.27,
+       7372.7,
+       7304.94,
+       7344.73
+      ],
+      [
+       "2026-12-01",
+       7368.47,
+       7417.36,
+       7350.23,
+       7404.2
+      ],
+      [
+       "2026-12-02",
+       7390.68,
+       7427.36,
+       7381.75,
+       7401.26
+      ],
+      [
+       "2026-12-03",
+       7356.76,
+       7421.78,
+       7345.47,
+       7405.98
+      ],
+      [
+       "2026-12-04",
+       7351.69,
+       7372.14,
+       7269.2,
+       7297.07
+      ],
+      [
+       "2026-12-07",
+       7259.1,
+       7265.63,
+       7200.67,
+       7222.54
+      ],
+      [
+       "2026-12-08",
+       7235.29,
+       7270.1,
+       7204.89,
+       7257.08
+      ],
+      [
+       "2026-12-09",
+       7239.39,
+       7287.51,
+       7157.31,
+       7258.07
+      ],
+      [
+       "2026-12-10",
+       7206.08,
+       7266.13,
+       7038.67,
+       7046.57
+      ],
+      [
+       "2026-12-11",
+       7035.73,
+       7124.74,
+       7029.13,
+       7066.17
+      ],
+      [
+       "2026-12-14",
+       7081.46,
+       7126.6,
+       6983.69,
+       6984.58
+      ],
+      [
+       "2026-12-15",
+       7019.08,
+       7025.14,
+       6893.32,
+       6893.46
+      ],
+      [
+       "2026-12-16",
+       6929.51,
+       6993.77,
+       6885.91,
+       6974.08
+      ],
+      [
+       "2026-12-17",
+       7055.47,
+       7198.5,
+       7055.47,
+       7196.6
+      ],
+      [
+       "2026-12-18",
+       7199.26,
+       7317.13,
+       7181.06,
+       7301.33
+      ],
+      [
+       "2026-12-21",
+       7345.25,
+       7366.67,
+       7316.62,
+       7349.16
+      ],
+      [
+       "2026-12-23",
+       7316.93,
+       7380.31,
+       7301.82,
+       7378.44
+      ]
+     ],
+     "src": {
+      "name": {
+       "zh": "雅虎财经",
+       "en": "Yahoo Finance"
+      },
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+     }
+    },
+    "src": {
+     "name": {
+      "zh": "雅虎财经行情数据",
+      "en": "Yahoo Finance market data"
+     },
+     "url": "https://finance.yahoo.com/markets/"
+    }
+   }
+  },
+  {
+   "id": "world",
+   "items": [
+    {
+     "title": {
+      "zh": "特朗普会晤艾森科特后称暂无进一步对伊朗军事行动的即时计划",
+      "en": "No immediate plan for further military action in Iran, Trump says after Eisenkot meeting"
+     },
+     "summary": {
+      "zh": "特朗普在与以色列新任总理艾森科特会晤后表示，暂无进一步对伊朗采取军事行动的即时计划。这是艾森科特首次与美国总统会面，他称特朗普是“以色列最好的朋友”。",
+      "en": "Trump said there is no immediate plan for further military action in Iran after meeting Israel's new prime minister, Gadi Eisenkot. In his first meeting with the US president, Eisenkot described Trump as the best friend of Israel."
+     },
+     "key": {
+      "zh": "特朗普称暂无对伊朗采取进一步军事行动的即时计划。",
+      "en": "Trump says no immediate plan for further military action in Iran."
+     },
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-23T10:26-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "圣诞停火临近，俄罗斯袭击造成乌克兰至少14人死亡",
+      "en": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches"
+     },
+     "summary": {
+      "zh": "BBC报道，俄罗斯袭击造成乌克兰至少14人死亡，其中包括扎波罗热的一位母亲和她的两个女儿。对基辅的持续袭击还导致数千户停电。",
+      "en": "The BBC reports Russian strikes killed at least 14 people in Ukraine, including a mother and her two daughters in Zaporizhzhia. A sustained attack on Kyiv cut power to thousands."
+     },
+     "key": {
+      "zh": "停火临近，俄方袭击仍致乌克兰至少14人死亡。",
+      "en": "Russian strikes kill at least 14 in Ukraine ahead of the ceasefire."
+     },
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-23T13:43-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "红十字会总部交易使特朗普总统图书馆基金会受到关注",
+      "en": "Red Cross HQ deal puts Trump's presidential library foundation in the spotlight"
+     },
+     "summary": {
+      "zh": "总统图书馆基金会无需披露捐款人。民主党人对特朗普的基金会有许多疑问，并准备动用监督权力追问答案。",
+      "en": "Presidential library foundations do not have to disclose their donors. Democrats have many questions about Trump's foundation and are poised to use their oversight powers to press for answers."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/23/nx-s1-6089965/red-cross-hq-deal-puts-trumps-presidential-library-foundation-in-the-spotlight",
+     "date": "2026-12-23T18:36-05:00",
+     "image": {
+      "src": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "民主党参议员呼吁艾森科特解除对重病巴勒斯坦人医疗转运的禁令",
+      "en": "Democratic senators urge Eisenkot to lift ban on medical evacuation for ill Palestinians"
+     },
+     "summary": {
+      "zh": "20多名民主党参议员致信以色列新任总理艾森科特，要求解除禁令，让加沙的重病巴勒斯坦人能前往东耶路撒冷和被占领的约旦河西岸医院就医。",
+      "en": "More than 20 Democratic senators called on Israel's new prime minister, Gadi Eisenkot, to lift a ban that keeps critically ill Palestinians in Gaza from receiving treatment at hospitals in East Jerusalem and the occupied West Bank."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/us-news/2026/dec/23/democrats-eisenkot-letter",
+     "date": "2026-12-23T16:29-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/f5350990aee10429efc0e401151aff0861af1cdd/1052_898_2676_2140/master/2676.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=bec2d881f23f68334ab71bf305208f82",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "网络攻击危机之下，澳大利亚多个政府机构圣诞期间关闭在线服务",
+      "en": "Australian government bodies shut down online services over Christmas amid cyber-attack crisis"
+     },
+     "summary": {
+      "zh": "澳大利亚企业监管机构Asic等多个政府机构将在圣诞假期关闭在线服务，因该国12月遭遇一波网络攻击。Asic对业务中断表示歉意，一家研究机构的献血者医疗记录也被曝光。",
+      "en": "Australia's corporate regulator Asic is among several government bodies shutting down online services over Christmas as the country reels from a wave of cyber-attacks in December. Asic apologised for the disruption, and blood donor medical records at a research institute were exposed."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+     "date": "2026-12-22T23:42-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/badd43f51554d6b02ded5aaba2db2817b75dd1d2/766_0_7660_6129/master/7660.jpg?width=700&quality=85&auto=format&fit=max&s=cde24d76869f038c2f84e9ff3a31c049",
+      "credit": "Photograph: Bianca de Marchi/AAP Photograph: Bianca de Marchi/AAP Photograph: Bi…"
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "中欧外长通电话，关切各有不同",
+      "en": "Chinese and EU top diplomats hold call with differing concerns"
+     },
+     "summary": {
+      "zh": "中国外长王毅与欧盟外交与安全政策高级代表卡拉斯通话，讨论中欧关系、黑海局势及乌克兰危机。中欧在贸易、乌克兰战争、人权制裁等议题上的分歧仍在加剧。",
+      "en": "Chinese foreign minister Wang Yi spoke with EU foreign policy chief Kaja Kallas about China-EU relations, the Black Sea situation and the Ukraine crisis. Differences between China and the EU over trade, the Ukraine war and human rights sanctions continue to deepen."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/中欧外长通电话-关切各有不同/a-80285390?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-23T05:53-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "韩国学生抗议罢免最高法院院长",
+      "en": "South Korean students protest ousting of Supreme Court chief justice"
+     },
+     "summary": {
+      "zh": "数千名韩国学生抗议政府罢免最高法院院长的举措。",
+      "en": "Thousands of South Korean students protested the government's push to oust the Supreme Court chief justice."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
+     "date": "2026-12-23T16:43-05:00",
+     "image": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798062176.jpg?resize=1920%2C1080&quality=80",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "哈西娜暗示将返回，印度与孟加拉国关系紧张",
+      "en": "India-Bangladesh tensions simmer as Hasina signals bid to return"
+     },
+     "summary": {
+      "zh": "在对反政府抗议的残酷镇压后流亡的前总理哈西娜承诺几天内返回。",
+      "en": "Ex-prime minister Sheikh Hasina, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-22T20:18-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "加拿大为何呼吁民众在家中准备现金",
+      "en": "Why Canada is urging people to keep cash at home"
+     },
+     "summary": {
+      "zh": "加拿大新公布的网络攻击应对指引，引发各界讨论如何应对可能利用人工智能发动的网络攻击。",
+      "en": "Canada's newly published cyberattack response guidance has prompted discussion of how to prepare for cyberattacks that may use AI."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "BBC 中文",
+     "link": "https://www.bbc.com/zhongwen/articles/cqe99jmgvyjzo/trad?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-23T00:20-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/e7f6/live/171e98a0-fd78-11f1-bba7-8df62552dfa9.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "记录乌克兰受伤儿童的照片获联合国儿童基金会德国分会年度大奖",
+      "en": "Photos of wounded Ukrainian children win UNICEF Germany Photo of the Year"
+     },
+     "summary": {
+      "zh": "法国摄影师吉尔布凭借一组记录乌克兰战争中身受重伤儿童的摄影报道，荣获联合国儿童基金会德国分会2026年年度照片大奖。",
+      "en": "French photographer Gaëlle Girbes won UNICEF Germany's 2026 Photo of the Year for a series documenting children seriously wounded in the war in Ukraine."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/乌克兰男孩的伤痕与勇气-照片获unicef年度最佳奖/a-80286667?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-23T07:29-05:00",
+     "image": null,
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "伊朗局势暂缓与乌克兰圣诞停火前的袭击，构成今日国际新闻的两条主线。",
+    "en": "Easing talk on Iran and strikes on Ukraine ahead of a Christmas ceasefire are the day's two main threads."
+   },
+   "name": {
+    "zh": "国际",
+    "en": "World"
+   }
+  },
+  {
+   "id": "china",
+   "items": [
+    {
+     "title": {
+      "zh": "美中将釜山贸易休战延长六个月，距特朗普与习近平会晤仅数日",
+      "en": "US and China extend Busan trade truce by six months, days after Trump-Xi meeting"
+     },
+     "summary": {
+      "zh": "特朗普周三表示，美国同意将《釜山协议》延长六个月，此前数天他在迈阿密会见了中国领导人习近平。他称“双方将避免进一步升级”，并说“人们对此感到担忧”。",
+      "en": "President Trump said on Wednesday the US has agreed to a six-month extension of the Busan Agreement on trade, days after meeting Chinese leader Xi Jinping in Miami. He said both sides will avoid further escalation and that people were worried about that."
+     },
+     "key": {
+      "zh": "美中贸易休战再延长六个月。",
+      "en": "US-China trade truce extended another six months."
+     },
+     "source": "SCMP",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting",
+     "date": "2026-12-23T16:47-05:00",
+     "image": {
+      "src": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/24b5da41-547e-4975-9566-b0b0464182d9_f29f8b5f.jpg?itok=YT8vDL2G&v=1798069068",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "据报道，美国限制AI芯片后中国考虑稀土出口禁令",
+      "en": "China reportedly considering rare earth export ban after US curbs on AI chips"
+     },
+     "summary": {
+      "zh": "据报道，为报复美国对其获取先进AI芯片的限制，中国正考虑新的稀土出口限制，包括可能全面禁止出口。德国之声称，特朗普认为限制芯片对华出口的法案可能引发贸易战，提出仅限制高端芯片出口。",
+      "en": "China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation for US curbs on its access to advanced AI chips. Deutsche Welle reports Trump believes a bill restricting chip exports to China could trigger a trade war and proposed limiting only high-end chips."
+     },
+     "key": {
+      "zh": "据报道，中国考虑以稀土出口限制回应芯片管制。",
+      "en": "China reportedly weighs rare earth curbs in answer to chip controls."
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+     "date": "2026-12-23T12:14-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/0e7915edfb633884bc7797b6b67eca895fe755c3/0_9_4821_3856/master/4821.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e8c34557190f420d85b49d9ca1edf47d",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "美英呼吁释放黎智英，北京称外部势力“炒作”",
+      "en": "US and UK urge release of Jimmy Lai; Beijing says outside forces are hyping it"
+     },
+     "summary": {
+      "zh": "据报道，79岁的香港媒体大亨黎智英从狱中被送往医院。美国和英国出于人道主义呼吁立即释放他，北京则称是外部势力“炒作”。黎智英被判处20年监禁，是国安法下迄今最严厉的判罚。",
+      "en": "The 79-year-old Hong Kong media tycoon Jimmy Lai was reportedly taken from prison to hospital. The US and UK called for his immediate release on humanitarian grounds, while Beijing said outside forces are hyping the matter. He was sentenced to 20 years, the harshest sentence so far under the national security law."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/美英呼吁释放黎智英-北京称外部势力-炒作/a-80286305?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-23T06:35-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "中国超薄隔热罩成气凝胶技术新热点",
+      "en": "Chinese ultra-thin heat shield becomes new hot property in aerogel technology"
+     },
+     "summary": {
+      "zh": "这种超薄隔热罩厚度与纸板相当，可耐受1000摄氏度以上高温。本月早些时候，中国驻美大使谢锋分享了相关视频，使其受到关注。",
+      "en": "The ultra-thin heat shield is about as thick as cardboard and can survive temperatures above 1,000 degrees Celsius. It drew attention earlier this month when Chinese ambassador to the US Xie Feng shared a video of the material."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "SCMP",
+     "link": "https://www.scmp.com/news/china/science/article/3379147/chinese-ultra-thin-heat-shield-becomes-new-hot-property-aerogel-technology",
+     "date": "2026-12-23T17:00-05:00",
+     "image": {
+      "src": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/5dfe9340-6847-489d-9deb-180b4a874028_0c01bd16.jpg?itok=DxbGgyoW&v=1798023372",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "德语媒体：政治清洗瘫痪了中国经济",
+      "en": "German-language media: political purges are paralysing China's economy"
+     },
+     "summary": {
+      "zh": "《新苏黎世报》评论指出，习近平的政治清洗令党政官员胆战心惊，大都不敢作为，对疲软的经济是一针毒剂。《商报》评论称，一些西方企业高管称赞中国经济模式之际，中国企业家却怨声载道。",
+      "en": "A Neue Zuercher Zeitung commentary says Xi Jinping's prolonged political purges have left party and government officials too frightened to act, a poison for a weak economy. A Handelsblatt commentary says that while some Western executives praise China's economic model, Chinese entrepreneurs complain."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/德语媒体：政治清洗瘫痪了中国经济/a-80287939?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-23T08:59-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "中国一名士兵因在社交媒体分享军事照片被降级并提前退伍",
+      "en": "Chinese soldier demoted and discharged for sharing military photos on social media"
+     },
+     "summary": {
+      "zh": "该士兵因在社交媒体分享军事相关照片、并在网络游戏平台暴露军人身份，被降级并提前退伍。中国军方正加强信息安全工作。",
+      "en": "A Chinese soldier was demoted and discharged early after sharing military-related photographs on social media and revealing his military identity on an online gaming platform. China's military has stepped up efforts to strengthen information security."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "SCMP",
+     "link": "https://www.scmp.com/news/china/military/article/3379145/chinese-soldier-demoted-and-discharged-sharing-military-photos-social-media",
+     "date": "2026-12-23T08:00-05:00",
+     "image": {
+      "src": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/08889ee9-7a04-4fe2-8d4d-d03c7061b93a_5447b239.jpg?itok=4DhsdP3K&v=1798023156",
+      "credit": ""
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "美中贸易休战延长，但稀土出口限制的传闻为中美科技博弈增添变数。",
+    "en": "The US-China trade truce is extended, but reports of rare earth curbs add uncertainty to the tech contest."
+   },
+   "name": {
+    "zh": "中国",
+    "en": "China"
+   }
+  },
+  {
+   "id": "science",
+   "items": [
+    {
+     "title": {
+      "zh": "SpaceX星舰首次在再入地球后被完整接住",
+      "en": "SpaceX's Starship fully caught on Earth re-entry for the first time"
+     },
+     "summary": {
+      "zh": "SpaceX的星舰周二从轨道返回，火箭的两个部分首次都被发射台的钢制机械臂接住。这标志着马斯克通过可重复使用航天器降低发射成本的努力取得突破。",
+      "en": "SpaceX's Starship returned from orbit on Tuesday and, for the first time, both parts of the rocket were caught in the grip of the steel launch pad arms. The capture marks a breakthrough in Elon Musk's drive to make space launches cheaper through reusable spacecraft."
+     },
+     "key": {
+      "zh": "星舰两部分首次均被发射台接住。",
+      "en": "Both parts of Starship caught by the launch pad for the first time."
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
+     "date": "2026-12-22T16:31-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/8126191c9f46ea3fcfaa3017e4c02dbc0d7443f5/688_533_3870_3097/master/3870.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=17089934481afe56b6bb3ea5a6ee4efe",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "中国MERS病例来源仍无法解释",
+      "en": "Source of MERS virus cases in China remains unexplained"
+     },
+     "summary": {
+      "zh": "目前尚未发现感染者之间存在任何关联，科学家因此表示，必须谨慎应对这次疫情。",
+      "en": "No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully."
+     },
+     "key": {
+      "zh": "感染者之间尚无关联，疫情需谨慎应对。",
+      "en": "No link found between those infected; caution urged."
+     },
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-22T13:28-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5d3a/live/79c24000-fe23-11f1-8a12-ff4890b186c7.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "美国疾控中心公布恢复麻疹消除状态的计划",
+      "en": "CDC unveils plan to regain US measles elimination status"
+     },
+     "summary": {
+      "zh": "美国疾控中心公布了恢复麻疹消除状态的计划。公共卫生专家认为该计划令人鼓舞，但在病毒死灰复燃的过程中来得有些晚。",
+      "en": "The CDC announced a plan to regain measles elimination status in the US. Public health experts say the plan is encouraging but comes a little late in the virus's resurgence."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/23/nx-s1-6089087/cdc-unveils-plan-to-regain-measles-eliminations-status-in-the-u-s",
+     "date": "2026-12-23T04:41-05:00",
+     "image": {
+      "src": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "槲寄生创下已组装基因组最大的世界纪录",
+      "en": "Mistletoe claims world record for largest genome ever assembled"
+     },
+     "summary": {
+      "zh": "科学家重建了这种寄生植物940亿个DNA碱基对，约为人类基因组的30倍，使其成为已测序并组装的所有生物中基因组最大的。",
+      "en": "Scientists reconstructed 94bn DNA base pairs of the parasitic plant, about 30 times bigger than the human genome, making it the largest genome of any organism sequenced and assembled."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled",
+     "date": "2026-12-23T08:20-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/0f57fa9ee1778f8bfa87066f7074e7f674abc92c/743_647_2108_1687/master/2108.jpg?width=700&quality=85&auto=format&fit=max&s=b378c91f6765214c96bbb2edd56cf49f",
+      "credit": "Photograph: Aaron Chown/PA Photograph: Aaron Chown/PA Photograph: Aaron Chown/PA"
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "包裹神经的脑细胞可转为有害状态，也可转回",
+      "en": "Brain cells that insulate nerves can switch into a damaging state and back again"
+     },
+     "summary": {
+      "zh": "髓鞘是神经系统的电绝缘体，其丢失会导致神经系统疾病中的残疾，但此前并不清楚产生髓鞘的少突胶质细胞如何参与其中。",
+      "en": "Loss of myelin, the electrical insulator of the nervous system, causes disability in neurological diseases, but it was unclear how the myelin-producing oligodendrocytes are involved."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "Nature",
+     "link": "https://www.nature.com/articles/d41586-026-03943-x",
+     "date": "2026-12-22T19:00-05:00",
+     "image": {
+      "src": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03943-x/d41586-026-03943-x_54122380.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "科学家在DNA长期被忽视的区域发现糖尿病隐藏病因",
+      "en": "Scientists find a hidden cause of diabetes in a long-ignored part of DNA"
+     },
+     "summary": {
+      "zh": "科学家在人类DNA一个被忽视的区域发现了婴儿糖尿病的一种未知遗传病因。两个不产生蛋白质的基因发生突变，会扰乱约800个其他基因，其中许多与免疫系统有关。",
+      "en": "Scientists found a previously unknown genetic cause of diabetes in babies in an overlooked region of human DNA. Mutations in two genes that do not produce proteins disrupt around 800 other genes, many connected to the immune system."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm",
+     "date": "2026-12-21T07:46-05:00",
+     "image": {
+      "src": "https://www.sciencedaily.com/images/1920/biological-dna-structure-with-gene-mutation.webp",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "一种奇特的传染性癌症在鱼与鱼之间传播",
+      "en": "A bizarre contagious cancer is spreading from fish to fish"
+     },
+     "summary": {
+      "zh": "科学家发现一种在鲶鱼之间直接传播的罕见癌症，活的肿瘤细胞表现得像传染性寄生虫。这种疾病可能已存在数百年。",
+      "en": "Scientists discovered an unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+     "date": "2026-12-22T13:40-05:00",
+     "image": {
+      "src": "https://www.sciencedaily.com/images/1920/catfish-with-melanoma-cancer.webp",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "斯坦福科学家发现一种可能逆转衰老迹象的海鲜成分",
+      "en": "Stanford scientists find seafood compound that may reverse signs of aging"
+     },
+     "summary": {
+      "zh": "在老年小鼠中，海鞘中天然存在的化合物改善了记忆、减轻了脑部炎症，并刺激毛发年轻化生长。",
+      "en": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation and stimulated youthful hair growth in aged mice."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+     "date": "2026-12-22T10:37-05:00",
+     "image": {
+      "src": "https://www.sciencedaily.com/images/1920/woman-anti-aging-beauty-treatment-face-close-up.webp",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "迷幻药接近获FDA批准，但严格限制可能保留",
+      "en": "Psychedelics are nearing FDA approval, but strict limits could remain"
+     },
+     "summary": {
+      "zh": "裸盖菇素可能很快作为获批的医学疗法上市，但对该物质的许多限制可能仍将保留。",
+      "en": "Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
+     "date": "2026-12-23T05:00-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "结肠癌中组织与细胞状态同时改变预后较差",
+      "en": "Poor outcomes in colon cancer when tissue and cell state change together"
+     },
+     "summary": {
+      "zh": "细胞核和组织结构的特征长期以来可预测结直肠癌的结局。研究发现它们与癌细胞状态共同演变，组织碎裂与预后不良及再生性干细胞状态的出现相关。",
+      "en": "Features of the cell nucleus and tissue architecture have long predicted colorectal cancer outcomes. They co-evolve with cancer-cell state, with tissue fragmentation associated with poor prognosis and the emergence of regenerative stem-cell states."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "Nature",
+     "link": "https://www.nature.com/articles/d41586-026-03863-w",
+     "date": "2026-12-22T19:00-05:00",
+     "image": {
+      "src": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03863-w/d41586-026-03863-w_54122276.jpg",
+      "credit": ""
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "从星舰首次完整回收到新疆MERS病例溯源，科学与健康新闻兼有突破与未解之谜。",
+    "en": "From Starship's first full catch to unexplained MERS cases, science and health news mixes breakthroughs and open questions."
+   },
+   "name": {
+    "zh": "科学与健康",
+    "en": "Science & Health"
+   }
+  }
+ ]
+}
