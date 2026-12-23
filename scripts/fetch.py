@@ -41,6 +41,7 @@ from zoneinfo import ZoneInfo
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WORK = os.path.join(ROOT, ".work")
 NY = ZoneInfo("America/New_York")
+BJ = ZoneInfo("Asia/Shanghai")  # issues are dated by the Beijing date
 UA = "Mozilla/5.0 (compatible; daily-brief-bot/2.0; +https://github.com/Chielax-dev/daily-brief)"
 WINDOW_HOURS = 30          # news published in the last 30 hours
 SLOW_WINDOW_HOURS = 72     # AI labs and journals post less often
@@ -704,7 +705,7 @@ def save_state(st, offered, mk):
 
 def collect_main():
     now = dt.datetime.now(dt.timezone.utc)
-    st = {"now": now.isoformat(timespec="seconds"), "today": now.astimezone(NY).date().isoformat(),
+    st = {"now": now.isoformat(timespec="seconds"), "today": now.astimezone(BJ).date().isoformat(),
           "start": (now - dt.timedelta(hours=WINDOW_HOURS)).astimezone(NY).isoformat()}
     pools = collect(now)
     for s, v in pools.items():

@@ -2,7 +2,7 @@
 """Post today's key points to the Pachat group after the site updates.
 
 Runs as the last step of .github/workflows/daily-brief.yml when the repository
-secret PACHAT_TOKEN is set. Reads data/<New York date>.json and posts the
+secret PACHAT_TOKEN is set. Reads data/<Beijing date>.json and posts the
 headline and the five key points (top.zh) with a link to the site. The opKey
 is per issue build (date plus the time the issue was generated), so a retry of the
 same build never posts twice, while tonight's issue still posts after a manual run.
@@ -40,7 +40,7 @@ def main():
     if not token:
         print("PACHAT_TOKEN is not set; nothing posted.")
         return 0
-    date = dt.datetime.now(ZoneInfo("America/New_York")).date().isoformat()
+    date = dt.datetime.now(ZoneInfo("Asia/Shanghai")).date().isoformat()
     path = os.path.join(ROOT, "data", f"{date}.json")
     if not os.path.exists(path):
         print(f"No issue for {date}; nothing posted.")

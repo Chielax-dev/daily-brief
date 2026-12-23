@@ -2,9 +2,10 @@ name: 每日早报
 
 on:
   schedule:
-    # 6:00 AM in Beijing every day (UTC+8 all year, no daylight saving) = 22:00 UTC.
-    # GitHub may start scheduled runs late, sometimes by hours.
-    - cron: "0 22 * * *"
+    # 4:00 AM in Beijing every day (UTC+8 all year, no daylight saving) = 20:00 UTC.
+    # GitHub may start scheduled runs late, sometimes by hours. Each issue is
+    # dated by the Beijing date.
+    - cron: "0 20 * * *"
   workflow_dispatch:
 
 permissions:
@@ -119,7 +120,7 @@ jobs:
             echo "Nothing changed."
             exit 0
           fi
-          git commit -m "brief: $(TZ=America/New_York date +%F)"
+          git commit -m "brief: $(TZ=Asia/Shanghai date +%F)"
           git push
 
       - name: Ask GitHub Pages to publish
