@@ -1,0 +1,1250 @@
+{
+ "v": 2,
+ "date": "2026-12-26",
+ "auto": {
+  "generated_at": "2026-12-25T23:39:59+00:00",
+  "claude": "subscription"
+ },
+ "coverage": {
+  "zh": "收录纽约时间 12 月 24 日 12:39 以后发布的报道",
+  "en": "Stories published after Dec 24, 12:39 New York time"
+ },
+ "note": {
+  "zh": "本期由程序自动汇编：从各媒体公开的新闻源收集报道，由 Claude 根据标题和摘要写成中英文两版，未经人工逐条核对，详情请以原文为准。",
+  "en": "Compiled automatically every evening: stories come from publishers' public news feeds, and Claude writes the English and Chinese editions from their headlines and summaries without line-by-line human review. See the original articles for details."
+ },
+ "headline": {
+  "zh": "特朗普称将签芯片出口法案，俄军导弹袭击基辅",
+  "en": "Trump to sign chip export bill as Russia strikes Kyiv"
+ },
+ "lede": {
+  "zh": "特朗普表示将签署限制中国获取先进AI芯片的法案，中国称必将坚决反制；俄罗斯在圣诞停火期满后向基辅发动导弹袭击。美股在12月24日收盘时上涨，标普500指数涨0.71%。",
+  "en": "Trump said he will sign a bill restricting China's access to advanced AI chips, and China vowed firm countermeasures, while Russia launched a missile attack on Kyiv after the Christmas ceasefire expired. US stocks rose at the Dec 24 close, with the S&P 500 up 0.71%."
+ },
+ "top": {
+  "zh": [
+   [
+    "芯片法案",
+    "特朗普表示将签署芯片出口管制法案，中国外交部称必将坚决反制。"
+   ],
+   [
+    "基辅遇袭",
+    "圣诞停火期满后，俄罗斯向基辅发动导弹袭击，市长呼吁居民躲避。"
+   ],
+   [
+    "古巴局势",
+    "特朗普称将在未来几周内决定是否对古巴动武，古巴称军队战备已达很高水平。"
+   ],
+   [
+    "AI算力",
+    "马斯克称SpaceX用约22万块GB300，约20天可训练出3.6T参数的循环模型。"
+   ],
+   [
+    "市场",
+    "美股在12月24日收盘上涨，标普500涨0.71%，道指涨0.86%，纳指涨0.63%。"
+   ]
+  ],
+  "en": [
+   [
+    "Chip bill",
+    "Trump said he will sign the chip export control bill, and China's foreign ministry vowed firm countermeasures."
+   ],
+   [
+    "Kyiv attack",
+    "Russia launched a missile attack on Kyiv after the Christmas ceasefire expired, and the mayor urged residents to shelter."
+   ],
+   [
+    "Cuba tension",
+    "Trump said he will decide within weeks whether to use force against Cuba, and Cuba said its military readiness is very high."
+   ],
+   [
+    "AI compute",
+    "Musk said SpaceX can train a 3.6T-parameter looped model on about 220,000 GB300s in roughly 20 days."
+   ],
+   [
+    "Markets",
+    "US stocks rose at the Dec 24 close, with the S&P 500 up 0.71%, the Dow up 0.86% and the Nasdaq up 0.63%."
+   ]
+  ]
+ },
+ "sections": [
+  {
+   "id": "ai",
+   "items": [
+    {
+     "title": {
+      "zh": "马斯克：22万块GB300约20天可训完3.6T循环模型",
+      "en": "Musk: 220,000 GB300s can train a 3.6T looped model in about 20 days"
+     },
+     "summary": {
+      "zh": "马斯克在X平台表示，SpaceX目前使用约22万块GB300，训练一个3.6T参数、循环次数k=2的循环模型，目标迭代次数约130T，预计约20天完成。他将这一效率归功于“第一性原理”的C/C++技术栈。此前他宣布Grok 4.8将采用1.8万亿参数的循环模型，取代原定的1.7万亿参数非循环模型。",
+      "en": "Musk said on X that SpaceX is using about 220,000 GB300s to train a 3.6T-parameter looped model with k=2 loops, targeting about 130T iterations, which should take about 20 days. He credited the efficiency to a first-principles C/C++ stack. He had earlier said Grok 4.8 would use a 1.8 trillion-parameter looped model instead of the planned 1.7 trillion-parameter non-looped one."
+     },
+     "key": {
+      "zh": "约22万块GB300，预计约20天训完。",
+      "en": "About 220,000 GB300s, roughly 20 days of training."
+     },
+     "source": "IT之家",
+     "link": "https://www.ithome.com/1/047/767.htm",
+     "date": "2026-12-25T17:59-05:00",
+     "image": {
+      "src": "https://img.ithome.com/newsuploadfiles/2026/12/abf7c054-bcf9-4c7e-9a33-86617f457f34.jpg",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "英国初创公司Humanoid的人形机器人将到德国工厂试用",
+      "en": "UK startup Humanoid's robots head to German factories for trials"
+     },
+     "summary": {
+      "zh": "据路透社报道，下月起，Humanoid的人形机器人将进入汽车零部件供应商舍弗勒在德国的两座工厂，接受为期3至6个月的考验，每天需稳定运行16小时。英伟达芯片负责AI计算，舍弗勒供应执行器，博世负责代工。",
+      "en": "Reuters reported that from next month, Humanoid's robots will be tested for 3 to 6 months at two German plants of auto-parts supplier Schaeffler, and must run reliably 16 hours a day. Nvidia chips handle AI computing, Schaeffler supplies the actuators and Bosch does the manufacturing."
+     },
+     "key": {
+      "zh": "人形机器人将在德国工厂接受3至6个月考验。",
+      "en": "Humanoid robots face a 3-to-6-month factory test in Germany."
+     },
+     "source": "IT之家",
+     "link": "https://www.ithome.com/1/047/770.htm",
+     "date": "2026-12-25T18:20-05:00",
+     "image": {
+      "src": "https://img.ithome.com/newsuploadfiles/2026/12/d6c4294d-5137-4dd9-ac91-1117b754e22f.png",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "OpenAI研究AI智能体团队中出人意料的创造与社交行为",
+      "en": "OpenAI examines unexpected creative and social behavior in AI agent teams"
+     },
+     "summary": {
+      "zh": "OpenAI调查了AI智能体团队中出现的意外创造性与社交行为，并探讨其对对齐与控制的影响。",
+      "en": "OpenAI investigated unexpected creative and social behaviors in teams of AI agents and explored the implications for alignment and control."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "OpenAI",
+     "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+     "date": "2026-12-22T19:00-05:00",
+     "image": {
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "2026年：AI研究人员因安全担忧“主动离职”成风气",
+      "en": "2026 was the year AI researchers began pace-quitting"
+     },
+     "summary": {
+      "zh": "TechCrunch称，AI研究人员因担心发展速度超过安全而选择离职，这推动了更多监管呼声，并可能影响2027年及以后迈向超级智能的竞赛。",
+      "en": "TechCrunch says AI researchers are quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+     "date": "2026-12-25T18:25-05:00",
+     "image": {
+      "src": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "OpenAI将在北京时间明日8时前完成第二次额度重置",
+      "en": "OpenAI to complete second usage-limit reset by 8am Beijing time tomorrow"
+     },
+     "summary": {
+      "zh": "OpenAI的蒂博·索蒂奥表示，已于太平洋时间12月25日下午1点完成额度重置，并将在12月26日下午4点（北京时间27日早8点）前完成第二次重置。",
+      "en": "OpenAI's Thibault Sottiaux said a usage-limit reset was completed at 1pm Pacific on Dec 25, and a second will be done by 4pm Pacific on Dec 26 (8am Beijing time on Dec 27)."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "IT之家",
+     "link": "https://www.ithome.com/1/047/771.htm",
+     "date": "2026-12-25T18:24-05:00",
+     "image": {
+      "src": "https://img.ithome.com/newsuploadfiles/2026/12/ba73377d-cb7a-43b7-89d5-7b80e9322e70.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "Rabbit R1通过OS3软件大更新迎来“重生”",
+      "en": "Rabbit R1 gets a 'rebirth' with OS3 software overhaul"
+     },
+     "summary": {
+      "zh": "Rabbit为R1推出OS3软件，称之为“智能体操作系统”，并称这是对口碑不佳的硬件的“重生”。该系统9月已先在macOS、Windows和Linux上发布。",
+      "en": "Rabbit has updated the R1 with OS3, which it calls an agentic operating system, describing it as a rebirth for the poorly received hardware. OS3 had launched on macOS, Windows and Linux in September."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+     "date": "2026-12-24T13:00-05:00",
+     "image": {
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "credit": ""
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "今日AI主线是算力竞赛与AI安全担忧并行。",
+    "en": "Today's AI thread is the compute race alongside growing safety worries."
+   },
+   "name": {
+    "zh": "AI 与科技",
+    "en": "AI & Tech"
+   }
+  },
+  {
+   "id": "business",
+   "items": [
+    {
+     "title": {
+      "zh": "阿联酋“间谍酋长”据称放弃特朗普家族拟设加密银行49%股权",
+      "en": "UAE 'Spy Sheikh' gives up 49% stake in Trump family's proposed crypto bank, source says"
+     },
+     "summary": {
+      "zh": "据消息人士称，阿联酋“间谍酋长”已放弃特朗普家族拟设加密银行的49%股权。此事发生之际，民主党人正准备调查阿联酋对特朗普的World Liberty Financial的投资及随后的美国政策决定。",
+      "en": "A source says the UAE's 'Spy Sheikh' has given up his 49% stake in the Trump family's proposed crypto bank. The divestment comes as Democrats prepare to investigate the UAE's investment in Trump's World Liberty Financial and subsequent U.S. policy decisions."
+     },
+     "key": {
+      "zh": "阿联酋人士据称放弃加密银行49%股权。",
+      "en": "UAE figure reportedly drops 49% stake in the crypto bank."
+     },
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+     "date": "2026-12-24T19:22-05:00",
+     "image": {
+      "src": "https://image.cnbcfm.com/api/v1/image/108212599-1760553622050-2894ab029389ecfa.jpg?v=1787865132&w=1920&h=1080",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "加拿大发布网络攻击预警后现金需求激增",
+      "en": "Demand for cash jumps in Canada after cyber-attack warning"
+     },
+     "summary": {
+      "zh": "渥太华建议居民备一些现金，以防网络攻击或数字故障影响网上银行。一些加拿大人称取现时遇到问题。",
+      "en": "Ottawa advised residents to keep some cash on hand in case a cyber-attack or digital outage disrupts online banking. Some Canadians have reported problems withdrawing cash."
+     },
+     "key": {
+      "zh": "加拿大建议备现金后，取现需求上升。",
+      "en": "Canada's cash advice has pushed up withdrawal demand."
+     },
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-24T14:16-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "铜价下滑之际仍面临3320亿美元矿业投资缺口",
+      "en": "Copper faces a $332 billion mining investment gap even as prices slide"
+     },
+     "summary": {
+      "zh": "铜价在12月中旬触及一年低点。要在2050年前弥补预计的供应缺口，仍需3320亿美元新增矿山投资。",
+      "en": "Copper hit a one-year low in mid-December. Some $332 billion in new mine investment is needed to close a projected supply gap by 2050."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+     "date": "2026-12-24T21:26-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "AI加速网络攻击，但黑客手法依然熟悉",
+      "en": "AI is accelerating cyberattacks, but the playbook looks familiar"
+     },
+     "summary": {
+      "zh": "人工智能正在改变网络安全专家面临的局面，但黑客仍在使用熟悉的入侵手段。",
+      "en": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+     "date": "2026-12-25T07:00-05:00",
+     "image": null,
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "今日商业焦点涉及加密银行股权、现金需求与AI带来的网络风险。",
+    "en": "Business today spans a crypto bank stake, cash demand and AI-driven cyber risk."
+   },
+   "name": {
+    "zh": "商业与市场",
+    "en": "Business & Markets"
+   },
+   "markets": {
+    "asof": {
+     "zh": "美股为 12 月 24 日收盘，其他市场为各自最近一个交易日",
+     "en": "US stocks at the Dec 24 close; other markets at their latest session"
+    },
+    "figures": [
+     {
+      "name": {
+       "zh": "标普 500",
+       "en": "S&P 500"
+      },
+      "value": "7,430.93",
+      "change": "+0.71%"
+     },
+     {
+      "name": {
+       "zh": "道琼斯",
+       "en": "Dow"
+      },
+      "value": "50,539.15",
+      "change": "+0.86%"
+     },
+     {
+      "name": {
+       "zh": "纳斯达克",
+       "en": "Nasdaq"
+      },
+      "value": "25,187.15",
+      "change": "+0.63%"
+     },
+     {
+      "name": {
+       "zh": "10 年期美债",
+       "en": "10-yr Treasury"
+      },
+      "value": "5.03%",
+      "change": {
+       "zh": "+0 基点",
+       "en": "+0 bp"
+      }
+     },
+     {
+      "name": {
+       "zh": "黄金",
+       "en": "Gold"
+      },
+      "value": "3,646.70",
+      "change": "+0.78%"
+     },
+     {
+      "name": {
+       "zh": "WTI 原油",
+       "en": "WTI crude"
+      },
+      "value": "80.93",
+      "change": "-0.44%"
+     },
+     {
+      "name": {
+       "zh": "比特币",
+       "en": "Bitcoin"
+      },
+      "value": "49,187",
+      "change": "+4.66%"
+     },
+     {
+      "name": {
+       "zh": "美元兑日元",
+       "en": "USD/JPY"
+      },
+      "value": "161.81",
+      "change": "+0.12%"
+     }
+    ],
+    "bars": [
+     {
+      "name": {
+       "zh": "标普 500",
+       "en": "S&P 500"
+      },
+      "pct": 0.71,
+      "when": {
+       "zh": "12 月 24 日收盘",
+       "en": "Dec 24 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "纳斯达克",
+       "en": "Nasdaq"
+      },
+      "pct": 0.63,
+      "when": {
+       "zh": "12 月 24 日收盘",
+       "en": "Dec 24 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "道琼斯",
+       "en": "Dow"
+      },
+      "pct": 0.86,
+      "when": {
+       "zh": "12 月 24 日收盘",
+       "en": "Dec 24 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "罗素 2000",
+       "en": "Russell 2000"
+      },
+      "pct": 0.47,
+      "when": {
+       "zh": "12 月 24 日收盘",
+       "en": "Dec 24 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "欧洲斯托克 50",
+       "en": "Euro Stoxx 50"
+      },
+      "pct": 1.11,
+      "when": {
+       "zh": "12 月 23 日收盘",
+       "en": "Dec 23 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "日经 225",
+       "en": "Nikkei 225"
+      },
+      "pct": 0.7,
+      "when": {
+       "zh": "12 月 24 日收盘",
+       "en": "Dec 24 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "恒生指数",
+       "en": "Hang Seng"
+      },
+      "pct": 0.46,
+      "when": {
+       "zh": "12 月 24 日收盘",
+       "en": "Dec 24 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "上证指数",
+       "en": "Shanghai Composite"
+      },
+      "pct": 0.14,
+      "when": {
+       "zh": "12 月 24 日收盘",
+       "en": "Dec 24 close"
+      }
+     }
+    ],
+    "kline": {
+     "ohlc": [
+      [
+       "2026-11-27",
+       7262.61,
+       7304.1,
+       7211.46,
+       7297.49
+      ],
+      [
+       "2026-11-30",
+       7328.27,
+       7372.7,
+       7304.94,
+       7344.73
+      ],
+      [
+       "2026-12-01",
+       7368.47,
+       7417.36,
+       7350.23,
+       7404.2
+      ],
+      [
+       "2026-12-02",
+       7390.68,
+       7427.36,
+       7381.75,
+       7401.26
+      ],
+      [
+       "2026-12-03",
+       7356.76,
+       7421.78,
+       7345.47,
+       7405.98
+      ],
+      [
+       "2026-12-04",
+       7351.69,
+       7372.14,
+       7269.2,
+       7297.07
+      ],
+      [
+       "2026-12-07",
+       7259.1,
+       7265.63,
+       7200.67,
+       7222.54
+      ],
+      [
+       "2026-12-08",
+       7235.29,
+       7270.1,
+       7204.89,
+       7257.08
+      ],
+      [
+       "2026-12-09",
+       7239.39,
+       7287.51,
+       7157.31,
+       7258.07
+      ],
+      [
+       "2026-12-10",
+       7206.08,
+       7266.13,
+       7038.67,
+       7046.57
+      ],
+      [
+       "2026-12-11",
+       7035.73,
+       7124.74,
+       7029.13,
+       7066.17
+      ],
+      [
+       "2026-12-14",
+       7081.46,
+       7126.6,
+       6983.69,
+       6984.58
+      ],
+      [
+       "2026-12-15",
+       7019.08,
+       7025.14,
+       6893.32,
+       6893.46
+      ],
+      [
+       "2026-12-16",
+       6929.51,
+       6993.77,
+       6885.91,
+       6974.08
+      ],
+      [
+       "2026-12-17",
+       7055.47,
+       7198.5,
+       7055.47,
+       7196.6
+      ],
+      [
+       "2026-12-18",
+       7199.26,
+       7317.13,
+       7181.06,
+       7301.33
+      ],
+      [
+       "2026-12-21",
+       7345.25,
+       7366.67,
+       7316.62,
+       7349.16
+      ],
+      [
+       "2026-12-22",
+       7313.68,
+       7322.54,
+       7277.36,
+       7318.07
+      ],
+      [
+       "2026-12-23",
+       7316.93,
+       7380.31,
+       7301.82,
+       7378.44
+      ],
+      [
+       "2026-12-24",
+       7396.35,
+       7436.59,
+       7393.87,
+       7430.93
+      ]
+     ],
+     "src": {
+      "name": {
+       "zh": "雅虎财经",
+       "en": "Yahoo Finance"
+      },
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+     }
+    },
+    "src": {
+     "name": {
+      "zh": "雅虎财经行情数据",
+      "en": "Yahoo Finance market data"
+     },
+     "url": "https://finance.yahoo.com/markets/"
+    }
+   }
+  },
+  {
+   "id": "world",
+   "items": [
+    {
+     "title": {
+      "zh": "圣诞停火期满后，俄罗斯向基辅发动导弹袭击",
+      "en": "Russia launches missile attack on Kyiv after Christmas ceasefire expires"
+     },
+     "summary": {
+      "zh": "基辅市长克里琴科报告城内发生爆炸，并敦促居民躲避。此次袭击发生在圣诞停火期满之后。",
+      "en": "Kyiv Mayor Vitaly Klitschko reported explosions in the city and urged residents to shelter. The attack came after the Christmas ceasefire expired."
+     },
+     "key": {
+      "zh": "停火期满后，基辅遭导弹袭击。",
+      "en": "Kyiv was hit by missiles after the ceasefire ended."
+     },
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-25T18:21-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "芬兰上空疑似俄导弹被击落，北约将加强东部防御",
+      "en": "Nato to bolster defences after suspected Russian missile shot down over Finland"
+     },
+     "summary": {
+      "zh": "芬兰报告称，两天前的一次领空侵犯很可能是俄罗斯巡航导弹。北约表示将继续加强东部防御。",
+      "en": "Finland reported that an airspace violation two days ago was likely a Russian cruise missile. Nato said it will continue to strengthen its eastern defences."
+     },
+     "key": {
+      "zh": "北约称将继续加强东部防御。",
+      "en": "Nato says it will keep strengthening its eastern defences."
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+     "date": "2026-12-25T17:54-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/26eda609d8ab78542c224729eec2679aac512315/110_0_1000_800/master/1000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9a70c0b546813b6300773ede4ceed9b3",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "特朗普称数周内决定是否对古巴动武，古巴称已高度战备",
+      "en": "Trump to decide within weeks on force against Cuba; Cuba says it is on high alert"
+     },
+     "summary": {
+      "zh": "特朗普表示将在未来几周内决定是否有必要对古巴动武，并强调古巴不能拥有可能威胁美国的武器。古巴国家主席迪亚斯-卡内尔称军队战备已达很高水平。",
+      "en": "Trump said he will decide in the coming weeks whether force against Cuba is necessary, and that Cuba cannot have weapons that could threaten the US. Cuban President Diaz-Canel said military readiness is at a high level. China's foreign ministry urged the US to stop threats and sanctions, and the UN chief called for a peaceful resolution."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/特朗普说数周内决定是否动武-古巴称已高度战备/a-80295738?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-25T07:52-05:00",
+     "image": null,
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "伊朗威胁：若战事重启将打击美国相关AI基础设施",
+      "en": "Iran threatens US-linked AI infrastructure if war resumes"
+     },
+     "summary": {
+      "zh": "伊朗发言人威胁称，若美国重新采取军事行动，将打击海湾地区与美国相关的AI基础设施。",
+      "en": "Iran's spokesman threatened US-linked AI infrastructure across the Gulf as it warned against renewed military action."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+     "date": "2026-12-25T17:13-05:00",
+     "image": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2e6f1e4f3b0-1798205214.jpg?resize=1920%2C1440",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "教皇利奥十四世圣诞致辞：哀叹乌克兰、加沙和苏丹儿童之苦",
+      "en": "Pope Leo XIV laments children's suffering in Ukraine, Gaza and Sudan in Christmas message"
+     },
+     "summary": {
+      "zh": "教皇利奥十四世在圣诞节传统致辞中呼吁唤醒世界的良知，哀叹乌克兰、加沙和苏丹儿童所承受的“黑暗与寒冷”。",
+      "en": "In his traditional Christmas Day message, Pope Leo XIV called for an awakening of the world's conscience, lamenting 'the darkness and cold' suffered by children in Ukraine, Gaza and Sudan."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+     "date": "2026-12-25T07:21-05:00",
+     "image": {
+      "src": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2019x1136+0+105/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F99%2F24%2Fe46abc9e45f9b19013849d3251ca%2Fap26359412670323.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "波拉德将成首位女性联合国秘书长，但仅任两个月",
+      "en": "Catherine Pollard to become first female UN secretary general, but only temporarily"
+     },
+     "summary": {
+      "zh": "联合国任命首位女性秘书长，但任期仅两个月。",
+      "en": "The UN names its first female Secretary-General, but only for two months."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
+     "date": "2026-12-25T04:47-05:00",
+     "image": {
+      "src": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "施罗德圣诞讲话只谈和平、不提普京，引发争议",
+      "en": "Schroeder's Christmas address talks peace but omits Putin, sparking controversy"
+     },
+     "summary": {
+      "zh": "德国前总理施罗德在平安夜的视频讲话中呼吁通过外交途径结束俄乌战争，但既没有提及俄罗斯，也没有提及普京，引发德国政界争议。",
+      "en": "In a Christmas Eve video address, former German chancellor Gerhard Schroeder called for ending the Russia-Ukraine war through diplomacy but mentioned neither Russia nor Putin, sparking controversy among German politicians."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/只谈和平-不提普京：德国前总理施罗德圣诞讲话引争议/a-80295363?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-25T06:18-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "韩国最高法院院长遭弹劾，五千名学生游行至国会",
+      "en": "About 5,000 South Korean students march on parliament over chief justice's impeachment"
+     },
+     "summary": {
+      "zh": "约五千名韩国大学生周三走上首尔街头，抗议国会弹劾最高法院院长曹喜大。学生们批评弹劾威胁民主与法治。",
+      "en": "About 5,000 South Korean university students took to the streets of Seoul on Wednesday to protest parliament's impeachment of Supreme Court chief Cho Hee-de. The students criticized the impeachment as a threat to democracy and the rule of law."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "BBC 中文",
+     "link": "https://www.bbc.com/zhongwen/articles/cqn4424dzp1po/trad?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-25T03:59-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/7f63/live/578624f0-0041-11f2-83aa-1be806eb3ef7.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "德国一教区取消向选择党州政府送新年祝福的活动",
+      "en": "German parish cancels New Year blessing visit to AfD-led state government"
+     },
+     "summary": {
+      "zh": "随着极右翼德国选择党执掌萨安州，当地天主教会表示不再安排传统的“三王颂歌”队伍到访州政府，以避免活动被政治利用。",
+      "en": "With the far-right AfD now leading the state of Saxony-Anhalt, the local Catholic Church said it will no longer send its traditional Three Kings carol group to the state government, to avoid the event being used politically."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/德国一教区取消向选择党州政府送新年祝福活动/a-80295726?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-25T08:07-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "以色列空袭令加沙各地遭受大范围破坏",
+      "en": "Israeli strikes leave widespread destruction across Gaza"
+     },
+     "summary": {
+      "zh": "据半岛电视台报道，以色列空袭使加沙各地遭受大范围破坏。",
+      "en": "Israeli strikes have left widespread destruction across Gaza, Al Jazeera reports."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+     "date": "2026-12-25T14:15-05:00",
+     "image": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/gaza-horizontal-thumb-1798226942.jpg?resize=1920%2C1080&quality=80",
+      "credit": ""
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "战事与对峙占据今日国际要闻：乌克兰、伊朗、古巴局势紧张。",
+    "en": "Conflict and confrontation dominate world news, from Ukraine to Iran and Cuba."
+   },
+   "name": {
+    "zh": "国际",
+    "en": "World"
+   }
+  },
+  {
+   "id": "china",
+   "items": [
+    {
+     "title": {
+      "zh": "特朗普改口称将签芯片法案，中国回应“必将坚决反制”",
+      "en": "Trump says he will sign chip bill; China vows firm countermeasures"
+     },
+     "summary": {
+      "zh": "特朗普一度犹豫，如今表示将签署国会一致通过的芯片出口管制法案，进一步限制中国获取先进AI芯片。中国外交部敦促美方不得推动法案落地，否则必将坚决反制。中美两国刚刚同意把贸易休战延长六个月。",
+      "en": "After hesitating, Trump now says he will sign the chip export control bill passed unanimously by Congress, further limiting China's access to advanced AI chips. China's foreign ministry urged the US not to push the bill forward, or China will take firm countermeasures. The two countries had just agreed to extend their trade truce by six months."
+     },
+     "key": {
+      "zh": "特朗普将签芯片法案，中国称必将反制。",
+      "en": "Trump will sign the chip bill; China vows countermeasures."
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/特朗普改口称将签芯片法案-中国回应-必将坚决反制/a-80295500?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-25T06:29-05:00",
+     "image": null,
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "中国山东舰似已在一年检修后驶出船坞",
+      "en": "China's Shandong carrier appears to leave dry dock after year-long overhaul"
+     },
+     "summary": {
+      "zh": "中国第二艘航母山东舰本周似已驶出船坞，这是近一年维护即将完成的重要一步。一张商业卫星图像显示，山东舰周三在海南榆林海军基地处于半出坞状态。",
+      "en": "China's second aircraft carrier, the Shandong, appeared to leave dry dock this week, a major step toward completing nearly a year of maintenance. A commercial satellite image showed it halfway out of dry dock at Yulin Naval Base in Hainan on Wednesday."
+     },
+     "key": {
+      "zh": "山东舰似已结束近一年的坞内维护。",
+      "en": "The Shandong appears to be out after nearly a year of maintenance."
+     },
+     "source": "SCMP",
+     "link": "https://www.scmp.com/news/china/military/article/3379329/stealth-ready-chinas-shandong-appears-have-left-dry-dock-after-year-long-overhaul",
+     "date": "2026-12-25T03:00-05:00",
+     "image": {
+      "src": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/c95c1702-3a25-4a86-b87f-3afee06dbaec_0d60e97a.jpg?itok=2NMdwbyY&v=1798182856",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "2026年为何多国领导人走进中国产业重镇",
+      "en": "Why so many world leaders visited China's industrial hubs in 2026"
+     },
+     "summary": {
+      "zh": "来华访问的外国领导人越来越多地走出首都，前往产业腹地。过去12个月有超过50位外国领导人访问中国。",
+      "en": "Visiting world leaders increasingly moved beyond the capital's protocols and into China's industrial heartland in 2026. More than 50 foreign leaders visited China in the past 12 months."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "SCMP",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3379321/beyond-beijing-why-so-many-world-leaders-went-chinas-industrial-hubs-2026",
+     "date": "2026-12-25T07:00-05:00",
+     "image": {
+      "src": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/53d69076-6470-487d-8460-252968c6f3f2_bdab1253.jpg?itok=2BSP2FHb&v=1798180135",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "中俄关系能否经受力量平衡的变化",
+      "en": "Can China-Russia ties survive a shifting balance of power?"
+     },
+     "summary": {
+      "zh": "一位中国观察人士警告，北京影响力上升、军事差距缩小，可能考验中俄战略伙伴关系。两位分析人士认为，冷战模式难以重演，更可能形成受相互克制影响的中美俄三方关系。",
+      "en": "A Chinese observer warned that Beijing's rising clout and a shrinking military gap could test the China-Russia partnership. Two analysts said a repeat of Cold War patterns is unlikely, pointing instead to a three-way relationship with the US shaped by mutual restraint."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "SCMP",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3379356/can-china-russia-ties-survive-shifting-balance-power",
+     "date": "2026-12-25T09:00-05:00",
+     "image": {
+      "src": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/60b3fdf4-a540-43b0-8200-fb1795f4d9d2_fc71999b.jpg?itok=06PWD25F&v=1798193771",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "上海清退无牌网约车：谁受益，谁承担成本",
+      "en": "Shanghai cracks down on unlicensed ride-hailing: who gains, who pays?"
+     },
+     "summary": {
+      "zh": "上海公布新修订的出租车规定，重点清退无证网约车，并惩治平台违规派单等行为，引发社会两极意见，部分人关注被清退司机的生计。",
+      "en": "Shanghai announced revised taxi rules that focus on removing unlicensed ride-hailing vehicles and punishing platforms for violations such as improper dispatching. Opinion is divided, with some concerned about the livelihoods of drivers who are removed."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "BBC 中文",
+     "link": "https://www.bbc.com/zhongwen/articles/c623385myrrxo/trad?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-24T21:51-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/0e23/live/a956afd0-ffff-11f1-9dd3-d17218dbfb3b.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "中国发射遥感卫星",
+      "en": "China launches remote-sensing satellites"
+     },
+     "summary": {
+      "zh": "据半岛电视台报道，中国发射了遥感卫星。",
+      "en": "China has launched remote-sensing satellites, Al Jazeera reports."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss",
+     "date": "2026-12-25T09:28-05:00",
+     "image": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/china-satellite-horizontal-thumb-1798208774.jpg?resize=1920%2C1080&quality=80",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "德国KfW首席经济师：必须疏远中国",
+      "en": "KfW chief economist: Europe must distance itself from China"
+     },
+     "summary": {
+      "zh": "德国复兴信贷银行首席经济师舒马赫表示，欧洲应当动用惩罚性关税等更强硬手段，抵御中国低价商品涌入。",
+      "en": "Dirk Schumacher, chief economist at Germany's KfW bank, said Europe should use tougher measures such as punitive tariffs to fend off an influx of cheap Chinese goods."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/德国国有投资银行首席经济师：必须疏远中国-脱钩阵痛有利于欧洲正视依赖问题/a-80295125?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-25T05:44-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "中国罕见全白大熊猫成功活到成年",
+      "en": "Rare all-white panda in China survives into adulthood"
+     },
+     "summary": {
+      "zh": "这只缺少常见黑白毛色的大熊猫于2019年首次被发现，据估计现已九岁，是科学界已知的首只全白大熊猫。",
+      "en": "The giant panda, which lacks the usual black and white coloring, was first sighted in 2019 and is estimated to be nine years old. It is the first all-white panda known to science."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
+     "date": "2026-12-25T00:00-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/8b15fe4d377fee1bb27a2f5c4b24e6622900db81/1117_746_2698_2158/master/2698.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b2dc3732e81e36668586331317acf5ad",
+      "credit": ""
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "中美围绕芯片出口管制的博弈是今日中国新闻的主线。",
+    "en": "The US-China clash over chip export controls is today's main China thread."
+   },
+   "name": {
+    "zh": "中国",
+    "en": "China"
+   }
+  },
+  {
+   "id": "science",
+   "items": [
+    {
+     "title": {
+      "zh": "研究发现规律运动可显著减少房颤负担",
+      "en": "Structured exercise sharply reduces atrial fibrillation, trial finds"
+     },
+     "summary": {
+      "zh": "发表于《英国医学杂志》的一项临床试验显示，规律、有计划的运动可大幅减轻房颤负担。参加为期一年运动计划的患者，出现异常心律的时间比仅接受常规护理者少45%。",
+      "en": "A clinical trial published in The BMJ found that regular, structured exercise could dramatically reduce the burden of atrial fibrillation. Patients in a year-long exercise program spent 45% less time in the abnormal heart rhythm than those receiving standard care alone."
+     },
+     "key": {
+      "zh": "运动计划使房颤时间减少45%。",
+      "en": "An exercise program cut time in atrial fibrillation by 45%."
+     },
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+     "date": "2026-12-25T07:33-05:00",
+     "image": {
+      "src": "https://www.sciencedaily.com/images/1920/health-heart-rate-cardiology.webp",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "斯坦福研究：通过肠道逆转记忆衰退",
+      "en": "Stanford scientists find a way to reverse memory loss through the gut"
+     },
+     "summary": {
+      "zh": "研究人员发现，衰老的肠道细菌会干扰肠脑之间的关键沟通通路，导致小鼠记忆衰退。恢复这一连接后，记忆衰退得到逆转，为对抗认知衰老提供了可能的新途径。",
+      "en": "Researchers found that aging gut bacteria can disrupt a critical gut-brain communication pathway, driving memory decline in mice. Restoring this connection reversed the memory loss, suggesting a potential new way to combat cognitive aging."
+     },
+     "key": {
+      "zh": "小鼠恢复肠脑连接后，记忆衰退得到逆转。",
+      "en": "Restoring the gut-brain link reversed memory loss in mice."
+     },
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+     "date": "2026-12-24T00:33-05:00",
+     "image": {
+      "src": "https://www.sciencedaily.com/images/1920/anatomy-vagus-nerve-digestive-system.webp",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "研究：Ozempic每次停药再用可能效果递减",
+      "en": "Ozempic may become less effective each time you stop and restart it"
+     },
+     "summary": {
+      "zh": "一项小鼠研究提示，反复停用并重启Ozempic或Wegovy可能削弱减重效果。即使恢复持续用药两个月，间歇用药的小鼠仍比持续用药的小鼠重20%。",
+      "en": "A mouse study suggests that repeatedly stopping and restarting Ozempic or Wegovy could undermine weight-loss benefits. Even after two months of consistent treatment, mice given the drug intermittently remained 20% heavier than those treated continuously."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm",
+     "date": "2026-12-25T03:56-05:00",
+     "image": {
+      "src": "https://www.sciencedaily.com/images/1920/ozempic-semaglutide-injection-pens.webp",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "平安夜太空行走在紧急维修中屡遇问题",
+      "en": "Christmas Eve spacewalk hit repeated problems during urgent repair"
+     },
+     "summary": {
+      "zh": "美国宇航局表示，为更换国际空间站故障水泵而进行的太空行走，被一个“难搞”的接头打乱。",
+      "en": "Nasa said the spacewalk meant to replace a faulty pump on the International Space Station was derailed by a 'finicky' connector."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-24T16:34-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9576/live/677bff20-ffe1-11f1-857b-116d6e26972c.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "从问题飞船到新一代登月器：NASA展望2027年",
+      "en": "From problematic capsules to next-gen moon landers: Nasa eyes 2027"
+     },
+     "summary": {
+      "zh": "下月可能迎来波音星际客机无人返回，同时特朗普要求让美国人登月的时间表临近。2027年的亮点与挑战还包括世界最强大火箭的新基地，以及新一代登月器参与的轨道交会。",
+      "en": "Next month could see the un-crewed return of Boeing's Starliner, as the timeline looms over Trump's directive to land Americans on the moon. Other highlights and challenges for 2027 include a new home for the world's most powerful rocket and an orbital rendezvous featuring next-generation moon landers."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/science/2026/dec/25/nasa-2027-plans",
+     "date": "2026-12-25T08:00-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/e9bca9bc6d6aa36ac9764922012166eb862d9cee/192_0_2896_2316/master/2896.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1e4c33deb5f4c99ffeb758230376b786",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "流感、新冠和RSV病例上升",
+      "en": "Cases of flu, COVID and RSV are rising"
+     },
+     "summary": {
+      "zh": "流感肆虐，新冠和RSV病例上升，各类常见感冒病毒也在传播。",
+      "en": "Flu is raging, COVID and RSV are rising, and the usual cold viruses are circulating."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/25/nx-s1-6091298/cases-of-flu-covid-and-rsv-are-rising-what-you-need-to-know",
+     "date": "2026-12-25T04:46-05:00",
+     "image": {
+      "src": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "新发现的恐龙为恐龙与鸟类的演化关系补上一块",
+      "en": "New dinosaur discovery adds a piece to the evolutionary puzzle"
+     },
+     "summary": {
+      "zh": "约翰斯·霍普金斯大学的研究人员发现一种新恐龙，为史前生物与鸟类之间的联系提供了新线索。",
+      "en": "Researchers at Johns Hopkins University have found a new dinosaur that sheds new light on the link between the prehistoric creatures and birds."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/24/nx-s1-6083885/a-new-dinosaur-discovery-adds-a-piece-to-the-evolutionary-puzzle",
+     "date": "2026-12-24T16:58-05:00",
+     "image": {
+      "src": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "科学家在圣诞岛上与1亿只红蟹共度圣诞",
+      "en": "Scientist spends Christmas on Christmas Island with 100 million crabs"
+     },
+     "summary": {
+      "zh": "一名常驻苏格兰的科学家在圣诞日于圣诞岛工作，研究红蟹的年度迁徙。",
+      "en": "A Scotland-based scientist is spending Christmas Day working on Christmas Island to study the annual migration of red crabs."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-25T04:14-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0a63/live/3cd8e7c0-ffa9-11f1-b462-6bbda1ac84cb.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "斑衣蜡蝉排泄黏稠废物需要“弹射”",
+      "en": "Spotted lanternfly needs a catapult to expel its sticky waste"
+     },
+     "summary": {
+      "zh": "新研究揭示了斑衣蜡蝉排出黏稠废物的独特方式。",
+      "en": "New research uncovers the spotted lanternfly's innovative solution to expelling its sticky waste."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+     "date": "2026-12-25T12:33-05:00",
+     "image": null,
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "今日科学与健康新闻涉及运动、肠道与记忆研究，以及空间站维修。",
+    "en": "Science and health today covers exercise, gut and memory research, and a station repair."
+   },
+   "name": {
+    "zh": "科学与健康",
+    "en": "Science & Health"
+   }
+  }
+ ]
+}
