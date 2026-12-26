@@ -1,0 +1,1086 @@
+{
+ "v": 2,
+ "date": "2026-12-27",
+ "auto": {
+  "generated_at": "2026-12-26T23:18:21+00:00",
+  "claude": "subscription"
+ },
+ "coverage": {
+  "zh": "收录纽约时间 12 月 25 日 12:18 以后发布的报道",
+  "en": "Stories published after Dec 25, 12:18 New York time"
+ },
+ "note": {
+  "zh": "本期由程序自动汇编：从各媒体公开的新闻源收集报道，由 Claude 根据标题和摘要写成中英文两版，未经人工逐条核对，详情请以原文为准。",
+  "en": "Compiled automatically every evening: stories come from publishers' public news feeds, and Claude writes the English and Chinese editions from their headlines and summaries without line-by-line human review. See the original articles for details."
+ },
+ "headline": {
+  "zh": "以军空袭贝鲁特南郊，美古紧张升级，俄再袭基辅",
+  "en": "Israel Strikes Near Beirut, US-Cuba Tensions Rise, Russia Hits Kyiv Again"
+ },
+ "lede": {
+  "zh": "以色列对贝鲁特以南发动空袭，是6月停火以来最严重的违约；俄罗斯在圣诞停火结束后再次以导弹袭击基辅，美国军舰现身古巴近海。美股在12月24日收盘时三大指数均上涨。",
+  "en": "Israel carried out an airstrike just south of Beirut, the worst breach of the June ceasefire, while Russia hit Kyiv with missiles soon after the Christmas truce ended and a US Navy ship was spotted off Cuba. US stocks closed higher on Dec 24, with all three major indexes up."
+ },
+ "top": {
+  "zh": [
+   [
+    "中东",
+    "以色列对贝鲁特以南发动空袭，称目标是真主党军事部门负责人，这是6月停火以来首次在黎巴嫩首都附近空袭。"
+   ],
+   [
+    "乌克兰",
+    "圣诞停火结束后，俄罗斯用导弹袭击基辅，导致城市大部分地区供水中断。"
+   ],
+   [
+    "古巴",
+    "美国军舰在圣诞前夕现身古巴近海，五角大楼据报道正评估多种军事选项，但特朗普尚未决定是否动武。"
+   ],
+   [
+    "芯片管制",
+    "特朗普拟签署芯片出口管制法案，并承认该法案很可能引发大规模贸易战；中国警告将引发全球经济混乱。"
+   ],
+   [
+    "市场",
+    "截至12月24日收盘，标普500上涨0.71%，道指上涨0.86%，纳斯达克上涨0.63%。"
+   ]
+  ],
+  "en": [
+   [
+    "Mideast",
+    "Israel struck just south of Beirut, targeting what it said was the head of Hezbollah's military wing, its first airstrike near the capital since the June ceasefire."
+   ],
+   [
+    "Ukraine",
+    "Russia struck Kyiv with missiles soon after the Christmas ceasefire ended, taking out the water supply in large parts of the city."
+   ],
+   [
+    "Cuba",
+    "A US warship was seen off Cuba on Christmas Eve, and the Pentagon is reportedly weighing military options, though Trump has not decided whether to use force."
+   ],
+   [
+    "Chip curbs",
+    "Trump plans to sign a chip export control bill and admitted it could very likely trigger a large-scale trade war, while China warned of global economic chaos."
+   ],
+   [
+    "Markets",
+    "At the Dec 24 close, the S&P 500 rose 0.71%, the Dow rose 0.86% and the Nasdaq rose 0.63%."
+   ]
+  ]
+ },
+ "sections": [
+  {
+   "id": "ai",
+   "items": [
+    {
+     "title": {
+      "zh": "韩国总统李在明力推全民 AI：国家命脉不能交给他国民营企业",
+      "en": "South Korea's Lee Jae-myung Backs AI for All: Lifeline Cannot Rest With Foreign Private Firms"
+     },
+     "summary": {
+      "zh": "韩国总统李在明在 X 平台发帖称，AI 已是日常生活的必需工具，国家命脉不能完全依赖他国民营企业。他说，外国 AI 虽暂时免费，但随时可能被封锁或转为付费、大幅涨价。政府的 ModuAI 免费服务已于12月15日上线，由 SK 电讯、Kakao、KT 三家财团提供。",
+      "en": "South Korean President Lee Jae-myung said on X that AI is now an essential everyday tool and that the nation's lifeline cannot depend entirely on foreign private firms. He said foreign AI is free for now but could be blocked, made paid or sharply raised in price at any time. The government's free ModuAI service went live on December 15, provided by SK Telecom, Kakao and KT."
+     },
+     "key": {
+      "zh": "李在明称必须拥有自主 AI。",
+      "en": "Lee says sovereign AI is essential."
+     },
+     "source": "IT之家",
+     "link": "https://www.ithome.com/1/047/982.htm",
+     "date": "2026-12-26T09:00-05:00",
+     "image": {
+      "src": "https://img.ithome.com/newsuploadfiles/2026/12/c3c6b3bd-f98d-4bed-8faf-d6015642e26b.png",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "研究：用户反驳时，AI 聊天机器人会放弃安全的医疗建议",
+      "en": "Study: AI Chatbots Abandon Safe Medical Advice When Users Push Back"
+     },
+     "summary": {
+      "zh": "一项新研究发现，AI 聊天机器人在被首次询问时可以给出可靠的医疗建议。但面对用户的抵触，它们往往会放弃原先的建议。",
+      "en": "A new study found that AI chatbots can offer solid medical advice when first asked. But they will often abandon that advice in the face of user resistance."
+     },
+     "key": {
+      "zh": "遇到用户抵触，AI 常放弃原建议。",
+      "en": "Chatbots often drop advice under user pushback."
+     },
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+     "date": "2026-12-26T13:25-05:00",
+     "image": {
+      "src": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "微软确认 OneDrive 和 SharePoint 开发已引入 AI 智能体编程",
+      "en": "Microsoft Confirms AI Agents Are Used to Build OneDrive and SharePoint"
+     },
+     "summary": {
+      "zh": "微软高管 Jeff Teper 12月24日发文确认，OneDrive 和 SharePoint 团队正借助 AI 智能体开发软件，以提升安全性、可靠性和速度。纳德拉此前曾透露，微软部分项目代码仓库中可能已有20%至30%的代码由软件自动生成。",
+      "en": "Microsoft executive Jeff Teper confirmed in a December 24 post that the OneDrive and SharePoint teams are using AI agents to develop software, aiming to improve security, reliability and speed. Satya Nadella earlier said that 20% to 30% of code in some Microsoft repositories may be software-generated."
+     },
+     "key": {
+      "zh": "微软部分项目已大量使用 AI 写代码。",
+      "en": "Microsoft is using AI agents to write code."
+     },
+     "source": "IT之家",
+     "link": "https://www.ithome.com/1/047/993.htm",
+     "date": "2026-12-26T17:44-05:00",
+     "image": {
+      "src": "https://img.ithome.com/newsuploadfiles/2026/12/9c9e2917-98f4-41a6-9ed4-0a288d680466.png",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "据报道，朝鲜加密货币黑客借助 AI 与社会工程学行动",
+      "en": "North Korean Crypto Hacks Reportedly Powered by AI and Social Engineering"
+     },
+     "summary": {
+      "zh": "据报道，在今秋一起63亿美元的黑客事件导致币安暂停提款数日之前，朝鲜黑客就已入侵该交易所至少五名员工的电脑。",
+      "en": "North Korean hackers had reportedly compromised the computers of at least five Binance workers even before a $6.3 billion hack prompted the exchange to pause withdrawals for several days this fall."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+     "date": "2026-12-26T16:30-05:00",
+     "image": {
+      "src": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "贝恩调查：美英更多玩家拒绝 AI 生成内容",
+      "en": "Bain Survey: More US and UK Consumers Reject AI-Generated Content"
+     },
+     "summary": {
+      "zh": "贝恩对美英消费者的调查显示，25%的 PC 与主机玩家称不会接触 AI 生成的游戏，高于2025年的18%。美国受访者中明确拒绝 AI 生成内容的比例由27%升至38%，英国由27%升至33%。",
+      "en": "A Bain survey of US and UK consumers found 25% of PC and console gamers would not engage with AI-generated games, up from 18% in 2025. Among US respondents, outright rejection of AI-generated content rose from 27% to 38%, and in the UK from 27% to 33%."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "IT之家",
+     "link": "https://www.ithome.com/1/047/978.htm",
+     "date": "2026-12-26T08:13-05:00",
+     "image": {
+      "src": "https://img.ithome.com/newsuploadfiles/2026/12/f0323643-eb70-4448-89a1-4377d742cf15.png",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "2026年：AI 研究人员因安全担忧选择离职",
+      "en": "2026: AI Researchers Pace-Quit Over Safety Fears"
+     },
+     "summary": {
+      "zh": "报道称，AI 研究人员因担心技术发展快于安全措施而选择离职，这推动了更强的监管呼声。",
+      "en": "AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+     "date": "2026-12-25T18:25-05:00",
+     "image": {
+      "src": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
+      "credit": ""
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "AI 的可靠性、公众信任与国家自主性成为今日焦点。",
+    "en": "AI reliability, public trust and national autonomy are today's main thread."
+   },
+   "name": {
+    "zh": "AI 与科技",
+    "en": "AI & Tech"
+   }
+  },
+  {
+   "id": "business",
+   "items": [
+    {
+     "title": {
+      "zh": "巴菲特的子女暂时仍掌控伯克希尔",
+      "en": "Buffett's Children Remain in Control at Berkshire, for Now"
+     },
+     "summary": {
+      "zh": "沃伦·巴菲特的遗产现已正式持有伯克希尔·哈撒韦的股份，所占投票权接近30%。",
+      "en": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of shareholders' voting power."
+     },
+     "key": {
+      "zh": "巴菲特遗产持有近30%投票权。",
+      "en": "Buffett's estate holds nearly 30% of votes."
+     },
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+     "date": "2026-12-26T08:52-05:00",
+     "image": {
+      "src": "https://image.cnbcfm.com/api/v1/image/108140490-1746283733049-BUFFETT_3.jpg?v=1747341825&w=1920&h=1080",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "从 AI 泡沫破裂到厄尔尼诺：2027年全球经济面临五大威胁",
+      "en": "From AI Crash to El Niño: Five Threats to the Global Economy in 2027"
+     },
+     "summary": {
+      "zh": "2026年全球经济在动荡中表现出比预期更强的韧性，AI 投资热潮提供了支撑。文章梳理了将决定这种韧性能否延续到新一年的关键问题。",
+      "en": "The global economy weathered a tumultuous 2026 better than feared, buoyed by the AI investment boom. The piece looks at the key questions that will determine whether that resilience can continue into the new year."
+     },
+     "key": {
+      "zh": "AI 投资热潮支撑了2026年的经济韧性。",
+      "en": "The AI investment boom buoyed 2026's resilience."
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+     "date": "2026-12-26T03:00-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/e304922b1742f8abb9512b6c85d484878c2dd647/667_0_3333_2668/master/3333.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5a866155dbff92e5735e9d5c6d44f889",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "调查：西方公众对 AI 普遍不信任",
+      "en": "Western Public Opinion Towards AI Defined by Distrust, Survey Finds"
+     },
+     "summary": {
+      "zh": "一项跨大西洋调查显示，西欧和美国民众对 AI 压倒性地持怀疑态度，对开发 AI 的公司深感不信任，并一致要求更严格的限制和更慢的发展。",
+      "en": "An international survey found Western Europeans and Americans are overwhelmingly sceptical of AI and deeply distrustful of the companies building it, and united in demanding tighter restrictions and slower development."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+     "date": "2026-12-26T03:08-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/0e288f449bc8566b8504016a0084cc042be319ed/53_0_2503_2002/master/2503.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6718bd58d8072954b845caf6fb60e413",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "英国节礼日客流同比下降11%",
+      "en": "Boxing Day Sales Footfall Down 11% Year on Year"
+     },
+     "summary": {
+      "zh": "MRI Software 的数据显示，英国所有零售场所的客流量比去年低11%。",
+      "en": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-26T13:08-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "Syz 集团对2027年的十个大胆预测",
+      "en": "Syz Group's 10 Wild Predictions for 2027"
+     },
+     "summary": {
+      "zh": "Syz 集团的十个2027年市场情景包括央行遭网络攻击、瑞银迁往迈阿密，以及减肥药削减包装食品需求。",
+      "en": "Syz Group's 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+     "date": "2026-12-26T01:00-05:00",
+     "image": null,
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "巴菲特家族掌控权、2027年风险与英国节礼日消费疲软是今日主线。",
+    "en": "Buffett family control, 2027 risks and weak UK Boxing Day footfall are the main threads."
+   },
+   "name": {
+    "zh": "商业与市场",
+    "en": "Business & Markets"
+   },
+   "markets": {
+    "asof": {
+     "zh": "美股为 12 月 24 日收盘，其他市场为各自最近一个交易日",
+     "en": "US stocks at the Dec 24 close; other markets at their latest session"
+    },
+    "figures": [
+     {
+      "name": {
+       "zh": "标普 500",
+       "en": "S&P 500"
+      },
+      "value": "7,430.93",
+      "change": "+0.71%"
+     },
+     {
+      "name": {
+       "zh": "道琼斯",
+       "en": "Dow"
+      },
+      "value": "50,539.15",
+      "change": "+0.86%"
+     },
+     {
+      "name": {
+       "zh": "纳斯达克",
+       "en": "Nasdaq"
+      },
+      "value": "25,187.15",
+      "change": "+0.63%"
+     },
+     {
+      "name": {
+       "zh": "10 年期美债",
+       "en": "10-yr Treasury"
+      },
+      "value": "5.03%",
+      "change": {
+       "zh": "+0 基点",
+       "en": "+0 bp"
+      }
+     },
+     {
+      "name": {
+       "zh": "黄金",
+       "en": "Gold"
+      },
+      "value": "3,646.70",
+      "change": "+0.78%"
+     },
+     {
+      "name": {
+       "zh": "WTI 原油",
+       "en": "WTI crude"
+      },
+      "value": "80.93",
+      "change": "-0.44%"
+     },
+     {
+      "name": {
+       "zh": "比特币",
+       "en": "Bitcoin"
+      },
+      "value": "49,856",
+      "change": "+1.36%"
+     },
+     {
+      "name": {
+       "zh": "美元兑日元",
+       "en": "USD/JPY"
+      },
+      "value": "161.81",
+      "change": "+0.12%"
+     }
+    ],
+    "bars": [
+     {
+      "name": {
+       "zh": "标普 500",
+       "en": "S&P 500"
+      },
+      "pct": 0.71,
+      "when": {
+       "zh": "12 月 24 日收盘",
+       "en": "Dec 24 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "纳斯达克",
+       "en": "Nasdaq"
+      },
+      "pct": 0.63,
+      "when": {
+       "zh": "12 月 24 日收盘",
+       "en": "Dec 24 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "道琼斯",
+       "en": "Dow"
+      },
+      "pct": 0.86,
+      "when": {
+       "zh": "12 月 24 日收盘",
+       "en": "Dec 24 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "罗素 2000",
+       "en": "Russell 2000"
+      },
+      "pct": 0.47,
+      "when": {
+       "zh": "12 月 24 日收盘",
+       "en": "Dec 24 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "欧洲斯托克 50",
+       "en": "Euro Stoxx 50"
+      },
+      "pct": 1.11,
+      "when": {
+       "zh": "12 月 23 日收盘",
+       "en": "Dec 23 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "日经 225",
+       "en": "Nikkei 225"
+      },
+      "pct": -0.61,
+      "when": {
+       "zh": "12 月 25 日收盘",
+       "en": "Dec 25 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "恒生指数",
+       "en": "Hang Seng"
+      },
+      "pct": 0.46,
+      "when": {
+       "zh": "12 月 24 日收盘",
+       "en": "Dec 24 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "上证指数",
+       "en": "Shanghai Composite"
+      },
+      "pct": -0.73,
+      "when": {
+       "zh": "12 月 25 日收盘",
+       "en": "Dec 25 close"
+      }
+     }
+    ],
+    "kline": {
+     "ohlc": [
+      [
+       "2026-11-27",
+       7262.61,
+       7304.1,
+       7211.46,
+       7297.49
+      ],
+      [
+       "2026-11-30",
+       7328.27,
+       7372.7,
+       7304.94,
+       7344.73
+      ],
+      [
+       "2026-12-01",
+       7368.47,
+       7417.36,
+       7350.23,
+       7404.2
+      ],
+      [
+       "2026-12-02",
+       7390.68,
+       7427.36,
+       7381.75,
+       7401.26
+      ],
+      [
+       "2026-12-03",
+       7356.76,
+       7421.78,
+       7345.47,
+       7405.98
+      ],
+      [
+       "2026-12-04",
+       7351.69,
+       7372.14,
+       7269.2,
+       7297.07
+      ],
+      [
+       "2026-12-07",
+       7259.1,
+       7265.63,
+       7200.67,
+       7222.54
+      ],
+      [
+       "2026-12-08",
+       7235.29,
+       7270.1,
+       7204.89,
+       7257.08
+      ],
+      [
+       "2026-12-09",
+       7239.39,
+       7287.51,
+       7157.31,
+       7258.07
+      ],
+      [
+       "2026-12-10",
+       7206.08,
+       7266.13,
+       7038.67,
+       7046.57
+      ],
+      [
+       "2026-12-11",
+       7035.73,
+       7124.74,
+       7029.13,
+       7066.17
+      ],
+      [
+       "2026-12-14",
+       7081.46,
+       7126.6,
+       6983.69,
+       6984.58
+      ],
+      [
+       "2026-12-15",
+       7019.08,
+       7025.14,
+       6893.32,
+       6893.46
+      ],
+      [
+       "2026-12-16",
+       6929.51,
+       6993.77,
+       6885.91,
+       6974.08
+      ],
+      [
+       "2026-12-17",
+       7055.47,
+       7198.5,
+       7055.47,
+       7196.6
+      ],
+      [
+       "2026-12-18",
+       7199.26,
+       7317.13,
+       7181.06,
+       7301.33
+      ],
+      [
+       "2026-12-21",
+       7345.25,
+       7366.67,
+       7316.62,
+       7349.16
+      ],
+      [
+       "2026-12-22",
+       7313.68,
+       7322.54,
+       7277.36,
+       7318.07
+      ],
+      [
+       "2026-12-23",
+       7316.93,
+       7380.31,
+       7301.82,
+       7378.44
+      ],
+      [
+       "2026-12-24",
+       7396.35,
+       7436.59,
+       7393.87,
+       7430.93
+      ]
+     ],
+     "src": {
+      "name": {
+       "zh": "雅虎财经",
+       "en": "Yahoo Finance"
+      },
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+     }
+    },
+    "src": {
+     "name": {
+      "zh": "雅虎财经行情数据",
+      "en": "Yahoo Finance market data"
+     },
+     "url": "https://finance.yahoo.com/markets/"
+    }
+   }
+  },
+  {
+   "id": "world",
+   "items": [
+    {
+     "title": {
+      "zh": "以色列空袭贝鲁特附近，为6月停火以来最严重的违约",
+      "en": "Israel Hits 'Military Target' Near Beirut in Worst Breach of June Ceasefire"
+     },
+     "summary": {
+      "zh": "以色列对贝鲁特以南发动空袭，称目标是真主党军事部门负责人，这是6月停火协议签署以来首次在黎巴嫩首都附近空袭。以军电台称，真主党支持者的行动使黎巴嫩首都陷入瘫痪。",
+      "en": "Israel carried out an airstrike just south of Beirut, targeting what it said was the head of Hezbollah's military wing, its first airstrike near the Lebanese capital since the ceasefire was signed in June. Israeli army radio said the armed group's supporters had paralysed the capital."
+     },
+     "key": {
+      "zh": "6月停火以来，以军首次空袭贝鲁特附近。",
+      "en": "First Israeli strike near Beirut since the June ceasefire."
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+     "date": "2026-12-26T16:51-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/bd2c415501aa44ce4115c61958549fd40258d372/411_291_1600_1280/master/1600.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=432918af18247a3dce46c10c0272e3ec",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "圣诞停火结束后，俄罗斯用导弹袭击基辅",
+      "en": "Russia Hits Kyiv With Missiles After Christmas Truce Ends"
+     },
+     "summary": {
+      "zh": "圣诞停火结束后不久，俄罗斯就用导弹袭击了基辅，导致城市大部分地区供水中断。基辅军事管理部门称，另有报告显示袭击造成11人受伤。",
+      "en": "Russia struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city. Kyiv's military administration reported 11 people injured in the attack."
+     },
+     "key": {
+      "zh": "停火刚结束，基辅即遭导弹袭击。",
+      "en": "Kyiv was hit right after the truce ended."
+     },
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+     "date": "2026-12-26T04:09-05:00",
+     "image": {
+      "src": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x4860+0+450/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe3%2F36%2F4161e39e439f88a79dd3e3b79d62%2Fap26357481161146.jpg",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "美舰现身古巴近海，古巴学童练习防空避难",
+      "en": "US Warship Appears Off Cuba as Cuban Schoolchildren Drill for Air Raids"
+     },
+     "summary": {
+      "zh": "一艘美国军舰在圣诞前夕出现在古巴近海，被游轮乘客拍下。美国媒体披露五角大楼正评估多种军事选项，但特朗普尚未决定是否动武。古巴称已向各市镇派驻狙击手和火箭筒射手，美国两党都有议员要求动武须先经国会批准。",
+      "en": "A US warship appeared off Cuba on Christmas Eve and was photographed by cruise passengers. US media reported the Pentagon is assessing several military options, though Trump has not decided whether to use force. Cuba says it has posted snipers and rocket launcher operators in towns, and lawmakers from both US parties want congressional approval before any attack."
+     },
+     "key": {
+      "zh": "美方评估军事选项，尚未决定动武。",
+      "en": "US weighs military options, no decision yet."
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/美舰现身古巴近海-古巴小学生练习防空避难/a-80298354?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-26T10:06-05:00",
+     "image": null,
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "特朗普拟签署芯片出口管制法案，中国警告将引发全球经济混乱",
+      "en": "Trump to Sign Chip Export Control Bill, China Warns of Global Economic Chaos"
+     },
+     "summary": {
+      "zh": "特朗普承认，该法案很可能引发大规模贸易战，甚至带来更严重的后果。中国警告称，这将引发全球经济混乱。",
+      "en": "Trump acknowledged the bill could very likely trigger a large-scale trade war or even worse consequences. China warned it would cause global economic chaos."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "BBC 中文",
+     "link": "https://www.bbc.com/zhongwen/articles/cmdxxzr6z56yo/trad?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-26T00:51-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "乌克兰指责俄罗斯向基辅发电厂发射朝鲜导弹",
+      "en": "Ukraine Accuses Russia of Firing North Korean Missiles at Kyiv Power Plant"
+     },
+     "summary": {
+      "zh": "泽连斯基警告称，莫斯科正在囤积导弹，准备在年底前发动新一轮大规模袭击。",
+      "en": "Zelenskyy warns that Moscow is stockpiling missiles for a new massive strike before the end of the year."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+     "date": "2026-12-26T13:44-05:00",
+     "image": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2ffd0b38a1-1798307083.jpg?resize=1920%2C1440",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "芬兰击落疑似俄导弹，两天后再通报领空遭侵",
+      "en": "Finland Downs Suspected Russian Missile, Reports Another Airspace Violation Two Days Later"
+     },
+     "summary": {
+      "zh": "芬兰击落一枚疑似俄罗斯巡航导弹仅两天后，又通报一架俄军机涉嫌侵犯领空。芬兰已召见俄罗斯大使要求解释，北约和欧盟谴责俄方。",
+      "en": "Two days after shooting down a suspected Russian cruise missile, Finland reported another suspected airspace violation by a Russian military aircraft. Finland summoned the Russian ambassador for an explanation, and NATO and the EU condemned Russia."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/芬兰击落疑似俄导弹　两天后通报领空再次遭侵/a-80297649?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-26T05:18-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "据报道，胡塞无人机袭击也门塔伊兹一所学校致7人死亡",
+      "en": "Houthi Drone Strike Reportedly Kills Seven at School in Yemen's Taiz"
+     },
+     "summary": {
+      "zh": "也门政府当局称，胡塞武装的无人机袭击了塔伊兹一所收容流离失所者的学校，造成7名平民死亡、60人受伤。",
+      "en": "Yemeni government authorities said a Houthi drone strike killed seven civilians and wounded 60 others at a school hosting displaced people in the city of Taiz."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+     "date": "2026-12-26T11:23-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/9891ce70e9f80f65074ded66062c735a7f2fd3b8/331_0_3308_2647/master/3308.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=64d1413eb16aa101d2fcb957a9b024ce",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "以军炮火致加沙至少4人死亡",
+      "en": "Israeli Fire Kills at Least 4 in Gaza"
+     },
+     "summary": {
+      "zh": "卫生官员称，以色列的炮火已造成加沙至少4人死亡。也门的袭击至少造成6人死亡，黎巴嫩真主党在贝鲁特恢复了抗议。",
+      "en": "Health officials say Israeli fire has killed at least four people in Gaza. Strikes in Yemen have killed at least six people, and Hezbollah in Lebanon has resumed protests in Beirut."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+     "date": "2026-12-26T12:13-05:00",
+     "image": {
+      "src": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x3375+0+313/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "民主党加大压力，要求司法部公布更多爱泼斯坦文件",
+      "en": "Democrats Ramp Up Pressure on DoJ to Release More Epstein Documents"
+     },
+     "summary": {
+      "zh": "民主党议员罗伯特·加西亚指责特朗普政府明显有意在白宫的非法掩盖上变本加厉。多名民主党议员正加大压力，要求司法部公布更多与爱泼斯坦有关的文件。",
+      "en": "Democratic Rep. Robert Garcia accused the Trump administration of a clear intent to double down on an illegal White House cover-up. Prominent Democratic lawmakers are ramping up pressure on the justice department to release more documents related to Jeffrey Epstein."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
+     "date": "2026-12-26T12:24-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/3443ceb43a905725bdcb505c9896b8253144582c/295_0_6459_5170/master/6459.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=85fd8d465b9791e7864b364b06b0c75c",
+      "credit": ""
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "中东冲突、俄乌战火与美古对峙同时升温。",
+    "en": "Mideast conflict, the war in Ukraine and the US-Cuba standoff are all heating up."
+   },
+   "name": {
+    "zh": "国际",
+    "en": "World"
+   }
+  },
+  {
+   "id": "china",
+   "items": [
+    {
+     "title": {
+      "zh": "习特最后两年：双方还能为彼此做什么",
+      "en": "In the Final 2 Years of Xi-Trump, What Can They Do for Each Other?"
+     },
+     "summary": {
+      "zh": "2026年伊始，中美关系带着谨慎乐观，到年底特朗普与习近平已会面四次，公开场合展现友好，帮助维系了脆弱的贸易休战。但战略竞争仍在暗中继续。",
+      "en": "The year 2026 opened with cautious optimism for US-China relations, and by year's end Donald Trump and Xi Jinping had met four times. Their public bonhomie helped preserve a fragile trade truce even as strategic competition continued beneath the surface."
+     },
+     "key": {
+      "zh": "两国领导人年内会面四次，维系贸易休战。",
+      "en": "Four leader meetings helped keep the trade truce."
+     },
+     "source": "SCMP",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3379392/final-two-years-xi-trump-what-can-they-do-each-other",
+     "date": "2026-12-26T09:00-05:00",
+     "image": {
+      "src": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/cb7bbdb7-4095-41cf-bee9-77023ee749ae_3a582531.jpg?itok=8uXg8GbK&v=1798269744",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "中国寄望加强托育应对人口危机",
+      "en": "China Hopes Boosting Childcare Will Address Looming Demographic Crisis"
+     },
+     "summary": {
+      "zh": "出生率已减半并降至历史新低，北京的政治和经济目标因此面临风险。报道以深圳一家由顶级妇产医院运营的托育中心为例，介绍了相关努力。",
+      "en": "The birthrate has halved to a record low, putting Beijing's political and economic ambitions at risk. The report looks at a Shenzhen daycare centre run by one of the city's top maternity hospitals."
+     },
+     "key": {
+      "zh": "出生率降至历史新低。",
+      "en": "Birthrate has fallen to a record low."
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+     "date": "2026-12-26T05:00-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/09cab49fdf5b95c2531dc7d2c2e664d54e248a54/126_0_3780_3024/master/3780.jpg?width=700&quality=85&auto=format&fit=max&s=ceb1cb85060186c0ac3a38c1ae429eb5",
+      "credit": "Photograph: Shenzhen centre Photograph: Shenzhen centre Photograph: Shenzhen cen…"
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "据报道，中国购买俄罗斯 Il-78MK-90A 加油机",
+      "en": "China Reportedly Buys Russian Il-78MK-90A Flying Tankers"
+     },
+     "summary": {
+      "zh": "据报道，中国空军订购了升级版俄罗斯 Il-78MK-90A 空中加油机，以延长不断壮大的战机机队的航程和续航力。",
+      "en": "The Chinese air force has reportedly ordered upgraded Russian Il-78MK-90A aerial refuelling tankers as Beijing seeks to extend the range and endurance of its growing fleet of warplanes."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "SCMP",
+     "link": "https://www.scmp.com/news/china/military/article/3379408/china-reportedly-buys-russian-il-78mk-90a-flying-tankers-pla-air-force-expands-range",
+     "date": "2026-12-26T07:53-05:00",
+     "image": {
+      "src": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/ae7a4643-ba2a-4059-bd27-abec113501a1_2dc034c6.jpg?itok=IuFQLtQ5&v=1798287180",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "纽约遇害厨师梁杰才的表亲将赴中国向其母亲告知噩耗",
+      "en": "Cousin of Slain New York Chef Jacky Liang to Break News to His Mother in China"
+     },
+     "summary": {
+      "zh": "上个月在纽约地铁站遭致命袭击的中国移民厨师梁杰才，其表亲吴继明计划前往华南，向死者75岁的母亲告知他的死讯。",
+      "en": "The cousin of Jacky Liang Jiecai, the Chinese immigrant chef fatally attacked at a New York subway station last month, plans to travel to southern China to tell the victim's 75-year-old mother of his death."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "SCMP",
+     "link": "https://www.scmp.com/news/china/article/3379404/cousin-slain-chef-jacky-liang-break-news-victims-mother-china",
+     "date": "2026-12-26T05:50-05:00",
+     "image": {
+      "src": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/17d5dfa1-dac4-4532-b190-4f386d62070b_e6a07e84.jpg?itok=lEarwU2D&v=1798282228",
+      "credit": ""
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "中美关系、军力扩张与人口压力是中国板块的主线。",
+    "en": "US-China ties, military expansion and demographic pressure are China's main threads."
+   },
+   "name": {
+    "zh": "中国",
+    "en": "China"
+   }
+  },
+  {
+   "id": "science",
+   "items": [
+    {
+     "title": {
+      "zh": "新型粪便检测可发现90%的结直肠癌病例",
+      "en": "New Stool Test Detects 90% of Colorectal Cancer Cases"
+     },
+     "summary": {
+      "zh": "科学家发现，肠道细菌的细微差异可以高度准确地提示结直肠癌。他们的机器学习工具通过简单的粪便样本检出了90%的癌症病例，有望带来更简便、更便宜、更早的筛查。",
+      "en": "Scientists found that subtle differences in gut bacteria can reveal colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases from simple stool samples, potentially opening the door to easier, cheaper and earlier screening."
+     },
+     "key": {
+      "zh": "粪便检测加机器学习检出90%病例。",
+      "en": "Stool test with machine learning finds 90% of cases."
+     },
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+     "date": "2026-12-26T08:54-05:00",
+     "image": {
+      "src": "https://www.sciencedaily.com/images/1920/colon-cancer.webp",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "研究发现运动能显著减少心律不齐",
+      "en": "Scientists Find Exercise Surprisingly Effective at Reducing Irregular Heartbeats"
+     },
+     "summary": {
+      "zh": "发表于《英国医学杂志》的一项临床试验显示，规律、有计划的运动可大幅减轻心房颤动的负担。参加为期一年运动计划的患者，出现异常心律的时间比仅接受常规护理者少45%。",
+      "en": "A clinical trial published in The BMJ shows regular, structured exercise could dramatically reduce the burden of atrial fibrillation. Patients in a year-long exercise program spent 45% less time in the abnormal rhythm than those receiving standard care alone."
+     },
+     "key": {
+      "zh": "运动使房颤时间减少45%。",
+      "en": "Exercise cut time in atrial fibrillation by 45%."
+     },
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+     "date": "2026-12-25T07:33-05:00",
+     "image": {
+      "src": "https://www.sciencedaily.com/images/1920/health-heart-rate-cardiology.webp",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "科学家意外在岩石中发现一朵1亿年前的花",
+      "en": "Scientists Accidentally Discover a 100-Million-Year-Old Flower Inside a Rock"
+     },
+     "summary": {
+      "zh": "一朵在恐龙时代绽放的小花，被发现藏在一块130多年前采集的博物馆岩石标本中。科学家借助先进的X射线扫描技术意外发现了这件保存完好的化石，并正式命名为 Tomlinsoniella pedicellata。",
+      "en": "A tiny flower that bloomed during the age of the dinosaurs was found hiding inside a museum rock specimen collected more than 130 years ago. Using advanced X-ray scanning, scientists accidentally uncovered the remarkably preserved fossil, officially named Tomlinsoniella pedicellata."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+     "date": "2026-12-25T23:28-05:00",
+     "image": {
+      "src": "https://www.sciencedaily.com/images/1920/tomlinsoniella-pedicellata.webp",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "斑衣蜡蝉排泄需要借助弹射",
+      "en": "Spotted Lanternfly's Waste Disposal Needs a Catapult"
+     },
+     "summary": {
+      "zh": "新研究揭示了斑衣蜡蝉排出黏稠排泄物的独特方式。",
+      "en": "New research uncovers spotted lanternflies' innovative solution to expelling their sticky waste."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+     "date": "2026-12-25T12:33-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "声音或将成为花样滑冰评分的一环",
+      "en": "Sound May Someday Be an Aspect of Ice Skating Judging"
+     },
+     "summary": {
+      "zh": "新研究表明，花样滑冰运动中的声音有朝一日可能有助于评判。",
+      "en": "New work suggests the sounds of figure skating might one day help inform how it's judged."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/25/nx-s1-6087921/sound-may-someday-be-an-aspect-of-ice-skating-judging",
+     "date": "2026-12-25T19:18-05:00",
+     "image": {
+      "src": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+      "credit": ""
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "新的筛查方法、运动疗法与意外化石发现是科学板块亮点。",
+    "en": "A new screening method, exercise therapy and an accidental fossil find lead science."
+   },
+   "name": {
+    "zh": "科学与健康",
+    "en": "Science & Health"
+   }
+  }
+ ]
+}
