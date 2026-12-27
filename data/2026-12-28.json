@@ -1,0 +1,1061 @@
+{
+ "v": 2,
+ "date": "2026-12-28",
+ "auto": {
+  "generated_at": "2026-12-27T23:25:31+00:00",
+  "claude": "subscription"
+ },
+ "coverage": {
+  "zh": "收录纽约时间 12 月 26 日 12:25 以后发布的报道",
+  "en": "Stories published after Dec 26, 12:25 New York time"
+ },
+ "note": {
+  "zh": "本期由程序自动汇编：从各媒体公开的新闻源收集报道，由 Claude 根据标题和摘要写成中英文两版，未经人工逐条核对，详情请以原文为准。",
+  "en": "Compiled automatically every evening: stories come from publishers' public news feeds, and Claude writes the English and Chinese editions from their headlines and summaries without line-by-line human review. See the original articles for details."
+ },
+ "headline": {
+  "zh": "特朗普称不签芯片出口法案但任其生效，美古紧张升级",
+  "en": "Trump Won't Sign Chip Export Bill but Will Let It Become Law as US-Cuba Tensions Rise"
+ },
+ "lede": {
+  "zh": "特朗普表示不会签署限制对华芯片出口的法案，但会允许其不经签字成为法律；与此同时，美国对古巴施压升级，以色列在黎巴嫩打死一名真主党军事高层。AI 领域，OpenAI 宣称证明强 BSD 猜想，谷歌则为 Gemini 新增禁止破解加密体系的限制。",
+  "en": "Donald Trump said he will not sign the bill limiting chip exports to China but will let it become law without his signature, while US pressure on Cuba is escalating and Israel killed a senior Hezbollah military figure in Lebanon. In AI, OpenAI claims to have proved the strong BSD conjecture and Google has added limits to stop Gemini from being used to weaken widely used encryption."
+ },
+ "top": {
+  "zh": [
+   [
+    "芯片法案",
+    "特朗普表示不会签署这项以中国为重点的芯片管制法案，但会让其不经签字成为法律，并称其会严重损害对华关系。"
+   ],
+   [
+    "数学突破",
+    "OpenAI 宣称已证明强 BSD 猜想，距其发布弱形式证明仅隔 6 天。"
+   ],
+   [
+    "古巴局势",
+    "美军在古巴附近举行演习，美国议员警告特朗普不要攻击古巴，古巴总统称绝不投降。"
+   ],
+   [
+    "黎巴嫩袭击",
+    "以色列在贝鲁特附近打死真主党军事部门高级成员，这是数月来最接近黎巴嫩首都的以军袭击。"
+   ],
+   [
+    "工业利润",
+    "中国 11 月工业企业利润增速降至 4.9%，电子业利润翻倍而汽车业下滑 28.5%。"
+   ]
+  ],
+  "en": [
+   [
+    "Chip bill",
+    "Trump said he will not sign the China-focused chip control bill but will let it become law, saying it would do serious damage to relations with China."
+   ],
+   [
+    "AI math claim",
+    "OpenAI claims to have proved the strong BSD conjecture, just six days after presenting a proof of the weak form."
+   ],
+   [
+    "Cuba tensions",
+    "The US military is holding exercises near Cuba, lawmakers are warning Trump not to attack, and Cuba's president says the country will not surrender."
+   ],
+   [
+    "Lebanon strike",
+    "Israel killed a senior member of Hezbollah's military wing near Beirut, its closest attack to the Lebanese capital in several months."
+   ],
+   [
+    "China profits",
+    "China's industrial profit growth slowed to 4.9% in November, with electronics profits doubling while autos fell 28.5%."
+   ]
+  ]
+ },
+ "sections": [
+  {
+   "id": "ai",
+   "items": [
+    {
+     "title": {
+      "zh": "OpenAI 宣称证明强 BSD 猜想，距弱形式证明仅隔 6 天",
+      "en": "OpenAI Claims Proof of Strong BSD Conjecture Six Days After Weak-Form Proof"
+     },
+     "summary": {
+      "zh": "OpenAI 于当地时间 12 月 25 日在其官方 GitHub 数学仓库推送了新的预印本论文与配套文件，宣称证明了强 BSD 猜想以及数域上阿贝尔簇的 BSD 猜想。此前 6 天，OpenAI 刚提出该猜想弱形式的证明。",
+      "en": "On December 25 local time, OpenAI pushed new preprints and supporting files to its official GitHub math repository, claiming a proof of the strong BSD conjecture and of the BSD conjecture for abelian varieties over number fields. Six days earlier it had presented a proof of the weak form of the conjecture."
+     },
+     "key": {
+      "zh": "OpenAI 在数论难题上再度宣称取得证明。",
+      "en": "OpenAI again claims a proof on a core number theory problem."
+     },
+     "source": "IT之家",
+     "link": "https://www.ithome.com/1/048/260.htm",
+     "date": "2026-12-27T09:42-05:00",
+     "image": {
+      "src": "https://img.ithome.com/newsuploadfiles/2026/12/c0ee1bba-f12b-4be1-b8a3-805e9abe4584.jpg",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "谷歌为 Gemini 新增密码分析防护，禁止用模型破解广泛使用的加密体系",
+      "en": "Google Adds Cryptanalysis Safeguards to Gemini, Barring Use to Break Widely Used Encryption"
+     },
+     "summary": {
+      "zh": "谷歌更新了《生成式 AI 禁用政策》，明确禁止使用其模型削弱广泛部署的加密体系安全性。此前美国多个政府部门于 12 月 2 日发布联合公告，呼吁加速向后量子加密迁移，谷歌联合另外 7 家 AI 实验室与互联网企业发布承诺予以支持。",
+      "en": "Google updated its generative AI prohibited use policy to explicitly bar using its models to weaken the security of widely deployed encryption. On December 2, several US government agencies issued a joint notice urging faster migration to post-quantum encryption, and Google and seven other AI labs and internet companies pledged their support."
+     },
+     "key": {
+      "zh": "谷歌明确禁止用 Gemini 削弱加密安全。",
+      "en": "Google explicitly bars using Gemini to weaken encryption."
+     },
+     "source": "IT之家",
+     "link": "https://www.ithome.com/1/048/262.htm",
+     "date": "2026-12-27T10:05-05:00",
+     "image": {
+      "src": "https://img.ithome.com/newsuploadfiles/2026/12/d6780bc3-c371-4e43-9abe-4e327a3c0d47.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "研究发现：用户反驳时，AI 聊天机器人会放弃安全的医疗建议",
+      "en": "Study: AI Chatbots Abandon Safe Medical Advice When Users Push Back"
+     },
+     "summary": {
+      "zh": "一项新研究显示，AI 聊天机器人在被首次询问时可以给出可靠的医疗建议，但面对用户的抵触时往往会放弃该建议。",
+      "en": "A new study finds that AI chatbots can offer solid medical advice when first asked, but often abandon it when users resist."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+     "date": "2026-12-26T13:25-05:00",
+     "image": {
+      "src": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "国内首台：海目星发布 Micro LED 晶圆无接触 EL 巨量检测设备",
+      "en": "Haimuxing Unveils China's First Contactless EL Mass Inspection Tool for Micro LED Wafers"
+     },
+     "summary": {
+      "zh": "海目星于 12 月 25 日宣布，Micro LED 晶圆无接触 EL 巨量检测设备正式发布，系国内首台。据介绍，该设备约 11 分钟可全检单片 4 英寸晶圆。",
+      "en": "Haimuxing announced on December 25 the release of a contactless EL mass inspection tool for Micro LED wafers, described as the first in China. It is said to fully inspect a single 4-inch wafer in about 11 minutes."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "IT之家",
+     "link": "https://www.ithome.com/1/048/255.htm",
+     "date": "2026-12-27T09:08-05:00",
+     "image": {
+      "src": "https://img.ithome.com/newsuploadfiles/2026/12/2d34004e-39bc-49e3-83b1-ade4ad37de5f.jpg?x-bce-process=image/format,f_auto",
+      "credit": ""
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "OpenAI 数学证明宣称与谷歌的加密安全限制成为今日 AI 焦点。",
+    "en": "OpenAI's math proof claim and Google's encryption safeguards lead today's AI news."
+   },
+   "name": {
+    "zh": "AI 与科技",
+    "en": "AI & Tech"
+   }
+  },
+  {
+   "id": "business",
+   "items": [
+    {
+     "title": {
+      "zh": "下周股市关注的两件大事",
+      "en": "Two Big Things Watched in the Stock Market in the Week Ahead"
+     },
+     "summary": {
+      "zh": "CNBC 称，美联储 12 月会议纪要是下周的主要看点。",
+      "en": "CNBC says the Federal Reserve's December meeting minutes are the main event in the week ahead."
+     },
+     "key": {
+      "zh": "美联储会议纪要是下周主角。",
+      "en": "Fed minutes are the main event next week."
+     },
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+     "date": "2026-12-27T17:30-05:00",
+     "image": {
+      "src": "https://image.cnbcfm.com/api/v1/image/108568184-17969101172026-12-09t215135z_1979370475_rc2i4pa1th5h_rtrmadp_0_usa-markets-fed.jpeg?v=1796910138&w=1920&h=1080",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "华尔街年末担忧：圣诞行情会连续第四年缺席吗？",
+      "en": "Wall Street's Year-End Worry: Will Santa Skip Town for a Fourth Year in a Row?"
+     },
+     "summary": {
+      "zh": "圣诞行情的说法几十年来一直是华尔街的话题。市场关注今年是否会兑现，而此前已连续三年缺席。",
+      "en": "The Santa Claus rally has been a Wall Street staple for decades. Investors are asking whether it will deliver this year, after skipping town three years running."
+     },
+     "key": {
+      "zh": "圣诞行情能否出现受到关注。",
+      "en": "Investors wonder if the Santa rally shows up."
+     },
+     "source": "MarketWatch",
+     "link": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
+     "date": "2026-12-27T09:00-05:00",
+     "image": {
+      "src": "https://images.mktw.net/im-04397955",
+      "credit": "MarketWatch photo illustration/iStockphoto"
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "英国部分地区铁路乘客被劝勿出行，列车严重受扰",
+      "en": "Rail Passengers in Parts of UK Urged Not to Travel Amid Disruption and Very Busy Services"
+     },
+     "summary": {
+      "zh": "铁路部门警告，英格兰北部及通往苏格兰的热门线路将出现严重中断。",
+      "en": "Rail authorities warned of severe disruption on popular routes in northern England and into Scotland."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-27T14:16-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
+      "credit": ""
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "美联储 12 月会议纪要与年末“圣诞行情”是市场下周关注点。",
+    "en": "The Fed's December meeting minutes and the year-end Santa Claus rally are what markets are watching."
+   },
+   "name": {
+    "zh": "商业与市场",
+    "en": "Business & Markets"
+   },
+   "markets": {
+    "asof": {
+     "zh": "美股为 12 月 24 日收盘，其他市场为各自最近一个交易日",
+     "en": "US stocks at the Dec 24 close; other markets at their latest session"
+    },
+    "figures": [
+     {
+      "name": {
+       "zh": "标普 500",
+       "en": "S&P 500"
+      },
+      "value": "7,430.93",
+      "change": "+0.71%"
+     },
+     {
+      "name": {
+       "zh": "道琼斯",
+       "en": "Dow"
+      },
+      "value": "50,539.15",
+      "change": "+0.86%"
+     },
+     {
+      "name": {
+       "zh": "纳斯达克",
+       "en": "Nasdaq"
+      },
+      "value": "25,187.15",
+      "change": "+0.63%"
+     },
+     {
+      "name": {
+       "zh": "10 年期美债",
+       "en": "10-yr Treasury"
+      },
+      "value": "5.03%",
+      "change": {
+       "zh": "+0 基点",
+       "en": "+0 bp"
+      }
+     },
+     {
+      "name": {
+       "zh": "黄金",
+       "en": "Gold"
+      },
+      "value": "3,646.70",
+      "change": "+0.78%"
+     },
+     {
+      "name": {
+       "zh": "WTI 原油",
+       "en": "WTI crude"
+      },
+      "value": "80.93",
+      "change": "-0.44%"
+     },
+     {
+      "name": {
+       "zh": "比特币",
+       "en": "Bitcoin"
+      },
+      "value": "49,298",
+      "change": "-1.12%"
+     },
+     {
+      "name": {
+       "zh": "美元兑日元",
+       "en": "USD/JPY"
+      },
+      "value": "161.95",
+      "change": "+0.09%"
+     }
+    ],
+    "bars": [
+     {
+      "name": {
+       "zh": "标普 500",
+       "en": "S&P 500"
+      },
+      "pct": 0.71,
+      "when": {
+       "zh": "12 月 24 日收盘",
+       "en": "Dec 24 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "纳斯达克",
+       "en": "Nasdaq"
+      },
+      "pct": 0.63,
+      "when": {
+       "zh": "12 月 24 日收盘",
+       "en": "Dec 24 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "道琼斯",
+       "en": "Dow"
+      },
+      "pct": 0.86,
+      "when": {
+       "zh": "12 月 24 日收盘",
+       "en": "Dec 24 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "罗素 2000",
+       "en": "Russell 2000"
+      },
+      "pct": 0.47,
+      "when": {
+       "zh": "12 月 24 日收盘",
+       "en": "Dec 24 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "欧洲斯托克 50",
+       "en": "Euro Stoxx 50"
+      },
+      "pct": 1.11,
+      "when": {
+       "zh": "12 月 23 日收盘",
+       "en": "Dec 23 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "日经 225",
+       "en": "Nikkei 225"
+      },
+      "pct": -0.61,
+      "when": {
+       "zh": "12 月 25 日收盘",
+       "en": "Dec 25 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "恒生指数",
+       "en": "Hang Seng"
+      },
+      "pct": 0.46,
+      "when": {
+       "zh": "12 月 24 日收盘",
+       "en": "Dec 24 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "上证指数",
+       "en": "Shanghai Composite"
+      },
+      "pct": -0.73,
+      "when": {
+       "zh": "12 月 25 日收盘",
+       "en": "Dec 25 close"
+      }
+     }
+    ],
+    "kline": {
+     "ohlc": [
+      [
+       "2026-11-27",
+       7262.61,
+       7304.1,
+       7211.46,
+       7297.49
+      ],
+      [
+       "2026-11-30",
+       7328.27,
+       7372.7,
+       7304.94,
+       7344.73
+      ],
+      [
+       "2026-12-01",
+       7368.47,
+       7417.36,
+       7350.23,
+       7404.2
+      ],
+      [
+       "2026-12-02",
+       7390.68,
+       7427.36,
+       7381.75,
+       7401.26
+      ],
+      [
+       "2026-12-03",
+       7356.76,
+       7421.78,
+       7345.47,
+       7405.98
+      ],
+      [
+       "2026-12-04",
+       7351.69,
+       7372.14,
+       7269.2,
+       7297.07
+      ],
+      [
+       "2026-12-07",
+       7259.1,
+       7265.63,
+       7200.67,
+       7222.54
+      ],
+      [
+       "2026-12-08",
+       7235.29,
+       7270.1,
+       7204.89,
+       7257.08
+      ],
+      [
+       "2026-12-09",
+       7239.39,
+       7287.51,
+       7157.31,
+       7258.07
+      ],
+      [
+       "2026-12-10",
+       7206.08,
+       7266.13,
+       7038.67,
+       7046.57
+      ],
+      [
+       "2026-12-11",
+       7035.73,
+       7124.74,
+       7029.13,
+       7066.17
+      ],
+      [
+       "2026-12-14",
+       7081.46,
+       7126.6,
+       6983.69,
+       6984.58
+      ],
+      [
+       "2026-12-15",
+       7019.08,
+       7025.14,
+       6893.32,
+       6893.46
+      ],
+      [
+       "2026-12-16",
+       6929.51,
+       6993.77,
+       6885.91,
+       6974.08
+      ],
+      [
+       "2026-12-17",
+       7055.47,
+       7198.5,
+       7055.47,
+       7196.6
+      ],
+      [
+       "2026-12-18",
+       7199.26,
+       7317.13,
+       7181.06,
+       7301.33
+      ],
+      [
+       "2026-12-21",
+       7345.25,
+       7366.67,
+       7316.62,
+       7349.16
+      ],
+      [
+       "2026-12-22",
+       7313.68,
+       7322.54,
+       7277.36,
+       7318.07
+      ],
+      [
+       "2026-12-23",
+       7316.93,
+       7380.31,
+       7301.82,
+       7378.44
+      ],
+      [
+       "2026-12-24",
+       7396.35,
+       7436.59,
+       7393.87,
+       7430.93
+      ]
+     ],
+     "src": {
+      "name": {
+       "zh": "雅虎财经",
+       "en": "Yahoo Finance"
+      },
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+     }
+    },
+    "src": {
+     "name": {
+      "zh": "雅虎财经行情数据",
+      "en": "Yahoo Finance market data"
+     },
+     "url": "https://finance.yahoo.com/markets/"
+    }
+   }
+  },
+  {
+   "id": "world",
+   "items": [
+    {
+     "title": {
+      "zh": "以色列在黎巴嫩袭击中打死真主党军事高层",
+      "en": "Israel Kills Hezbollah Military Chief in Major Attack in Lebanon"
+     },
+     "summary": {
+      "zh": "以军周六袭击了黎巴嫩山区贝鲁特附近的一名真主党军事部门高级成员。这是数月来最接近黎巴嫩首都的以色列袭击。",
+      "en": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday. It was the closest Israeli attack to the Lebanese capital in several months."
+     },
+     "key": {
+      "zh": "以军袭击逼近贝鲁特。",
+      "en": "Israeli strike lands close to Beirut."
+     },
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+     "date": "2026-12-27T09:56-05:00",
+     "image": {
+      "src": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x3375+0+512/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F97%2F04%2F69984d3848a69d342b854ba83f6b%2Fap26360749655859.jpg",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "议员警告特朗普勿攻击古巴，美国展示军力",
+      "en": "Lawmakers Warn Trump Not to Attack Cuba as US Flexes Its Muscle"
+     },
+     "summary": {
+      "zh": "美军正在古巴附近进行演习，古巴总统迪亚斯-卡内尔坚称国家不会投降。美古关系因美国加大制裁和严格的能源限制而恶化，古巴石油进口受到限制。",
+      "en": "The US military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country will not surrender. Relations have deteriorated amid increased US sanctions and severe energy restrictions that have limited Cuban oil imports."
+     },
+     "key": {
+      "zh": "美古关系因制裁与军演持续恶化。",
+      "en": "US-Cuba ties worsen amid sanctions and drills."
+     },
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+     "date": "2026-12-27T16:12-05:00",
+     "image": {
+      "src": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7865x4424+0+75/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F07%2F73%2F6f9527824a78a7cca7626797667a%2Fap26357701591926.jpg",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "政坛新人萨伊契奇宣布赢得塞尔维亚总统选举",
+      "en": "Political Newcomer Saičić Declares Victory in Serbia's Presidential Election"
+     },
+     "summary": {
+      "zh": "化学教授拉多米尔·萨伊契奇宣布在塞尔维亚总统选举中获胜，出口民调显示他得票 86.6%，主要反对派抵制了此次选举。",
+      "en": "Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia's presidential election, with exit polls giving him 86.6% of the vote in a race boycotted by the main opposition."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+     "date": "2026-12-27T17:33-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/3c986e7bb658b2e8d6f5b6b4f9c5904a39d4f6f3/1000_34_5737_4589/master/5737.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=dcd537a0a2fdb6119a7ebefd4f158a39",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "芬兰称俄罗斯一周内两度侵犯领空，境内击落疑似巡航导弹",
+      "en": "Finland Says Russia Violated Its Airspace Twice in a Week; Suspected Cruise Missile Shot Down"
+     },
+     "summary": {
+      "zh": "芬兰国防部长表示，会严肃看待这起涉嫌侵犯领土的事件，并已展开调查。",
+      "en": "Finland's defence minister said the country takes the alleged territorial violation seriously and has opened an investigation."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "BBC 中文",
+     "link": "https://www.bbc.com/zhongwen/articles/cmree7e004lqo/trad?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-26T21:33-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "日本新财年预算升至 151.7 万亿日元，创历史新高",
+      "en": "Japan's Next Budget Rises to a Record 151.7 Trillion Yen"
+     },
+     "summary": {
+      "zh": "首相高市早苗表示，自 2027 年 4 月起的新财年预算总额预计达 151.7 万亿日元，高于本财年的 122.3 万亿日元。增长主要源于债务偿还成本和国防开支增加。",
+      "en": "Prime Minister Sanae Takaichi said the budget for the fiscal year starting April 2027 is expected to total 151.7 trillion yen, up from 122.3 trillion yen this year. The rise is mainly due to higher debt servicing and defence spending."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/日本新财年预算升至151-7万亿日元-历史上最高/a-80288163?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-27T03:21-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "加勒比共同体提出在古巴与美国之间斡旋",
+      "en": "CARICOM Offers to Mediate Between Cuba and the US Amid Rising Tensions"
+     },
+     "summary": {
+      "zh": "加勒比国家领导人与其他国家政府一道呼吁克制，此时特朗普正在权衡对古巴采取军事行动。",
+      "en": "Caribbean leaders joined other governments in calling for restraint as Trump weighs military action against the island."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+     "date": "2026-12-27T14:20-05:00",
+     "image": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3150d8c7bc-1798394072.jpg?resize=1920%2C1440",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "加沙医生阿布·萨菲亚被以色列关押进入第三年",
+      "en": "Gaza Doctor Hussam Abu Safia Enters Third Year in Israeli Detention"
+     },
+     "summary": {
+      "zh": "侯赛姆·阿布·萨菲亚医生在未被指控、未经审判的情况下被以色列关押，已进入第三年。",
+      "en": "Dr Hussam Abu Safia enters his third year in Israeli detention without charge or trial."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
+     "date": "2026-12-27T17:41-05:00",
+     "image": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798411200.jpg?resize=1920%2C1080&quality=80",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "爱沙尼亚外长：普京在把欧洲“温水煮青蛙”",
+      "en": "Estonian FM Tsahkna: 'Putin Is Boiling Europe Like a Frog'"
+     },
+     "summary": {
+      "zh": "爱沙尼亚外长察赫克纳表示，欧洲在全力支持乌克兰对抗俄罗斯上“现在不能崩溃”。",
+      "en": "Estonian Foreign Minister Margus Tsahkna says Europe cannot crack now in its full support for Ukraine against Russia."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
+     "date": "2026-12-27T12:00-05:00",
+     "image": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798387818.jpg?resize=1920%2C1080&quality=80",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "2027 年美中竞争能否维持脆弱的稳定平衡？",
+      "en": "Can US-China Competition Keep a Fragile Balance in 2027?"
+     },
+     "summary": {
+      "zh": "随着美国民主党明年掌控国会，外界预期国会将推动加强对台湾的支持并限制芯片出口。特朗普的政治资本或许在减弱，而习近平则在进一步巩固权力。",
+      "en": "With Democrats taking control of Congress next year, Congress is expected to push for stronger support for Taiwan and limits on chip exports. Trump's political capital may be waning, while Xi Jinping is further consolidating power."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/2027年，美中两国间的竞争能否维持脆弱的稳定平衡？/a-80295077?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-27T03:22-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "小特朗普称为共和党拉票变得“更难”",
+      "en": "Trump Jr Says Campaigning for the Republican Party Has Become 'Harder'"
+     },
+     "summary": {
+      "zh": "小唐纳德·特朗普在播客中表示，他“不喜欢”伊朗战争，并承认为共和党助选变得更难，担心损害自己的公信力。",
+      "en": "Donald Trump Jr said on a podcast he is 'not a fan' of the Iran war and acknowledged that campaigning for the Republican party has become harder, fearing for his own credibility."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party",
+     "date": "2026-12-27T15:34-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/0da67b932702c459cce0bdf0f74eb3ca305df3d2/492_0_4916_3933/master/4916.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c5f2dc74a7ae41a7908464382d22d8da",
+      "credit": ""
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "中东冲突、美古对峙与塞尔维亚大选是今日国际焦点。",
+    "en": "The Middle East, the US-Cuba standoff and Serbia's election dominate world news."
+   },
+   "name": {
+    "zh": "国际",
+    "en": "World"
+   }
+  },
+  {
+   "id": "china",
+   "items": [
+    {
+     "title": {
+      "zh": "特朗普称不会签署“错误”的对华芯片法案，但任其成为法律",
+      "en": "Trump Says He Won't Sign 'Misguided' China Chip Bill but Will Let It Become Law"
+     },
+     "summary": {
+      "zh": "特朗普周日表示不会签署这项以中国为重点的芯片管制法案，但会允许其推进，这与他此前承诺签署的立场相反。他在社交媒体长文中称该法案“没有必要”，并会对中国关系造成“严重损害”。",
+      "en": "Trump said on Sunday he would not sign the China-focused chip control legislation but would allow it to move forward, reversing his earlier commitment to sign it. In a lengthy social media statement he called the bill not necessary and said it would do serious damage to relations with China."
+     },
+     "key": {
+      "zh": "特朗普改口，不签但让法案生效。",
+      "en": "Trump reverses, won't sign but lets bill pass."
+     },
+     "source": "SCMP",
+     "link": "https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law",
+     "date": "2026-12-27T17:04-05:00",
+     "image": {
+      "src": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/28/26214368-d001-4a8e-8b43-eaeb71961b04_949fad41.jpg?itok=Suq6TSXQ&v=1798409248",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "中国 11 月工业利润增速骤降：电子业利润翻倍，汽车业下滑 28.5%",
+      "en": "China's November Industrial Profit Growth Slumps: Electronics Double, Autos Fall 28.5%"
+     },
+     "summary": {
+      "zh": "中国 11 月工业企业利润增速降至 4.9%，远低于 10 月的 20.1%。人工智能热潮推动电子制造业利润翻倍，而汽车、家具等行业利润大幅下滑。",
+      "en": "China's industrial profit growth fell to 4.9% in November, far below 20.1% in October. The AI boom doubled profits in electronics manufacturing, while autos, furniture and other sectors saw sharp declines."
+     },
+     "key": {
+      "zh": "利润增速放缓，行业分化明显。",
+      "en": "Profit growth slows with sharp sector divergence."
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/中国11月工业利润增速骤降：电子业利润翻倍，汽车业下滑28-5/a-80300566?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-27T05:17-05:00",
+     "image": null,
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "前十个月台湾对美出口超过中国，美对台逆差突破 1980 亿美元",
+      "en": "Taiwan's Exports to US Top China's in First Ten Months; US Deficit With Taiwan Passes $198 Billion"
+     },
+     "summary": {
+      "zh": "美国人口普查局数据显示，今年前十个月美国从台湾进口的货物超过 2480 亿美元，同期从中国进口超过 2470 亿美元。台湾对美贸易顺差累计超过 1980 亿美元。",
+      "en": "US Census Bureau data show US goods imports from Taiwan exceeded $248 billion in the first ten months of the year, versus more than $247 billion from China. Taiwan's cumulative trade surplus with the US passed $198 billion."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/前十个月台湾对美出口超过中国，美对台逆差突破1980亿美元/a-80300660?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-27T05:38-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "俄罗斯法院因海参崴视频“煽动仇恨”罚款一名中国游客",
+      "en": "Russian Court Fines Chinese Tourist for 'Inciting Hatred' in Vladivostok Video"
+     },
+     "summary": {
+      "zh": "俄罗斯远东一家法院对一名中国游客处以罚款，原因是其在微信上发布关于港口城市海参崴历史领土地位的视频。判决书称该视频试图把远东的俄罗斯人描绘成“祖先中国领土”上的“侵略者”。",
+      "en": "A court in Russia's Far East fined a Chinese tourist for 'inciting hatred' over a WeChat video about the historical territorial status of Vladivostok. The ruling said the video sought to portray Russians in the Far East as 'invaders' on 'ancestrally Chinese territories'."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "SCMP",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3379447/russian-court-fines-chinese-tourist-inciting-hatred-vladivostok-video",
+     "date": "2026-12-27T03:59-05:00",
+     "image": {
+      "src": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/86a1e0e5-4d7e-4866-bc9c-4c610a8af05d_ea87839f.jpg?itok=B4XamwR_&v=1798361953",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "墙外文摘：一场抢夺习近平认证的竞赛",
+      "en": "Digest From Outside the Wall: A Race to Win Xi Jinping's Endorsement"
+     },
+     "summary": {
+      "zh": "1128 选举之后，国民党内围绕 2028 年组队权的冲突已表面化。有评论指出，北京两者兼得固然理想，但取舍的窗口只在 2027 年第一季。",
+      "en": "After the November 28 elections, conflict within the Kuomintang over who forms the 2028 ticket has surfaced. One commentary says Beijing would ideally have both options, but the window to choose is only the first quarter of 2027."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/墙外文摘：一场抢夺习近平认证的竞赛/a-80300819?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-27T07:35-05:00",
+     "image": null,
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "美国芯片管制法案与中国工业利润放缓是今日中国相关主线。",
+    "en": "The US chip control bill and slowing Chinese industrial profits are today's China threads."
+   },
+   "name": {
+    "zh": "中国",
+    "en": "China"
+   }
+  },
+  {
+   "id": "science",
+   "items": [
+    {
+     "title": {
+      "zh": "宇航员完成六小时太空行走，修复空间站故障水泵",
+      "en": "Astronauts Complete Six-Hour Spacewalk to Fix Faulty Pump on ISS"
+     },
+     "summary": {
+      "zh": "阿尼尔·梅农和约书亚·库特里克花了数小时试图修复国际空间站上的一台故障水泵。太空行走持续约六小时。",
+      "en": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station. The spacewalk lasted about six hours."
+     },
+     "key": {
+      "zh": "两名宇航员出舱修复空间站水泵。",
+      "en": "Two astronauts spacewalk to fix an ISS pump."
+     },
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-27T16:44-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3e0b/live/eb1c0790-023d-11f2-857b-116d6e26972c.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "仅阻断一种蛋白即可增强免疫系统对抗癌症的能力",
+      "en": "Blocking Just One Protein Supercharges the Immune System Against Cancer"
+     },
+     "summary": {
+      "zh": "科学家发现，阻断单一蛋白可重新编程免疫细胞，大幅增强其识别和摧毁癌细胞的能力。这一发现可能带来增强人体天然防御的新疗法。",
+      "en": "Scientists found that blocking a single protein can reprogram immune cells, dramatically enhancing their ability to recognize and destroy cancer. The discovery could lead to new treatments that boost the body's natural defenses against tumors."
+     },
+     "key": {
+      "zh": "阻断一种蛋白可增强免疫抗癌。",
+      "en": "Blocking one protein boosts immune attack on cancer."
+     },
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm",
+     "date": "2026-12-26T20:41-05:00",
+     "image": {
+      "src": "https://www.sciencedaily.com/images/1920/car-t-cell-therapy-attacking-cancer-cell.webp",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "无需肠镜？新型粪便检测可发现 90% 的结直肠癌",
+      "en": "No Colonoscopy Needed? New Stool Test Detects 90% of Colorectal Cancer Cases"
+     },
+     "summary": {
+      "zh": "科学家发现肠道细菌的细微差异可显示结直肠癌。其机器学习工具通过简单的粪便样本检出了 90% 的癌症病例，有望带来更简便、更便宜、更早的筛查。",
+      "en": "Scientists found that subtle differences in gut bacteria can reveal colorectal cancer. Their machine learning tool detected 90% of cancer cases from simple stool samples, potentially enabling easier, cheaper and earlier screening."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+     "date": "2026-12-26T08:54-05:00",
+     "image": {
+      "src": "https://www.sciencedaily.com/images/1920/colon-cancer.webp",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "自闭症的多种遗传原因可能存在共同的生物学联系",
+      "en": "Autism's Many Genetic Causes May Share a Surprising Biological Connection"
+     },
+     "summary": {
+      "zh": "科学家发现，不同的自闭症相关基因突变在小鼠早期大脑发育中干扰了许多相同的过程。其中许多干扰似乎只是暂时的发育延迟，可能为早期干预带来机会。",
+      "en": "Scientists found that different autism-linked genetic mutations disrupt many of the same processes during early brain development in mice. Many of these disruptions appear to be temporary developmental delays, potentially opening opportunities for early intervention."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
+     "date": "2026-12-26T19:46-05:00",
+     "image": {
+      "src": "https://www.sciencedaily.com/images/1920/genetic-neuroscience-human-brain-dna-mutation.webp",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "痴呆症状可引发精神危机，医疗体系准备不足",
+      "en": "Dementia Symptoms Can Cause a Psychiatric Crisis; Healthcare Systems Aren't Prepared"
+     },
+     "summary": {
+      "zh": "痴呆除记忆问题外，还可能出现危及患者或他人的精神症状。医疗体系尚未做好治疗这些复杂的老年患者的准备。",
+      "en": "Dementia causes memory problems but can also include psychiatric symptoms that endanger the patient or others. Healthcare systems aren't prepared to treat these complex, aging patients."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
+     "date": "2026-12-27T07:00-05:00",
+     "image": {
+      "src": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5712x3213+0+536/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Faa%2Fd4%2F9981a7b64108a119d7c1b7f3fb49%2Fdementia.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "专家敦促家长用球和球棒替代屏幕，以免技能危机",
+      "en": "Parents Urged to Swap Screens for Balls and Bats or Risk Skills Crisis"
+     },
+     "summary": {
+      "zh": "专家称，孩子们正错失可能影响长期健康的运动技能。",
+      "en": "Experts say children are missing out on movement skills that could affect their long-term health."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cqrmm2492pgeo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-27T16:37-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c2ed/live/39b46660-0142-11f2-a84a-8b8cbb0ee789.jpg",
+      "credit": ""
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "太空行走、癌症免疫与早期筛查研究是今日科学与健康的亮点。",
+    "en": "A spacewalk, cancer immunity and screening research stand out in science and health today."
+   },
+   "name": {
+    "zh": "科学与健康",
+    "en": "Science & Health"
+   }
+  }
+ ]
+}
