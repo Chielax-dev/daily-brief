@@ -1,0 +1,1153 @@
+{
+ "v": 2,
+ "date": "2026-12-29",
+ "auto": {
+  "generated_at": "2026-12-29T02:43:54+00:00",
+  "claude": "subscription"
+ },
+ "coverage": {
+  "zh": "收录纽约时间 12 月 27 日 15:43 以后发布的报道",
+  "en": "Stories published after Dec 27, 15:43 New York time"
+ },
+ "note": {
+  "zh": "本期由程序自动汇编：从各媒体公开的新闻源收集报道，由 Claude 根据标题和摘要写成中英文两版，未经人工逐条核对，详情请以原文为准。",
+  "en": "Compiled automatically every evening: stories come from publishers' public news feeds, and Claude writes the English and Chinese editions from their headlines and summaries without line-by-line human review. See the original articles for details."
+ },
+ "headline": {
+  "zh": "美国空袭古巴引发国际谴责，特朗普不签芯片出口管制法案",
+  "en": "US strikes on Cuba draw global criticism as Trump declines to sign chip export bill"
+ },
+ "lede": {
+  "zh": "特朗普表示美国“可能一直走到底”，并拒绝排除对古巴采取进一步行动，多国领导人对空袭表示谴责。与此同时，他称不会签署限制向中国出口先进AI芯片的法案，但会让其成为法律；美股周一小幅收跌。",
+  "en": "Donald Trump said the US \"may go all the way\" and refused to rule out further action on Cuba, while world leaders condemned the airstrikes. He also said he will not sign a bill limiting China's access to advanced AI chips but will let it become law, and US stocks closed slightly lower on Monday."
+ },
+ "top": {
+  "zh": [
+   [
+    "古巴局势",
+    "特朗普称美国“可能一直走到底”，不排除进一步行动，古巴宣布与美国断交。"
+   ],
+   [
+    "芯片法案",
+    "特朗普称不会签署限制AI芯片对华出口的法案，但会允许其成为法律。"
+   ],
+   [
+    "中国利润",
+    "中国11月工业企业利润增速降至4.9%，电子业利润翻倍而汽车业下滑28.5%。"
+   ],
+   [
+    "国产算力",
+    "摩尔线程发布夸娥3.0十万卡集群，称支持10万亿参数以上的AI训练。"
+   ],
+   [
+    "市场",
+    "标普500收跌0.16%，纳斯达克跌0.38%，黄金跌1.20%，WTI原油跌1.29%。"
+   ]
+  ],
+  "en": [
+   [
+    "Cuba",
+    "Trump said the US \"may go all the way\" and did not rule out further action, while Cuba announced it is cutting ties with the US."
+   ],
+   [
+    "Chip bill",
+    "Trump said he will not sign the bill limiting AI chip exports to China but will allow it to become law."
+   ],
+   [
+    "China profits",
+    "China's industrial profit growth slowed to 4.9% in November, with electronics profits doubling and autos down 28.5%."
+   ],
+   [
+    "AI compute",
+    "Moore Threads unveiled its 100,000-card Kua'e 3.0 cluster, which it says supports AI training beyond 10 trillion parameters."
+   ],
+   [
+    "Markets",
+    "The S&P 500 fell 0.16% and the Nasdaq 0.38%, while gold dropped 1.20% and WTI crude 1.29%."
+   ]
+  ]
+ },
+ "sections": [
+  {
+   "id": "ai",
+   "items": [
+    {
+     "title": {
+      "zh": "特朗普拒绝签署更严格的AI出口管制法案，但将任其成为法律",
+      "en": "Trump refuses to sign tougher AI export control bill but will let it become law"
+     },
+     "summary": {
+      "zh": "特朗普表示不会签署这项限制中国获取先进AI芯片的出口管制法案，但会允许其成为法律。他在Truth Social上称该立法“有误导性”，将“严重损害”美中关系。",
+      "en": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law. In a Truth Social post he called the legislation \"misguided\" and said it will do \"serious damage to our relationship with China.\""
+     },
+     "key": {
+      "zh": "法案将在无总统签字的情况下成为法律。",
+      "en": "The bill becomes law without his signature."
+     },
+     "source": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+     "date": "2026-12-28T10:13-05:00",
+     "image": null,
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "摩尔线程发布夸娥3.0十万卡超级智算集群",
+      "en": "Moore Threads launches Kua'e 3.0 100,000-card supercomputing cluster"
+     },
+     "summary": {
+      "zh": "摩尔线程在MUSA开发者大会上发布夸娥3.0，称其支持10万亿参数以上的超大规模AI训练，AI算力可达240 EFLOPS。官方还发布了包括诊断、仿真和精度对齐工具在内的AI训练套件。",
+      "en": "At its MUSA developer conference, Moore Threads released Kua'e 3.0, which it says supports AI training at over 10 trillion parameters and reaches 240 EFLOPS of AI compute. It also released an AI training toolkit including diagnostic, simulation and precision-alignment tools."
+     },
+     "key": {
+      "zh": "官方称算力可达240 EFLOPS。",
+      "en": "Moore Threads claims 240 EFLOPS of AI compute."
+     },
+     "source": "IT之家",
+     "link": "https://www.ithome.com/1/048/893.htm",
+     "date": "2026-12-28T21:35-05:00",
+     "image": {
+      "src": "https://img.ithome.com/newsuploadfiles/2026/12/81d68ca7-6fdc-4204-82f2-565cd39037df.png",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "三呆科技开源MAGI-2视频生成模型",
+      "en": "Sand.ai open-sources MAGI-2 video generation model"
+     },
+     "summary": {
+      "zh": "三呆科技开源MAGI-2基础模型，支持文生视频、参考生成和首帧图生视频，可直接输出540p或720p的有声视频。开源首日即获得多个社区和产业伙伴的适配支持。",
+      "en": "Sand.ai open-sourced its MAGI-2 base model, which supports text-to-video, reference-to-video and first-frame image-to-video, and can output 540p or 720p video with sound. It received adaptation support from several communities and industry partners on day one."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "IT之家",
+     "link": "https://www.ithome.com/1/048/891.htm",
+     "date": "2026-12-28T21:33-05:00",
+     "image": {
+      "src": "https://img.ithome.com/newsuploadfiles/2026/12/a7e01106-882b-41af-b158-d4de24ce1298.png",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "据报道Grok 4.8将于本周发布，智能指数得分约60",
+      "en": "Grok 4.8 reportedly to launch this week with an intelligence index score around 60"
+     },
+     "summary": {
+      "zh": "消息源称SpaceXSI的新一代模型Grok 4.8将于本周二发布，在Artificial Analysis智能指数上得分约为60。马斯克据报道已放弃原定的1.7万亿参数方案，改用1.8万亿参数的循环架构。",
+      "en": "A source says SpaceXSI's next model, Grok 4.8, will launch Tuesday and score about 60 on the Artificial Analysis intelligence index. Musk reportedly dropped the planned 1.7-trillion-parameter design for a 1.8-trillion-parameter recurrent architecture."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "IT之家",
+     "link": "https://www.ithome.com/1/048/890.htm",
+     "date": "2026-12-28T21:27-05:00",
+     "image": {
+      "src": "https://img.ithome.com/newsuploadfiles/2026/12/51dc3c73-2f06-4014-b0fc-0461d16ace34.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "2026年是AI永久改变安全领域的一年",
+      "en": "2026 was the year AI changed security forever"
+     },
+     "summary": {
+      "zh": "Ars Technica回顾了AI在当今安全体系中的作用，既有益处，也有风险和炒作。",
+      "en": "Ars Technica looks at the good, the bad and the hype of AI's role in today's security regimens."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "Ars Technica",
+     "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+     "date": "2026-12-28T08:00-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "AI对打工者的影响：初级程序员承压，网络安全需求或增加",
+      "en": "AI and workers: junior programmers squeezed, cybersecurity demand may grow"
+     },
+     "summary": {
+      "zh": "TechCrunch称AI尚未带来就业末日，但正在挤压初级程序员，同时创造了建筑类工作，并可能增加对网络防御人才的需求。",
+      "en": "TechCrunch says AI hasn't brought a job apocalypse yet, but it is squeezing junior programmers while creating construction work and potentially more demand for cyber defenders."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+     "date": "2026-12-28T17:30-05:00",
+     "image": null,
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "AI芯片出口管制、国产算力集群与开源视频模型是今日主线。",
+    "en": "AI chip export controls, a domestic compute cluster and an open-source video model lead the day."
+   },
+   "name": {
+    "zh": "AI 与科技",
+    "en": "AI & Tech"
+   }
+  },
+  {
+   "id": "business",
+   "items": [
+    {
+     "title": {
+      "zh": "从AI押注到油价冲击：六张图看动荡的2026年",
+      "en": "From AI bets to oil shocks: a turbulent 2026 in six charts"
+     },
+     "summary": {
+      "zh": "CNBC称，创纪录的股市上涨、动荡的AI交易、石油供应中断以及货币政策的转向塑造了2026年。这一年考验了投资者的风险偏好。",
+      "en": "CNBC says a record-breaking stock rally, a tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped 2026. The year tested investor risk appetite."
+     },
+     "key": {
+      "zh": "股市创纪录上涨，AI交易与油价冲击并存。",
+      "en": "Record rally, a choppy AI trade and oil shocks."
+     },
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+     "date": "2026-12-28T12:31-05:00",
+     "image": null,
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "新加坡对Megaspeed提起指控，涉英伟达芯片丑闻",
+      "en": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal"
+     },
+     "summary": {
+      "zh": "新加坡成为首个对Megaspeed提出指控的国家。该公司因涉嫌芯片走私以及一名前高管与黄仁勋的私情而受到审视。",
+      "en": "Singapore is the first country to charge Megaspeed. The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
+     },
+     "key": {
+      "zh": "新加坡率先对Megaspeed提出指控。",
+      "en": "Singapore is first to charge Megaspeed."
+     },
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-27T22:37-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "伊朗战争考验加密货币：迪拜与比特币表现如何",
+      "en": "The Iran war tested crypto: how Dubai and bitcoin fared"
+     },
+     "summary": {
+      "zh": "伊朗战争扰乱了迪拜的加密行业，但交易所资金流在数周内恢复。油价和美国制裁可能影响2027年的走向。",
+      "en": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape 2027."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+     "date": "2026-12-28T19:21-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "特朗普称美联储是美国最大敌人",
+      "en": "Trump calls the Fed America's biggest enemy"
+     },
+     "summary": {
+      "zh": "特朗普称美国最大的危险是美联储，但华尔街对他的攻击已不予理会。民主党人誓言阻止特朗普影响美联储的任何举动。",
+      "en": "Trump says the biggest danger to the U.S. is the Federal Reserve, but Wall Street has tuned out his attacks. Democrats vow to block any Trump moves to exert influence."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "MarketWatch",
+     "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+     "date": "2026-12-28T15:59-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "美国投资者在印度监管受挫后转投本土预测市场",
+      "en": "U.S. investors back domestic prediction markets after regulatory losses in India"
+     },
+     "summary": {
+      "zh": "此前投资印度在线游戏公司而遭遇监管打击的美国投资者，现在转而支持本土预测市场。",
+      "en": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+     "date": "2026-12-28T17:02-05:00",
+     "image": null,
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "回顾动荡的2026年，同时关注Megaspeed案与美联储争论。",
+    "en": "A look back at a turbulent 2026, plus the Megaspeed case and the dispute over the Fed."
+   },
+   "name": {
+    "zh": "商业与市场",
+    "en": "Business & Markets"
+   },
+   "markets": {
+    "asof": {
+     "zh": "美股为 12 月 28 日收盘，其他市场为各自最近一个交易日",
+     "en": "US stocks at the Dec 28 close; other markets at their latest session"
+    },
+    "figures": [
+     {
+      "name": {
+       "zh": "标普 500",
+       "en": "S&P 500"
+      },
+      "value": "7,418.97",
+      "change": "-0.16%"
+     },
+     {
+      "name": {
+       "zh": "道琼斯",
+       "en": "Dow"
+      },
+      "value": "50,481.92",
+      "change": "-0.11%"
+     },
+     {
+      "name": {
+       "zh": "纳斯达克",
+       "en": "Nasdaq"
+      },
+      "value": "25,090.63",
+      "change": "-0.38%"
+     },
+     {
+      "name": {
+       "zh": "10 年期美债",
+       "en": "10-yr Treasury"
+      },
+      "value": "5.04%",
+      "change": {
+       "zh": "+1 基点",
+       "en": "+1 bp"
+      }
+     },
+     {
+      "name": {
+       "zh": "黄金",
+       "en": "Gold"
+      },
+      "value": "3,603.10",
+      "change": "-1.20%"
+     },
+     {
+      "name": {
+       "zh": "WTI 原油",
+       "en": "WTI crude"
+      },
+      "value": "79.89",
+      "change": "-1.29%"
+     },
+     {
+      "name": {
+       "zh": "比特币",
+       "en": "Bitcoin"
+      },
+      "value": "49,237",
+      "change": "-0.12%"
+     },
+     {
+      "name": {
+       "zh": "美元兑日元",
+       "en": "USD/JPY"
+      },
+      "value": "161.91",
+      "change": "+0.06%"
+     }
+    ],
+    "bars": [
+     {
+      "name": {
+       "zh": "标普 500",
+       "en": "S&P 500"
+      },
+      "pct": -0.16,
+      "when": {
+       "zh": "12 月 28 日收盘",
+       "en": "Dec 28 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "纳斯达克",
+       "en": "Nasdaq"
+      },
+      "pct": -0.38,
+      "when": {
+       "zh": "12 月 28 日收盘",
+       "en": "Dec 28 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "道琼斯",
+       "en": "Dow"
+      },
+      "pct": -0.11,
+      "when": {
+       "zh": "12 月 28 日收盘",
+       "en": "Dec 28 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "罗素 2000",
+       "en": "Russell 2000"
+      },
+      "pct": -0.34,
+      "when": {
+       "zh": "12 月 28 日收盘",
+       "en": "Dec 28 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "欧洲斯托克 50",
+       "en": "Euro Stoxx 50"
+      },
+      "pct": 0.79,
+      "when": {
+       "zh": "12 月 28 日收盘",
+       "en": "Dec 28 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "日经 225",
+       "en": "Nikkei 225"
+      },
+      "pct": -0.49,
+      "when": {
+       "zh": "12 月 28 日收盘",
+       "en": "Dec 28 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "恒生指数",
+       "en": "Hang Seng"
+      },
+      "pct": -1.38,
+      "when": {
+       "zh": "12 月 28 日收盘",
+       "en": "Dec 28 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "上证指数",
+       "en": "Shanghai Composite"
+      },
+      "pct": -0.11,
+      "when": {
+       "zh": "12 月 28 日收盘",
+       "en": "Dec 28 close"
+      }
+     }
+    ],
+    "kline": {
+     "ohlc": [
+      [
+       "2026-11-30",
+       7328.27,
+       7372.7,
+       7304.94,
+       7344.73
+      ],
+      [
+       "2026-12-01",
+       7368.47,
+       7417.36,
+       7350.23,
+       7404.2
+      ],
+      [
+       "2026-12-02",
+       7390.68,
+       7427.36,
+       7381.75,
+       7401.26
+      ],
+      [
+       "2026-12-03",
+       7356.76,
+       7421.78,
+       7345.47,
+       7405.98
+      ],
+      [
+       "2026-12-04",
+       7351.69,
+       7372.14,
+       7269.2,
+       7297.07
+      ],
+      [
+       "2026-12-07",
+       7259.1,
+       7265.63,
+       7200.67,
+       7222.54
+      ],
+      [
+       "2026-12-08",
+       7235.29,
+       7270.1,
+       7204.89,
+       7257.08
+      ],
+      [
+       "2026-12-09",
+       7239.39,
+       7287.51,
+       7157.31,
+       7258.07
+      ],
+      [
+       "2026-12-10",
+       7206.08,
+       7266.13,
+       7038.67,
+       7046.57
+      ],
+      [
+       "2026-12-11",
+       7035.73,
+       7124.74,
+       7029.13,
+       7066.17
+      ],
+      [
+       "2026-12-14",
+       7081.46,
+       7126.6,
+       6983.69,
+       6984.58
+      ],
+      [
+       "2026-12-15",
+       7019.08,
+       7025.14,
+       6893.32,
+       6893.46
+      ],
+      [
+       "2026-12-16",
+       6929.51,
+       6993.77,
+       6885.91,
+       6974.08
+      ],
+      [
+       "2026-12-17",
+       7055.47,
+       7198.5,
+       7055.47,
+       7196.6
+      ],
+      [
+       "2026-12-18",
+       7199.26,
+       7317.13,
+       7181.06,
+       7301.33
+      ],
+      [
+       "2026-12-21",
+       7345.25,
+       7366.67,
+       7316.62,
+       7349.16
+      ],
+      [
+       "2026-12-22",
+       7313.68,
+       7322.54,
+       7277.36,
+       7318.07
+      ],
+      [
+       "2026-12-23",
+       7316.93,
+       7380.31,
+       7301.82,
+       7378.44
+      ],
+      [
+       "2026-12-24",
+       7396.35,
+       7436.59,
+       7393.87,
+       7430.93
+      ],
+      [
+       "2026-12-28",
+       7395.0,
+       7422.55,
+       7379.1,
+       7418.97
+      ]
+     ],
+     "src": {
+      "name": {
+       "zh": "雅虎财经",
+       "en": "Yahoo Finance"
+      },
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+     }
+    },
+    "src": {
+     "name": {
+      "zh": "雅虎财经行情数据",
+      "en": "Yahoo Finance market data"
+     },
+     "url": "https://finance.yahoo.com/markets/"
+    }
+   }
+  },
+  {
+   "id": "world",
+   "items": [
+    {
+     "title": {
+      "zh": "特朗普称美国“可能一直走到底”，多国领导人谴责对古巴的空袭",
+      "en": "Trump says US \"may go all the way\" as world leaders condemn strikes on Cuba"
+     },
+     "summary": {
+      "zh": "周一空袭古巴后，特朗普警告美国“可能一直走到底”，并拒绝排除进一步行动，显示可能推动推翻古巴政府。这一最新的单边军事行动招致全球强烈批评。",
+      "en": "After Monday's airstrikes on Cuba, Trump warned the US \"may go all the way\" and refused to rule out further action, signalling a possible push to topple the island's government. The move drew furious global criticism."
+     },
+     "key": {
+      "zh": "特朗普不排除对古巴进一步行动。",
+      "en": "Trump does not rule out further action on Cuba."
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+     "date": "2026-12-28T19:42-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/8099853c06e02d649ed570a425ed6cb366efe74b/317_0_3402_2721/master/3402.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9cc0ebb9662bc34ce322179728640e04",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "古巴宣布与美国断交，德国政府质疑美军打击的合法性",
+      "en": "Cuba cuts ties with US; German government questions legality of strike"
+     },
+     "summary": {
+      "zh": "美国袭击哈瓦那一处军事设施后，古巴宣布与美国断绝外交关系。德国政府呼吁避免军事升级，并对打击的合法性提出疑问。",
+      "en": "After the US attacked a military facility in Havana, Cuba announced it is severing diplomatic relations with the US. The German government urged avoiding military escalation and questioned the strike's legality."
+     },
+     "key": {
+      "zh": "古巴宣布与美国断绝外交关系。",
+      "en": "Cuba announces it is severing ties with the US."
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/古巴宣布与美国断交-德国政府对美军事打击合法性提出疑问/a-80308875?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-28T10:28-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "加沙战争死亡人数达7.5万",
+      "en": "Death toll in Gaza war reaches 75,000"
+     },
+     "summary": {
+      "zh": "半岛电视台称，安瓦尔·阿布·拉亚拉遇害后，自2023年10月以来以色列对加沙战争的巴勒斯坦死亡人数达到7.5万。",
+      "en": "Al Jazeera reports that the killing of Anwar Abu Rayala brings the death toll in Israel's war on Gaza to 75,000 Palestinians since October 2023."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+     "date": "2026-12-28T16:59-05:00",
+     "image": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798495120.jpg?resize=1920%2C1080&quality=80",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "塞尔维亚学生运动宣布在总统选举中获胜",
+      "en": "Serbia's student-led movement declares victory in presidential election"
+     },
+     "summary": {
+      "zh": "据民调机构CRTA的初步数据，学生名单候选人拉多米尔·萨伊契奇获得83.7%的选票。",
+      "en": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-27T22:10-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "喀麦隆演唱会踩踏致21人死亡，组织者被拘留",
+      "en": "Organisers detained after 21 die at Tiakola concert crush in Cameroon"
+     },
+     "summary": {
+      "zh": "一名政府部长称，抵达恩戈阿-埃克莱军事体育场的观众远超场地容量。组织者已被拘留。",
+      "en": "A government minister says far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for. Organisers have been detained."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-27T20:13-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/98f8/live/600bcfa0-0251-11f2-857b-116d6e26972c.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "泽连斯基称仅用乌克兰弹道导弹和巡航导弹打击俄罗斯",
+      "en": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles"
+     },
+     "summary": {
+      "zh": "乌克兰领导人称，乌克兰已实现年底前让国产弹道导弹投入实战的目标。",
+      "en": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-27T18:05-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "以色列法院维持对巴勒斯坦和平活动人士的无审判拘留",
+      "en": "Israeli court upholds detention of Palestinian peace activist without trial"
+     },
+     "summary": {
+      "zh": "以色列一名法官驳回了推翻对学生和平活动人士马赫迪·图恩西为期六个月行政拘留令的请求，他将在无指控、无审判的情况下继续被关押。",
+      "en": "An Israeli judge rejected an attempt to overturn a six-month administrative detention order against Palestinian student peace activist Mahdi Tounsi, who will remain detained without charges or trial."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
+     "date": "2026-12-28T08:02-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/34c1d5bee5056f33533a686d90568377eef013d6/312_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=08e96ac7032fac8990032b5259420763",
+      "credit": "Photograph: Quique Kierszenbaum/The Guardian Photograph: Quique Kierszenbaum/The…"
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "摩洛哥与以色列关系面临公众反对",
+      "en": "Morocco's Israel ties face public opposition over Gaza war"
+     },
+     "summary": {
+      "zh": "齐奈布·本塔希拉被任命为摩洛哥首位驻以色列大使，在加沙战争背景下再度引发对关系正常化的反对。",
+      "en": "Zineb Bentahila's appointment as Morocco's first ambassador to Israel renews opposition to normalisation amid the Gaza war."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
+     "date": "2026-12-28T19:11-05:00",
+     "image": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/04/000_A8BU6GK-1776617989.jpg?resize=1200%2C675",
+      "credit": ""
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "美国空袭古巴及其引发的国际反应主导今日国际新闻。",
+    "en": "The US strikes on Cuba and the global reaction dominate world news."
+   },
+   "name": {
+    "zh": "国际",
+    "en": "World"
+   }
+  },
+  {
+   "id": "china",
+   "items": [
+    {
+     "title": {
+      "zh": "中国11月工业利润增速骤降：电子业翻倍，汽车业下滑28.5%",
+      "en": "China's November industrial profit growth slows sharply: electronics double, autos fall 28.5%"
+     },
+     "summary": {
+      "zh": "中国11月工业企业利润增速降至4.9%，远低于10月的20.1%。人工智能热潮推动电子制造业利润翻倍，汽车、家具等行业利润大幅下滑，凸显经济复苏不平衡。",
+      "en": "China's industrial profit growth fell to 4.9% in November, far below 20.1% in October. The AI boom doubled profits in electronics manufacturing, while autos, furniture and other sectors fell sharply, highlighting an uneven recovery."
+     },
+     "key": {
+      "zh": "11月工业利润增速降至4.9%。",
+      "en": "November profit growth fell to 4.9%."
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/中国11月工业利润增速骤降：电子业利润翻倍，汽车业下滑28-5/a-80300566?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-28T09:22-05:00",
+     "image": null,
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "美国将长鑫存储从五角大楼中国军事企业清单中移除",
+      "en": "US removes CXMT from Pentagon's list of Chinese military companies"
+     },
+     "summary": {
+      "zh": "美国国防部在周一的《联邦公报》通知中披露，将中国存储芯片制造商长鑫存储移出涉嫌协助中国军方的企业清单。此举恰逢华盛顿试图收紧先进技术获取限制之际。",
+      "en": "The US is removing Chinese memory chipmaker CXMT from a Pentagon list of companies accused of aiding China's military, per a Federal Register notice on Monday. The move comes as Washington tries to tighten curbs on access to advanced technology."
+     },
+     "key": {
+      "zh": "长鑫存储被移出五角大楼清单。",
+      "en": "CXMT is removed from the Pentagon list."
+     },
+     "source": "SCMP",
+     "link": "https://www.scmp.com/news/world/united-states-canada/article/3379605/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows",
+     "date": "2026-12-28T16:09-05:00",
+     "image": {
+      "src": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/a4898d42-dde7-49dd-a492-3be57dbe2840_894a786a.jpg?itok=q52_3VPH&v=1798491867",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "前十个月台湾对美出口超过中国，美对台逆差突破1980亿美元",
+      "en": "Taiwan's exports to the US top China's in first ten months; US deficit with Taiwan passes $198 billion"
+     },
+     "summary": {
+      "zh": "据美国人口普查局数据，前十个月美国从台湾进口超过2480亿美元，同期从中国进口超过2470亿美元。台湾对美贸易顺差累计超过1980亿美元。",
+      "en": "US Census Bureau data show US imports from Taiwan exceeded $248 billion in the first ten months, against more than $247 billion from China. Taiwan's cumulative trade surplus with the US topped $198 billion."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/前十个月台湾对美出口超过中国，美对台逆差突破1980亿美元/a-80300660?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-28T09:22-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "中国将巴基斯坦卫星定位精度提升至0.4米",
+      "en": "China boosts Pakistan's satellite positioning accuracy to 0.4 metres"
+     },
+     "summary": {
+      "zh": "中国建设了信号增强网络以提升巴基斯坦的卫星定位服务。伊斯兰堡正努力扩大太空能力，这在与印度的空中优势较量中作用日益重要。",
+      "en": "China has built a signal-boosting network to sharpen Pakistan's satellite positioning services. Islamabad is expanding space capabilities that play an increasingly important role in its air dominance contest with India."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "SCMP",
+     "link": "https://www.scmp.com/news/china/science/article/3379586/china-boosts-pakistans-satellite-positioning-accuracy-04-metres-amid-indian-rivalry",
+     "date": "2026-12-28T20:00-05:00",
+     "image": {
+      "src": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/28/408cbbd0-4d98-4c16-8b31-bad045270d97_ac3da179.jpg?itok=LEjX4jDL&v=1798463430",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "厌战的美国人对保卫台湾的意愿下降",
+      "en": "War-weary Americans grow less willing to defend Taiwan"
+     },
+     "summary": {
+      "zh": "数据显示，美国人对在中国可能入侵台湾时直接介入的支持今年有所下降，但总体支持度仍然较高。专家称原因是冲突疲劳。",
+      "en": "Data show Americans' support for direct intervention in a potential Chinese invasion of Taiwan dropped this year, though overall support stays high. Experts cite conflict fatigue."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped",
+     "date": "2026-12-28T04:49-05:00",
+     "image": {
+      "src": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x3375+0+313/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F84%2Fd1%2Ffe401bb749bd872973d321837246%2Freservist-military-drills-2.png",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "德语媒体：光靠关税挡不住中国竞争",
+      "en": "German-language media: tariffs alone cannot stop Chinese competition"
+     },
+     "summary": {
+      "zh": "德国工业联合会驻华代表撰文指出，欧洲不能仅靠贸易保护应对中国竞争。《焦点》杂志分析称，中国车企利润大幅下滑反而可能加剧德国车企的竞争压力。",
+      "en": "The German industry federation's representative in China wrote that Europe cannot rely on trade protection alone against Chinese competition. Focus magazine said sharply lower profits at Chinese carmakers may increase competitive pressure on German carmakers."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/德语媒体：光靠关税挡不住中国竞争/a-80308050?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-28T10:22-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "香港资料外泄事故激增，AI如何改变网络攻击",
+      "en": "Hong Kong data leaks surge: how AI is changing cyberattacks"
+     },
+     "summary": {
+      "zh": "有专家警告，目前的资料外泄浪潮只是第一波网络攻击，未来或会出现针对金融机构的第二波攻势。",
+      "en": "Experts warn the current wave of data leaks is only the first wave of cyberattacks, and a second wave targeting financial institutions may follow."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "BBC 中文",
+     "link": "https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-28T03:43-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/39bb/live/94e80810-026a-11f2-a480-7960d0b593a5.jpg",
+      "credit": ""
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "工业利润增速骤降，中美芯片与科技博弈仍在继续。",
+    "en": "Industrial profit growth slows sharply as the US-China chip and tech contest continues."
+   },
+   "name": {
+    "zh": "中国",
+    "en": "China"
+   }
+  },
+  {
+   "id": "science",
+   "items": [
+    {
+     "title": {
+      "zh": "新型血液检测可发现与阿尔茨海默病相关的变化",
+      "en": "New blood test can detect changes associated with Alzheimer's disease"
+     },
+     "summary": {
+      "zh": "一种新型血液检测可以发现与阿尔茨海默病相关的大脑变化。越来越多的患者正向医生询问这项检测。",
+      "en": "A new type of blood test can detect brain changes associated with Alzheimer's disease, and a growing number of patients are asking their doctors about it."
+     },
+     "key": {
+      "zh": "新型血检可发现阿尔茨海默病相关变化。",
+      "en": "A blood test can detect Alzheimer's-linked changes."
+     },
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/28/nx-s1-6019546-e1/new-blood-test-can-detect-changes-associated-with-alzheimers-disease",
+     "date": "2026-12-28T17:04-05:00",
+     "image": {
+      "src": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "维生素D或可使癌症死亡减少13%，但仅限特定人群",
+      "en": "Vitamin D could cut cancer deaths by 13%, but only for certain people"
+     },
+     "summary": {
+      "zh": "对英国生物样本库数据的大型分析显示，纠正维生素D缺乏可使水平不足人群的癌症死亡率降低约13%。其益处可能取决于人们体内已有的维生素D含量。",
+      "en": "An extensive analysis of UK Biobank data suggests that correcting vitamin D deficiency could reduce cancer mortality by about 13% among people with insufficient levels. The benefit may depend on how much of the vitamin people already have."
+     },
+     "key": {
+      "zh": "纠正缺乏或使癌症死亡率降约13%。",
+      "en": "Fixing deficiency may cut cancer deaths about 13%."
+     },
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261220235612.htm",
+     "date": "2026-12-28T09:50-05:00",
+     "image": {
+      "src": "https://www.sciencedaily.com/images/1920/hand-holding-vitamin-d-pill-in-sunshine.webp",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "一种常见矿物质或是平息肠道炎症的关键",
+      "en": "A common mineral may hold the key to shutting down gut inflammation"
+     },
+     "summary": {
+      "zh": "研究人员发现，硒有助于激活一个生物开关，使免疫系统能够消退炎症并恢复组织健康。这一突破可能带来针对炎症性肠病等慢性炎症的更有针对性的治疗。",
+      "en": "Researchers found selenium helps activate a biological switch that lets the immune system resolve inflammation and restore tissue health. The finding could lead to more targeted treatments for inflammatory bowel disease and other chronic inflammatory conditions."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
+     "date": "2026-12-28T10:23-05:00",
+     "image": {
+      "src": "https://www.sciencedaily.com/images/1920/human-body-digestive-system-boost.webp",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "科学家称减肥药或可减缓衰老",
+      "en": "Weight-loss drugs could slow ageing process, say scientists"
+     },
+     "summary": {
+      "zh": "动物研究显示，GLP-1类药物对预期寿命的影响与其减轻体重的作用无关。研究人员称它们可能影响衰老这一基本生命过程。",
+      "en": "Animal studies show GLP-1s affect life expectancy independently of their ability to cut body mass. Researchers say they could influence the fundamental life process of ageing."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
+     "date": "2026-12-28T06:00-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/edf292a6f5f15106124c45a083d811dc8760bace/672_0_4368_3494/master/4368.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=72a2fa0b8cb0575a85fec850c1357ae3",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "一种常见护眼补充剂或可增强癌症治疗",
+      "en": "A common eye health supplement could supercharge cancer treatments"
+     },
+     "summary": {
+      "zh": "早期实验表明，玉米黄质可能使癌症免疫疗法更有效，但其对患者的益处尚未得到证实。",
+      "en": "Early experiments suggest zeaxanthin could make cancer immunotherapy more effective, though its benefits in patients remain unproven."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
+     "date": "2026-12-28T05:42-05:00",
+     "image": {
+      "src": "https://www.sciencedaily.com/images/1920/cell-explosion-cancer-destruction.webp",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "英格兰60岁以上人群酒精相关肝病激增",
+      "en": "Alcohol-related liver disease surges in over-60s in England"
+     },
+     "summary": {
+      "zh": "NHS的新分析显示，该年龄段的相关治疗比疫情前增加了三分之一以上。",
+      "en": "New NHS analysis shows treatment for the age group is up by more than a third since before the pandemic."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-28T04:09-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f997/live/9c5f9d20-0214-11f2-857b-116d6e26972c.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "宇航员完成六小时太空行走，修复国际空间站故障水泵",
+      "en": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS"
+     },
+     "summary": {
+      "zh": "阿尼尔·梅农和约书亚·库特里克花了数小时试图修复国际空间站上的一个故障水泵。",
+      "en": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-27T16:44-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3e0b/live/eb1c0790-023d-11f2-857b-116d6e26972c.jpg",
+      "credit": ""
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "阿尔茨海默病血检与营养、药物研究是今日健康看点。",
+    "en": "An Alzheimer's blood test and nutrition and drug research headline health news."
+   },
+   "name": {
+    "zh": "科学与健康",
+    "en": "Science & Health"
+   }
+  }
+ ]
+}
