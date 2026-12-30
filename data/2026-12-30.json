@@ -1,0 +1,1285 @@
+{
+ "v": 2,
+ "date": "2026-12-30",
+ "auto": {
+  "generated_at": "2026-12-30T01:05:30+00:00",
+  "claude": "subscription"
+ },
+ "coverage": {
+  "zh": "收录纽约时间 12 月 28 日 14:05 以后发布的报道",
+  "en": "Stories published after Dec 28, 14:05 New York time"
+ },
+ "note": {
+  "zh": "本期由程序自动汇编：从各媒体公开的新闻源收集报道，由 Claude 根据标题和摘要写成中英文两版，未经人工逐条核对，详情请以原文为准。",
+  "en": "Compiled automatically every evening: stories come from publishers' public news feeds, and Claude writes the English and Chinese editions from their headlines and summaries without line-by-line human review. See the original articles for details."
+ },
+ "headline": {
+  "zh": "美军空袭古巴引发国际质疑，伊朗战事与AI动向同受关注",
+  "en": "US strikes on Cuba draw international doubts as the Iran war and AI developments stay in focus"
+ },
+ "lede": {
+  "zh": "美国对古巴首都哈瓦那发动空袭，联合国安理会召开紧急会议，英国表示“不能支持”，美国民主党则推动战争权力措施。与此同时，Anthropic在批评声中移除了Claude桌面应用中的一个设备信息收集模块，美股周二收盘下跌，纳斯达克跌0.61%。",
+  "en": "The US struck Havana, prompting an emergency UN Security Council meeting, a UK statement that it \"can't support\" the strikes, and a war powers push from Democrats. Meanwhile Anthropic removed a module from the Claude Desktop app that had silently gathered device information after backlash, and US stocks closed lower on Tuesday, with the Nasdaq down 0.61%."
+ },
+ "top": {
+  "zh": [
+   [
+    "古巴空袭",
+    "特朗普称美军袭击了哈瓦那一处海军设施，美国驻联合国大使称此举是为保护美国本土免受日益增长的军事威胁。"
+   ],
+   [
+    "伊朗战事",
+    "特朗普称德黑兰“急于”达成协议，同时也门战斗仍在持续，伊朗就韩国扩大霍尔木兹海峡附近海军行动向首尔发出警告。"
+   ],
+   [
+    "AI隐私",
+    "Anthropic在“间谍软件”的批评声中，移除了Claude桌面应用里悄悄收集部分用户设备信息的模块。"
+   ],
+   [
+    "市场走势",
+    "美股12月29日收盘下跌，标普500跌0.34%，纳斯达克跌0.61%，10年期美债收益率报5.06%。"
+   ],
+   [
+    "中美关系",
+    "五角大楼年度评估警告，中国快速的军事扩张正在加大涉及美国及其盟友的危机风险。"
+   ]
+  ],
+  "en": [
+   [
+    "Cuba strikes",
+    "Trump says the US struck a naval facility in Havana, and the US ambassador to the UN said he acted to protect the American homeland from a growing offensive military threat."
+   ],
+   [
+    "Iran war",
+    "Trump says Tehran is \"desperate\" for a deal while Yemen fighting rages, and Iran has warned Seoul over its expanding naval operations near the Strait of Hormuz."
+   ],
+   [
+    "AI privacy",
+    "Anthropic removed a module from the Claude Desktop app that silently gathered information about some users' devices after it was described as \"spyware.\""
+   ],
+   [
+    "Markets",
+    "US stocks closed lower on Dec 29, with the S&P 500 down 0.34%, the Nasdaq down 0.61% and the 10-year Treasury yield at 5.06%."
+   ],
+   [
+    "US-China",
+    "The Pentagon's annual assessment warns that China's rapid military build-up is raising the risk of flashpoints involving the US and its allies."
+   ]
+  ]
+ },
+ "sections": [
+  {
+   "id": "ai",
+   "items": [
+    {
+     "title": {
+      "zh": "Anthropic移除悄悄扫描用户设备的Claude功能",
+      "en": "Anthropic removes Claude feature that silently scanned your devices"
+     },
+     "summary": {
+      "zh": "在被形容为“间谍软件”的批评声中，Anthropic从Claude桌面应用中移除了一个用于悄悄收集部分用户设备信息的侵入式模块。这一未公开披露的“Umber Finch”模块由中国开发者WildVariable发现，他称该模块对其电脑执行了153次本机系统查询。",
+      "en": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described it as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found it performed 153 native system queries about his PC."
+     },
+     "key": {
+      "zh": "Anthropic在批评后撤下了设备信息收集模块。",
+      "en": "Anthropic pulled the device-scanning module after backlash."
+     },
+     "source": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+     "date": "2026-12-29T06:11-05:00",
+     "image": {
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "Meta人工智能负责人称人类“愚蠢”，预测人类将不再工作的后AI社会",
+      "en": "Meta's AI chief called humans 'stupid' and predicted a post-AI society where humans don't work"
+     },
+     "summary": {
+      "zh": "据《纽约时报》报道，29岁的Meta人工智能负责人Alexandr Wang今年在一场私人活动上对创业者表示，他所在公司和其他公司正在开发的AI“显然”终将超越人类的能力。报道称，《纽约时报》获得了他发言的录音。",
+      "en": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. The paper obtained a recording of his remarks."
+     },
+     "key": {
+      "zh": "Wang称AI终将超越人类能力。",
+      "en": "Wang says AI will outrun human capabilities at some point."
+     },
+     "source": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+     "date": "2026-12-29T17:44-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "英特尔Nova Lake的NPU据称算力大增，支持50MHz步进超频",
+      "en": "Intel's Nova Lake NPU reportedly gets a big compute boost and 50MHz-step overclocking"
+     },
+     "summary": {
+      "zh": "据消息源爆料，英特尔Nova Lake的第六代NPU有望支持超频，频率可按50MHz步长调整。其INT8算力最高可达77 TOPS，而前代Arrow Lake桌面处理器的NPU仅约13 TOPS。",
+      "en": "A leaker reportedly says the sixth-generation NPU in Intel's Nova Lake may support overclocking in 50MHz steps. Its INT8 compute is said to reach up to 77 TOPS, against about 13 TOPS for the NPU in the previous Arrow Lake desktop processors."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "IT之家",
+     "link": "https://www.ithome.com/1/049/461.htm",
+     "date": "2026-12-29T19:55-05:00",
+     "image": {
+      "src": "https://img.ithome.com/newsuploadfiles/2026/12/06d0f5be-05a4-4194-bc2d-f67050f0c605.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "三星据报道携手TechWing研发内存测试分选机，有望终结Semes独家供应",
+      "en": "Samsung reportedly teams with TechWing on memory test handlers, potentially ending Semes' exclusive supply"
+     },
+     "summary": {
+      "zh": "据韩媒The Elec报道，三星正与TechWing联合开发新一代内存测试分选机，有望终结子公司Semes二十余年的独家供应格局。TechWing是全球最大的内存测试分选机供应商，市场份额约70%。",
+      "en": "Korean outlet The Elec reports that Samsung is co-developing a new generation of memory test handlers with TechWing, which could end more than two decades of exclusive supply by its subsidiary Semes. TechWing is the world's largest supplier of such equipment, with about 70% market share."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "IT之家",
+     "link": "https://www.ithome.com/1/049/456.htm",
+     "date": "2026-12-29T19:05-05:00",
+     "image": {
+      "src": "https://img.ithome.com/newsuploadfiles/2026/12/0e5c06b8-e893-44c4-8a44-271791e45cba.png",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "英伟达自2023年以来最大的初创公司投资",
+      "en": "Nvidia's biggest startup bets since 2023, from AI labs to robots"
+     },
+     "summary": {
+      "zh": "过去几年，英伟达凭借不断膨胀的财力投资了100多家AI初创公司。TechCrunch梳理了这家芯片巨头最大的几笔投资。",
+      "en": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. TechCrunch rounds up the semiconductor giant's largest investments."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+     "date": "2026-12-29T11:05-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "2027年AI使用将更便宜，构建将更昂贵",
+      "en": "AI will get cheaper to use, and pricier to build, in 2027"
+     },
+     "summary": {
+      "zh": "AI投资者和创始人预测，2027年智能服务将更便宜，基础设施将走向整合，前沿实验室的定价权将承压。",
+      "en": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs' pricing power in 2027."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+     "date": "2026-12-29T10:45-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "英特尔酷睿Ultra 7 4850K现身CrossMark数据库，据称为24核",
+      "en": "Intel Core Ultra 7 4850K shows up in the CrossMark database with 24 cores"
+     },
+     "summary": {
+      "zh": "据Wccftech报道，该处理器现身BAPCo CrossMark 2数据库，拥有8个性能核心、12个高效核心和4个低功耗高效核心。其总分为2091分，AI得分为2353分。",
+      "en": "Wccftech reports the processor has appeared in the BAPCo CrossMark 2 database with 8 performance cores, 12 efficiency cores and 4 low-power efficiency cores. It scored 2091 overall and 2353 in AI."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "IT之家",
+     "link": "https://www.ithome.com/1/049/459.htm",
+     "date": "2026-12-29T19:37-05:00",
+     "image": {
+      "src": "https://img.ithome.com/newsuploadfiles/2026/12/fb187467-9259-4310-b520-d2065c920f43.png?x-bce-process=image/format,f_auto",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "Claude办公套件是迈向职场“AI粗制滥造”的合理一步",
+      "en": "Claude's office suite is a logical step toward workplace slopification"
+     },
+     "summary": {
+      "zh": "The Verge的评论称，Claude版的“谷歌文档”顺理成章：常和Claude一起工作的人，自然希望在聊天机器人旁边有个地方制作可分享的文档。但作者在试用时也感到有些不对劲。",
+      "en": "The Verge's commentary says Claude's version of Google Docs makes perfect sense, since people who work with Claude may want a handy place to build shareable documents alongside the chatbot. But the author felt something slippery nagging while trying it."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+     "date": "2026-12-29T08:00-05:00",
+     "image": {
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&strip=all&crop=2.5956566701138%2C0%2C94.808686659772%2C100&w=1200",
+      "credit": ""
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "Anthropic因隐私争议撤下功能，芯片与AI投资动向同样受到关注。",
+    "en": "Anthropic pulls a controversial feature, while chip and AI investment moves also draw attention."
+   },
+   "name": {
+    "zh": "AI 与科技",
+    "en": "AI & Tech"
+   }
+  },
+  {
+   "id": "business",
+   "items": [
+    {
+     "title": {
+      "zh": "中国股市将迎来2022年以来最差的一年，2027年会怎样",
+      "en": "China's stock market is headed for its worst year since 2022; what to expect in 2027"
+     },
+     "summary": {
+      "zh": "尽管中国在AI领域崛起并推高了科技股占比较高的亚洲指数，中国股市仍将迎来2022年以来最差的一年。CNBC就2027年的前景做了展望。",
+      "en": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI, which has lifted tech-heavy Asian indexes. CNBC looks at what to expect in 2027."
+     },
+     "key": {
+      "zh": "中国股市今年表现为2022年以来最差。",
+      "en": "China's stocks are on track for their worst year since 2022."
+     },
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+     "date": "2026-12-29T18:59-05:00",
+     "image": null,
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "从航空燃油紧缺到AI热潮：定义2026年全球市场的8张图表",
+      "en": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets"
+     },
+     "summary": {
+      "zh": "CNBC用八张图表回顾了从石油、航空燃油到英伟达、黄金和政府债券的走势。报道称，伊朗战争和AI热潮重塑了2026年的全球市场。",
+      "en": "From oil and jet fuel to Nvidia, gold and government bonds, CNBC uses eight charts to show how the Iran war and the AI boom reshaped global markets in 2026."
+     },
+     "key": {
+      "zh": "伊朗战争与AI热潮重塑了2026年的全球市场。",
+      "en": "The Iran war and AI boom reshaped 2026's global markets."
+     },
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+     "date": "2026-12-29T07:03-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "美国GDP可能在2026年末零增长",
+      "en": "US GDP could show no growth at the end of 2026"
+     },
+     "summary": {
+      "zh": "在经历三年来最快的增长之后，美国经济在2026年末几个月似乎将大幅放缓，甚至可能完全零增长。",
+      "en": "After the fastest pace of growth in three years, the US economy appears due for a big letdown in the waning months of 2026, potentially no growth at all."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "MarketWatch",
+     "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+     "date": "2026-12-29T13:43-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "Aptiv被移出标普500指数，降入标普小盘600",
+      "en": "Aptiv dropped from the S&P 500 to the S&P SmallCap 600"
+     },
+     "summary": {
+      "zh": "Aptiv今年股价大幅下跌，使其被移出标普500指数，降入标普小盘600指数。MarketWatch称华尔街仍认为该股有上涨空间。",
+      "en": "Aptiv's stock selloff this year got it booted from the S&P 500, and it is going all the way down to the S&P SmallCap 600. MarketWatch says Wall Street still thinks the stock can take off."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "MarketWatch",
+     "link": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
+     "date": "2026-12-29T12:26-05:00",
+     "image": {
+      "src": "https://images.mktw.net/im-22117393",
+      "credit": "Aptiv"
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "折扣零售商Poundstretcher濒临破产管理",
+      "en": "Discount retailer Poundstretcher on brink of administration"
+     },
+     "summary": {
+      "zh": "该公司目前获得债权人给予的10个工作日喘息期，同时仍在设法寻找新买家。",
+      "en": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-29T11:18-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "今年再无“圣诞行情”怎么办？投资者不必为2027年恐慌",
+      "en": "What if there's no 'Santa Claus rally' again this year? Why investors shouldn't panic about 2027"
+     },
+     "summary": {
+      "zh": "MarketWatch称，圣诞节到新年之间的股市下跌并非致命信号。",
+      "en": "MarketWatch says stock-market declines between Christmas and New Year's aren't the kiss of death."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "MarketWatch",
+     "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
+     "date": "2026-12-29T13:05-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "生活成本上升加剧债务担忧",
+      "en": "Cost of living increases debt concerns"
+     },
+     "summary": {
+      "zh": "一家慈善机构表示，预计将有“创纪录数量的客户前来登记求助”。",
+      "en": "One charity says it is expecting \"record numbers of clients coming to register for help.\""
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-29T01:28-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0f3c/live/9e40da90-0364-11f2-8fac-033f5ae4e0aa.jpg",
+      "credit": ""
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "中国股市面临2022年以来最差年份，美国经济增速与年末行情同受关注。",
+    "en": "China's stocks head for their worst year since 2022, while US growth and the year-end market draw attention."
+   },
+   "name": {
+    "zh": "商业与市场",
+    "en": "Business & Markets"
+   },
+   "markets": {
+    "asof": {
+     "zh": "美股为 12 月 29 日收盘，其他市场为各自最近一个交易日",
+     "en": "US stocks at the Dec 29 close; other markets at their latest session"
+    },
+    "figures": [
+     {
+      "name": {
+       "zh": "标普 500",
+       "en": "S&P 500"
+      },
+      "value": "7,393.40",
+      "change": "-0.34%"
+     },
+     {
+      "name": {
+       "zh": "道琼斯",
+       "en": "Dow"
+      },
+      "value": "50,455.94",
+      "change": "-0.05%"
+     },
+     {
+      "name": {
+       "zh": "纳斯达克",
+       "en": "Nasdaq"
+      },
+      "value": "24,936.33",
+      "change": "-0.61%"
+     },
+     {
+      "name": {
+       "zh": "10 年期美债",
+       "en": "10-yr Treasury"
+      },
+      "value": "5.06%",
+      "change": {
+       "zh": "+3 基点",
+       "en": "+3 bp"
+      }
+     },
+     {
+      "name": {
+       "zh": "黄金",
+       "en": "Gold"
+      },
+      "value": "3,603.10",
+      "change": "-1.20%"
+     },
+     {
+      "name": {
+       "zh": "WTI 原油",
+       "en": "WTI crude"
+      },
+      "value": "79.89",
+      "change": "-1.29%"
+     },
+     {
+      "name": {
+       "zh": "比特币",
+       "en": "Bitcoin"
+      },
+      "value": "48,965",
+      "change": "-0.55%"
+     },
+     {
+      "name": {
+       "zh": "美元兑日元",
+       "en": "USD/JPY"
+      },
+      "value": "162.58",
+      "change": "+0.42%"
+     }
+    ],
+    "bars": [
+     {
+      "name": {
+       "zh": "标普 500",
+       "en": "S&P 500"
+      },
+      "pct": -0.34,
+      "when": {
+       "zh": "12 月 29 日收盘",
+       "en": "Dec 29 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "纳斯达克",
+       "en": "Nasdaq"
+      },
+      "pct": -0.61,
+      "when": {
+       "zh": "12 月 29 日收盘",
+       "en": "Dec 29 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "道琼斯",
+       "en": "Dow"
+      },
+      "pct": -0.05,
+      "when": {
+       "zh": "12 月 29 日收盘",
+       "en": "Dec 29 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "罗素 2000",
+       "en": "Russell 2000"
+      },
+      "pct": -0.22,
+      "when": {
+       "zh": "12 月 29 日收盘",
+       "en": "Dec 29 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "欧洲斯托克 50",
+       "en": "Euro Stoxx 50"
+      },
+      "pct": 0.79,
+      "when": {
+       "zh": "12 月 28 日收盘",
+       "en": "Dec 28 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "日经 225",
+       "en": "Nikkei 225"
+      },
+      "pct": -0.49,
+      "when": {
+       "zh": "12 月 28 日收盘",
+       "en": "Dec 28 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "恒生指数",
+       "en": "Hang Seng"
+      },
+      "pct": -1.38,
+      "when": {
+       "zh": "12 月 28 日收盘",
+       "en": "Dec 28 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "上证指数",
+       "en": "Shanghai Composite"
+      },
+      "pct": -0.11,
+      "when": {
+       "zh": "12 月 28 日收盘",
+       "en": "Dec 28 close"
+      }
+     }
+    ],
+    "kline": {
+     "ohlc": [
+      [
+       "2026-12-01",
+       7368.47,
+       7417.36,
+       7350.23,
+       7404.2
+      ],
+      [
+       "2026-12-02",
+       7390.68,
+       7427.36,
+       7381.75,
+       7401.26
+      ],
+      [
+       "2026-12-03",
+       7356.76,
+       7421.78,
+       7345.47,
+       7405.98
+      ],
+      [
+       "2026-12-04",
+       7351.69,
+       7372.14,
+       7269.2,
+       7297.07
+      ],
+      [
+       "2026-12-07",
+       7259.1,
+       7265.63,
+       7200.67,
+       7222.54
+      ],
+      [
+       "2026-12-08",
+       7235.29,
+       7270.1,
+       7204.89,
+       7257.08
+      ],
+      [
+       "2026-12-09",
+       7239.39,
+       7287.51,
+       7157.31,
+       7258.07
+      ],
+      [
+       "2026-12-10",
+       7206.08,
+       7266.13,
+       7038.67,
+       7046.57
+      ],
+      [
+       "2026-12-11",
+       7035.73,
+       7124.74,
+       7029.13,
+       7066.17
+      ],
+      [
+       "2026-12-14",
+       7081.46,
+       7126.6,
+       6983.69,
+       6984.58
+      ],
+      [
+       "2026-12-15",
+       7019.08,
+       7025.14,
+       6893.32,
+       6893.46
+      ],
+      [
+       "2026-12-16",
+       6929.51,
+       6993.77,
+       6885.91,
+       6974.08
+      ],
+      [
+       "2026-12-17",
+       7055.47,
+       7198.5,
+       7055.47,
+       7196.6
+      ],
+      [
+       "2026-12-18",
+       7199.26,
+       7317.13,
+       7181.06,
+       7301.33
+      ],
+      [
+       "2026-12-21",
+       7345.25,
+       7366.67,
+       7316.62,
+       7349.16
+      ],
+      [
+       "2026-12-22",
+       7313.68,
+       7322.54,
+       7277.36,
+       7318.07
+      ],
+      [
+       "2026-12-23",
+       7316.93,
+       7380.31,
+       7301.82,
+       7378.44
+      ],
+      [
+       "2026-12-24",
+       7396.35,
+       7436.59,
+       7393.87,
+       7430.93
+      ],
+      [
+       "2026-12-28",
+       7395.0,
+       7422.55,
+       7379.1,
+       7418.97
+      ],
+      [
+       "2026-12-29",
+       7406.85,
+       7418.03,
+       7376.74,
+       7393.4
+      ]
+     ],
+     "src": {
+      "name": {
+       "zh": "雅虎财经",
+       "en": "Yahoo Finance"
+      },
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+     }
+    },
+    "src": {
+     "name": {
+      "zh": "雅虎财经行情数据",
+      "en": "Yahoo Finance market data"
+     },
+     "url": "https://finance.yahoo.com/markets/"
+    }
+   }
+  },
+  {
+   "id": "world",
+   "items": [
+    {
+     "title": {
+      "zh": "美国为何空袭古巴？目前已知什么",
+      "en": "Why has the US struck Cuba and what do we know so far?"
+     },
+     "summary": {
+      "zh": "经过数日关于美国将采取军事行动的猜测后，特朗普称美军袭击了哈瓦那的一处海军设施。德国之声报道称，美军向哈瓦那投下了32颗炸弹。",
+      "en": "After days of speculation that military action would be launched, Trump says the US struck a naval facility in Havana. DW reports that 32 bombs were dropped on the Cuban capital."
+     },
+     "key": {
+      "zh": "特朗普称美军袭击了哈瓦那一处海军设施。",
+      "en": "Trump says the US hit a naval facility in Havana."
+     },
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-29T14:26-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "美国在联合国安理会紧急会议上为空袭古巴辩护",
+      "en": "US defends Cuba strikes during UN Security Council emergency meeting"
+     },
+     "summary": {
+      "zh": "美国驻联合国大使沃尔兹称，特朗普此举是为了保护美国本土免受日益增长的进攻性军事威胁。但即便是美国的主要盟友也表现出怀疑。",
+      "en": "US Ambassador to the UN Mike Waltz said President Trump acted \"to protect the American homeland from a growing offensive military threat.\" But even major US allies showed skepticism."
+     },
+     "key": {
+      "zh": "美国称空袭为保护本土，盟友表示怀疑。",
+      "en": "The US cites homeland defence; allies are skeptical."
+     },
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+     "date": "2026-12-29T06:20-05:00",
+     "image": {
+      "src": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4270x2402+0+223/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F01%2F8896809b44e19dbfae40e16bf788%2Fap26363593997932.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "伯纳姆称英国“不能支持”特朗普空袭古巴，部长们呼吁降温",
+      "en": "Burnham says UK 'can't support' Trump's strikes on Cuba as ministers urge de-escalation"
+     },
+     "summary": {
+      "zh": "英国首相安迪·伯纳姆表示，英国“不能支持”特朗普对古巴的军事打击，同时部长们敦促美国降温。但他没有谴责美国的袭击。",
+      "en": "UK PM Andy Burnham said the UK \"can't support\" Donald Trump's military strikes on Cuba, as ministers urged the US to de-escalate. He stopped short of condemning the US attack."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+     "date": "2026-12-29T13:57-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/60c8dc500c0cec892cd0b10d4ce7eea517d8ee1a/314_0_4007_3205/master/4007.jpg?width=700&quality=85&auto=format&fit=max&s=37c2176ec850c2760a482a5b48ac3dcc",
+      "credit": "Photograph: Henry Nicholls/PA Photograph: Henry Nicholls/PA Photograph: Henry Ni…"
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "特朗普空袭古巴后，民主党推动战争权力措施",
+      "en": "Democrats push war powers measure after Trump's strikes on Cuba"
+     },
+     "summary": {
+      "zh": "民主党高层表示，对特朗普政府为空袭给出的理由并不满意，并威胁要限制军事拨款。",
+      "en": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-28T20:41-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "伊朗战事直播：特朗普称德黑兰“急于”达成协议，也门战斗激烈",
+      "en": "Iran war live: Trump says Tehran 'desperate' for deal; Yemen fighting rages"
+     },
+     "summary": {
+      "zh": "美国总统称，伊朗因民主党在1月3日掌控国会后可能进行“报复”的威胁而在协议上“拖延”。也门的战斗仍在激烈进行。",
+      "en": "The US president says Iran is \"holding out\" over Democratic \"retribution\" threats once the party takes Congress on January 3. Fighting in Yemen rages."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+     "date": "2026-12-29T19:00-05:00",
+     "image": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b33bf8165ab-1798553473.jpg?resize=1920%2C1440",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "伊朗就韩国扩大霍尔木兹海峡附近海军行动向首尔发出警告",
+      "en": "Iran warns Seoul over expanding naval operations near Strait of Hormuz"
+     },
+     "summary": {
+      "zh": "韩国国会投票决定，将其海军部队的任务范围延伸至阿曼以南海域，以协助船只通行。",
+      "en": "South Korea's parliament voted to extend its naval unit's mandate to waters south of Oman to aid ship transits."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+     "date": "2026-12-29T18:42-05:00",
+     "image": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20090303__Hkg2160206__v2__HighRes__SkoreaSomaliaUnrestPiracy-1795400902.jpg?resize=1920%2C1440",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "普京称俄导弹“误入”芬兰领空，系“意外”",
+      "en": "Putin says Russian missile strayed into Finnish airspace by 'accident'"
+     },
+     "summary": {
+      "zh": "普京承认上周一枚俄罗斯巡航导弹进入芬兰领空，但强调这是技术故障造成的“意外事件”。俄方还证实，一架俄罗斯军用运输机曾短暂侵犯芬兰领空。",
+      "en": "Putin acknowledged that a Russian cruise missile entered Finnish airspace last week, but stressed it was an \"accident\" caused by a technical fault. Russia also confirmed that a military transport aircraft briefly violated Finnish airspace."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/普京称俄导弹-误入-芬兰领空且事件系-意外/a-80316499?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-29T11:19-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "泽连斯基警告俄罗斯计划在除夕发动大规模导弹袭击",
+      "en": "Zelenskyy warns Russia planning significant New Year's Eve missile attack"
+     },
+     "summary": {
+      "zh": "乌克兰称，莫斯科在新年停火前已备好约70枚导弹，基辅敦促居民储备饮用水。",
+      "en": "Ukraine says Moscow has about 70 missiles ready before a New Year truce, as Kyiv urges residents to stock up on water."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+     "date": "2026-12-29T18:24-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "断油停电、游客骤减：古巴经济是怎样崩溃的",
+      "en": "Fuel cuts, blackouts, fewer tourists: how did Cuba's economy collapse?"
+     },
+     "summary": {
+      "zh": "美军空袭哈瓦那让深陷数十年来最严重危机的古巴经济雪上加霜。古巴政府预计今年经济将萎缩12%，近四分之三的酒店已经关闭。",
+      "en": "The US strike on Havana has worsened Cuba's economy, already in its worst crisis in decades. The Cuban government expects the economy to shrink 12% this year, and nearly three-quarters of hotels have closed."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/断油停电、游客骤减：古巴经济是怎样崩溃的？/a-80315563?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-29T09:18-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "澳大利亚各地举行挺古巴集会，谴责美国军事打击",
+      "en": "Pro-Cuba rallies held across Australia to denounce US military strikes"
+     },
+     "summary": {
+      "zh": "数百人周二晚在悉尼集会，高呼“不要对古巴开战”，澳大利亚总理阿尔巴尼斯批评了美国的行动。",
+      "en": "Hundreds gathered in Sydney on Tuesday night chanting \"no war on Cuba,\" as Anthony Albanese criticised the US action."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes",
+     "date": "2026-12-29T03:19-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/3465267da8e4a265c490c9a2c9c095329b10bdb4/126_0_3779_3024/master/3779.jpg?width=700&quality=85&auto=format&fit=max&s=6a6031f7c7cc5b7831ab852f7b693f3a",
+      "credit": "Photograph: Zeina Khochaiche/The Guardian Photograph: Zeina Khochaiche/The Guard…"
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "美军空袭古巴引发联合国争论和盟友分歧，伊朗战事与乌克兰局势仍在持续。",
+    "en": "US strikes on Cuba spark UN debate and allied unease, while the Iran war and Ukraine continue."
+   },
+   "name": {
+    "zh": "国际",
+    "en": "World"
+   }
+  },
+  {
+   "id": "china",
+   "items": [
+    {
+     "title": {
+      "zh": "五角大楼警告：中国军力扩张加大与美国及盟友的危机风险",
+      "en": "China's military build-up raises crisis risk with US and allies, Pentagon warns"
+     },
+     "summary": {
+      "zh": "根据五角大楼周二发布的年度评估，北京的快速军事扩张正在加大涉及华盛顿及其盟友的潜在冲突点风险。美方同时强调，自己并不希望发生冲突。",
+      "en": "Beijing's rapid military build-up is heightening the risk of flashpoints involving Washington and its allies, according to the Pentagon's annual assessment released on Tuesday. The US stresses it has no desire for conflict."
+     },
+     "key": {
+      "zh": "五角大楼称中国军力扩张加大危机风险。",
+      "en": "The Pentagon says China's build-up raises crisis risk."
+     },
+     "source": "SCMP",
+     "link": "https://www.scmp.com/news/us/diplomacy/article/3379738/chinas-military-build-raises-crisis-risk-us-and-allies-pentagon-warns",
+     "date": "2026-12-29T19:14-05:00",
+     "image": {
+      "src": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/e567b0fe-65aa-48db-a09e-6c98726c0bba_83e80ba2.jpg?itok=neTwmXZw&v=1798589685",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "AI黑客攻击后，中国政府要求企业提升网络安全",
+      "en": "After an AI hacking attack, Chinese government calls on firms to strengthen cybersecurity"
+     },
+     "summary": {
+      "zh": "《财新网》上周六报道了中国首桩金融系统遭遇AI网络攻破的案例，本周二中国公安部发布声明，提出7项提升网络安全的措施。业内人士认为，中国的银行使用国产操作系统和专用网络，遭受AI攻击的风险低于国外同行。",
+      "en": "Caixin reported on Saturday China's first case of a financial system breached by AI, and on Tuesday China's Ministry of Public Security issued a statement with 7 measures to improve cybersecurity. Industry insiders think Chinese banks, which use domestic operating systems and dedicated networks, face lower AI attack risk than foreign peers."
+     },
+     "key": {
+      "zh": "公安部提出7项提升网络安全的措施。",
+      "en": "The Ministry of Public Security set out 7 cybersecurity measures."
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/ai黑客攻击后-中国政府要求企业提升网络安全/a-80316023?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-29T09:59-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "特朗普拒签芯片管制法案：是对北京示好，还是把台湾当筹码？",
+      "en": "Trump refuses to sign chip control bill: a gesture to Beijing, or Taiwan as a bargaining chip?"
+     },
+     "summary": {
+      "zh": "特朗普表态拒绝签署国会通过的芯片出口管制法案，却又不愿否决，并强调美中关系和农民利益优先。报道提问他是否更在意短期贸易成果，以及台湾是否被当作美中谈判的筹码。",
+      "en": "Trump said he refuses to sign the chip export control bill passed by Congress but is unwilling to veto it, stressing that the US-China relationship and farmers' interests come first. The report asks whether he cares more about short-term trade results, and whether Taiwan is being used as a bargaining chip."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "BBC 中文",
+     "link": "https://www.bbc.com/zhongwen/articles/cwm22y797r2lo/trad?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-29T00:47-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "美国空袭哈瓦那后，国航取消赴古巴航班",
+      "en": "Air China cancels Cuba flight after US strikes on Havana"
+     },
+     "summary": {
+      "zh": "国航周二因空域风险取消了下一班飞往哈瓦那的航班，此前一天美国刚对古巴首都发动空袭。国航是唯一定期飞往古巴的中国航空公司，其CA865航班往返两段均被列为取消。",
+      "en": "Air China on Tuesday cancelled its next flight to Havana because of airspace risks, a day after the US struck the Cuban capital. It is the only Chinese airline with regular services to Cuba, and both legs of flight CA865 are listed as cancelled."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "SCMP",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3379728/air-chinas-cuba-flight-will-not-take-after-all-following-us-strikes-havana",
+     "date": "2026-12-29T14:24-05:00",
+     "image": {
+      "src": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/ca25f022-c3f1-49c2-86c7-3143f46d78ee_97ec8f7f.jpg?itok=cNNPxJTE&v=1798572272",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "蒙古国为11岁男孩举行坐床仪式，遭中国批评",
+      "en": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism"
+     },
+     "summary": {
+      "zh": "藏传佛教领袖的选定是一个备受争夺的政治议题，中国与达赖喇嘛分处两端。",
+      "en": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+     "date": "2026-12-29T12:36-05:00",
+     "image": {
+      "src": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3963x2229+0+206/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2f%2F86%2Fc6783e154caca4b45241a57e3833%2Fap26363283977470.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "上海取缔无牌网约车：谁受益，谁承担变革成本？",
+      "en": "Shanghai cracks down on unlicensed ride-hailing: who benefits and who bears the cost?"
+     },
+     "summary": {
+      "zh": "上海公布新修订的出租车规定，重点清退无证网约车，惩治平台违规派单等行为，引发社会两极意见，有人关注被清退司机的生计。",
+      "en": "Shanghai has announced revised taxi rules that focus on removing unlicensed ride-hailing vehicles and punishing platforms for violations such as improper dispatching, prompting polarised opinion, with some concerned about the livelihoods of the drivers removed."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "BBC 中文",
+     "link": "https://www.bbc.com/zhongwen/articles/c623385myrrxo/trad?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-29T09:28-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/0e23/live/a956afd0-ffff-11f1-9dd3-d17218dbfb3b.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "美国国会对华强硬言辞多，通过法案少",
+      "en": "US Congress talked tough on China but passed few bills"
+     },
+     "summary": {
+      "zh": "在共和党控制的两年里，对抗中国是众多委员会的重要主题。但南华早报的分析发现，提出的法案中只有一小部分走完了立法程序。",
+      "en": "Countering China was a major theme across numerous committees during two years of Republican control. But an SCMP analysis found only a small proportion of the bills introduced survived the legislative process."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "SCMP",
+     "link": "https://www.scmp.com/news/us/diplomacy/article/3379735/us-congress-talked-tough-china-passed-few-bills",
+     "date": "2026-12-29T17:31-05:00",
+     "image": {
+      "src": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/0f6206a0-c151-4927-ab27-4b9fbced1335_f794b820.jpg?itok=DnpEEtMi&v=1798583480",
+      "credit": ""
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "五角大楼警告中国军力扩张风险，AI网络攻击与美中芯片管制也受到关注。",
+    "en": "The Pentagon warns of risks from China's build-up, while AI cyberattacks and US-China chip controls draw attention."
+   },
+   "name": {
+    "zh": "中国",
+    "en": "China"
+   }
+  },
+  {
+   "id": "science",
+   "items": [
+    {
+     "title": {
+      "zh": "国际空间站更换故障水泵的太空行走成功完成",
+      "en": "Spacewalk to replace faulty pump on ISS successful"
+     },
+     "summary": {
+      "zh": "宇航员Joshua Kutryk和Anil Menon完成了一次太空行走，这是他们一周内的第三次，目的是修复上周发生故障的国际空间站冷却系统。",
+      "en": "Astronauts Joshua Kutryk and Anil Menon have completed a spacewalk, their third in the last week, to repair a cooling system that failed last week on the International Space Station."
+     },
+     "key": {
+      "zh": "两名宇航员完成冷却系统维修的太空行走。",
+      "en": "Two astronauts completed a spacewalk to fix the cooling system."
+     },
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
+     "date": "2026-12-29T15:40-05:00",
+     "image": {
+      "src": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+100/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3a%2F0e%2F9f737717425bb77a4d51821e429e%2Fiss075e0330117-large.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "迅猛龙化石中隐藏着三个新恐龙物种",
+      "en": "Velociraptor was hiding three new dinosaur species in plain sight"
+     },
+     "summary": {
+      "zh": "一种新的化石物种鉴定方法显示，此前被归为单一物种的迅猛龙化石实际上代表四个不同物种。这表明恐龙的多样性可能被严重低估，其他物种也可能隐藏其中。",
+      "en": "A new method for identifying fossil species has revealed that fossils previously classified as a single species of Velociraptor actually represent four distinct species. The discovery suggests dinosaur diversity may have been seriously underestimated."
+     },
+     "key": {
+      "zh": "迅猛龙化石实际代表四个不同物种。",
+      "en": "Velociraptor fossils represent four distinct species."
+     },
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+     "date": "2026-12-29T10:02-05:00",
+     "image": {
+      "src": "https://www.sciencedaily.com/images/1920/velociraptor-mongoliensis.webp",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "科学家发现耐药性乳腺癌的隐藏弱点",
+      "en": "Scientists discover a hidden weakness in drug-resistant breast cancer"
+     },
+     "summary": {
+      "zh": "科学家在对标准治疗产生耐药的乳腺癌中发现了一个隐藏弱点。在临床前模型中，针对这一弱点可减缓肿瘤生长并延长生存期。",
+      "en": "Scientists have uncovered a hidden weakness in breast cancers that resist standard treatments. Targeting it slowed tumor growth and extended survival in preclinical models."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm",
+     "date": "2026-12-29T04:46-05:00",
+     "image": {
+      "src": "https://www.sciencedaily.com/images/1920/breast-cancer-study-baseline-to-progression.webp",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "新型血液检测可发现与阿尔茨海默病相关的变化",
+      "en": "New blood test can detect changes associated with Alzheimer's disease"
+     },
+     "summary": {
+      "zh": "一种新型血液检测可以发现与阿尔茨海默病相关的大脑变化，越来越多的患者向医生询问这项检测。",
+      "en": "Brain changes associated with Alzheimer's disease can be detected by a new type of blood test, and a growing number of patients are asking their doctors about it."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/28/nx-s1-6019546-e1/new-blood-test-can-detect-changes-associated-with-alzheimers-disease",
+     "date": "2026-12-28T17:04-05:00",
+     "image": {
+      "src": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "常见代糖被指与脑细胞损伤及中风风险上升有关",
+      "en": "Popular sugar substitute linked to brain cell damage and increased stroke risk"
+     },
+     "summary": {
+      "zh": "新的实验室研究表明，常用代糖赤藓糖醇可能通过干扰血管功能、削弱人体分解血栓的能力而增加中风风险。研究人员在人体细胞接触相当于一份无糖饮料的剂量后就观察到了这些变化。",
+      "en": "New laboratory research suggests erythritol, a widely used sugar substitute, may increase stroke risk by disrupting blood vessel function and weakening the body's ability to break down blood clots. Researchers saw these changes in human cells after exposure to an amount equivalent to one sugar-free beverage."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm",
+     "date": "2026-12-29T11:28-05:00",
+     "image": {
+      "src": "https://www.sciencedaily.com/images/1920/skull-fusion-mri-mra-brain-stenosis-stroke-disease.webp",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "研究考察移民执法突击对医疗服务提供者的影响",
+      "en": "Study examines the effect of ICE raids on healthcare providers"
+     },
+     "summary": {
+      "zh": "一项新研究显示，ICE突击行动扰乱了移民社区的医疗服务，也波及他们的医生，医生在觉得无法保障患者安全和健康时会感到痛苦。",
+      "en": "A new study shows ICE raids on immigrant communities have disrupted healthcare, with a secondary impact on their doctors, who feel distressed when they think they can't keep patients safe and healthy."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/29/nx-s1-6084166/study-examines-the-effect-of-ice-raids-on-health-care-providers",
+     "date": "2026-12-29T04:44-05:00",
+     "image": {
+      "src": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "风暴袭击美国沿海，引发洪水和停电",
+      "en": "Flooding and power outages as storms hit US coasts"
+     },
+     "summary": {
+      "zh": "强风暴袭击美国沿海地区，刮倒树木和电线，带来倾盆大雨并扰乱出行。",
+      "en": "Powerful storms pelted the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-29T13:15-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a5a8/live/428d2ac0-03ad-11f2-83aa-1be806eb3ef7.jpg",
+      "credit": ""
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "空间站维修、新物种识别和疾病研究是今天的科学主线。",
+    "en": "Space station repairs, new species identification and disease research lead today's science news."
+   },
+   "name": {
+    "zh": "科学与健康",
+    "en": "Science & Health"
+   }
+  }
+ ]
+}
