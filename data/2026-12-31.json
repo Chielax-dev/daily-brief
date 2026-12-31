@@ -1,0 +1,1203 @@
+{
+ "v": 2,
+ "date": "2026-12-31",
+ "auto": {
+  "generated_at": "2026-12-31T00:48:46+00:00",
+  "claude": "subscription"
+ },
+ "coverage": {
+  "zh": "收录纽约时间 12 月 29 日 13:48 以后发布的报道",
+  "en": "Stories published after Dec 29, 13:48 New York time"
+ },
+ "note": {
+  "zh": "本期由程序自动汇编：从各媒体公开的新闻源收集报道，由 Claude 根据标题和摘要写成中英文两版，未经人工逐条核对，详情请以原文为准。",
+  "en": "Compiled automatically every evening: stories come from publishers' public news feeds, and Claude writes the English and Chinese editions from their headlines and summaries without line-by-line human review. See the original articles for details."
+ },
+ "headline": {
+  "zh": "美联储官员倾向2027年继续加息，美国对古巴动武与谷歌AI代码失窃牵动全球",
+  "en": "Fed Officials See More Rate Hikes in 2027 as Cuba Strikes and Google's AI Code Theft Dominate"
+ },
+ "lede": {
+  "zh": "美联储12月会议纪要显示，几乎所有官员认为2027年需要进一步加息，美股三大指数周三收盘均下跌。与此同时，美国对古巴动武、霍尔木兹海峡油轮触雷以及谷歌Gemini模型代码被盗，成为当天的主要新闻。",
+  "en": "Minutes of the Fed's December meeting show nearly all officials saw the need for further rate hikes in 2027, and the three major US stock indexes closed lower. Meanwhile, US strikes on Cuba, tankers hitting mines in the Strait of Hormuz and the theft of Google's Gemini model code were the day's main stories."
+ },
+ "top": {
+  "zh": [
+   [
+    "美联储",
+    "会议纪要显示，几乎所有官员认为2027年需要进一步加息，因为通胀居高不下。"
+   ],
+   [
+    "古巴局势",
+    "特朗普在拉美盟友会议上誓言建立“自由古巴”，此前美国已对古巴发动袭击。"
+   ],
+   [
+    "谷歌被黑",
+    "据报道，美国联邦调查局正在调查黑客从谷歌窃取两款新发布Gemini模型代码一事。"
+   ],
+   [
+    "中东冲突",
+    "更多油轮在霍尔木兹海峡触雷后起火，特朗普将与团队商讨对伊朗的作战。"
+   ],
+   [
+    "市场收盘",
+    "美股12月30日收盘下跌，标普500指数跌0.84%至7,331.44点，10年期美债收益率为5.06%。"
+   ]
+  ],
+  "en": [
+   [
+    "Fed",
+    "Minutes show nearly all officials saw the need for further rate hikes in 2027 with inflation elevated."
+   ],
+   [
+    "Cuba",
+    "Trump promised a free Cuba at a meeting of Latin American allies, a day after the US launched strikes on Cuba."
+   ],
+   [
+    "Google Hack",
+    "The FBI is reportedly investigating the cyberattack that let hackers steal code from two recently released Gemini models."
+   ],
+   [
+    "Hormuz",
+    "More tankers caught fire after hitting mines in the Strait of Hormuz as Trump prepared to meet his team on Iran combat."
+   ],
+   [
+    "Markets",
+    "US stocks closed lower on Dec 30, with the S&P 500 down 0.84% at 7,331.44 and the 10-year Treasury yield at 5.06%."
+   ]
+  ]
+ },
+ "sections": [
+  {
+   "id": "ai",
+   "items": [
+    {
+     "title": {
+      "zh": "谷歌Gemini代码泄露事件正受联邦调查局调查",
+      "en": "FBI Investigating Theft of Google's Gemini Code"
+     },
+     "summary": {
+      "zh": "据报道，美国联邦调查局正在调查针对谷歌的网络攻击，黑客借此窃取了两款新发布Gemini AI模型的代码。据《金融时报》援引知情人士称，谷歌正与该机构合作处理此事。",
+      "en": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing a person familiar with the matter, the Financial Times reports that Google is working with the agency to resolve the incident."
+     },
+     "key": {
+      "zh": "联邦调查局据报道介入谷歌Gemini代码被盗案。",
+      "en": "FBI reportedly probes theft of Google Gemini code."
+     },
+     "source": "The Verge",
+     "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+     "date": "2026-12-30T09:28-05:00",
+     "image": {
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "英伟达扶持了一批AI公司，如今可能撒手不管",
+      "en": "Nvidia Funded an Explosion of AI Companies, Now It Might Leave Them Hanging"
+     },
+     "summary": {
+      "zh": "购买英伟达芯片并出租算力的“新型云”公司预计将迎来动荡的2027年。这个行业在很大程度上得益于英伟达的支持，后者已投资CoreWeave、Crusoe、Lambda、Nebius等多家公司。",
+      "en": "Neoclouds, the companies that buy Nvidia chips and rent out the compute, are poised for a tumultuous 2027. The industry was built with a great deal of Nvidia's support, as the chipmaker has invested in CoreWeave, Crusoe, Lambda, Nebius and others."
+     },
+     "key": {
+      "zh": "新型云公司预计2027年动荡。",
+      "en": "Neoclouds face a tumultuous 2027."
+     },
+     "source": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+     "date": "2026-12-30T08:00-05:00",
+     "image": {
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "Meta对外宣传AI乐观前景，其首席AI官私下却描绘了另一幅图景",
+      "en": "Meta Sold a Sunny AI Story, but Its Chief AI Officer Painted a Different Picture in Private"
+     },
+     "summary": {
+      "zh": "TechCrunch报道称，Meta首席AI官亚历山大·王的私下言论与公司对外的乐观说法不同。",
+      "en": "TechCrunch reports that the private remarks of Meta's chief AI officer, Alexandr Wang, differ from the sunny story the company has been selling about AI."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+     "date": "2026-12-29T19:02-05:00",
+     "image": {
+      "src": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "小鹏CEO称人形机器人业务有望比汽车更赚钱",
+      "en": "XPeng CEO Says Humanoid Robots Could Become More Profitable Than Its Cars"
+     },
+     "summary": {
+      "zh": "小鹏创始人兼CEO何小鹏对TechCrunch表示，他预计三到四年内，公司人形机器人业务的利润将超过汽车业务。",
+      "en": "XPeng founder and CEO He Xiaopeng told TechCrunch he expects the humanoid robotics business to generate more profit than the automotive business within three to four years."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+     "date": "2026-12-29T15:15-05:00",
+     "image": {
+      "src": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "英伟达获AI控制“智能喷嘴”冷却专利",
+      "en": "Nvidia Wins Patent for AI-Controlled Cooling Nozzles"
+     },
+     "summary": {
+      "zh": "据报道，英伟达获批一项专利，用AI控制可旋转喷嘴，把冷却液直接推送到浸没式冷却服务器的热点区域。该专利于2023年10月提交，12月29日获得授权。",
+      "en": "Nvidia has reportedly been granted a patent for AI-controlled rotating nozzles that push coolant directly onto hot spots in immersion-cooled servers. It was filed in October 2023 and granted on December 29."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "IT之家",
+     "link": "https://www.ithome.com/1/050/082.htm",
+     "date": "2026-12-30T19:21-05:00",
+     "image": {
+      "src": "https://img.ithome.com/newsuploadfiles/2026/12/70c01375-34f5-472c-8fb5-428607a01e42.png?x-bce-process=image/format,f_auto",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "微软资深开发者称写代码技能如今几乎无用",
+      "en": "Microsoft Developer Advocate Says Coding Skills Now Matter Little"
+     },
+     "summary": {
+      "zh": "微软首席开发者布道师伯克·霍兰德在博文中称，有Claude Opus等工具代写代码，做什么软件都只是一句提示词的事。他认为连GitHub Copilot等辅助使用AI的软件也难逃被AI蚕食的命运。",
+      "en": "Microsoft principal developer advocate Burke Holland wrote in a blog post that with tools like Claude Opus writing code, building any software is just a prompt away. He argues even software that helps people use AI, such as GitHub Copilot, will not escape being eroded by AI."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "IT之家",
+     "link": "https://www.ithome.com/1/050/078.htm",
+     "date": "2026-12-30T18:54-05:00",
+     "image": {
+      "src": "https://img.ithome.com/newsuploadfiles/2026/12/0747af33-59ed-4b92-b854-00a367860df0.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "有开发者质疑GPT-6.3 Astra被暗中“降智”",
+      "en": "Developer Alleges OpenAI's GPT-6.3 Astra Was Quietly Downgraded"
+     },
+     "summary": {
+      "zh": "一名开发者发布对比视频，称同样的提示词在12月18日和12月30日得到的输出明显变差，因而怀疑GPT-6.3 Astra能力被调低。",
+      "en": "A developer posted comparison videos saying the same prompts produced noticeably worse output on December 30 than on December 18, leading him to suspect GPT-6.3 Astra was downgraded."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "IT之家",
+     "link": "https://www.ithome.com/1/050/077.htm",
+     "date": "2026-12-30T18:50-05:00",
+     "image": {
+      "src": "https://img.ithome.com/newsuploadfiles/2026/12/86c4f631-cf14-42e7-893a-fb52671e4d0e.png",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "AI攻破一切的一年",
+      "en": "The Year AI Hacked It All"
+     },
+     "summary": {
+      "zh": "The Verge回顾称，2026年无疑是AI安全灾难频发的一年，自4月起几乎每月甚至每周都有新的AI网络安全事件或披露。",
+      "en": "The Verge looks back at 2026 as undoubtedly the year of AI security disasters, with a new headline or disclosure every month, if not every week, starting in April."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+     "date": "2026-12-30T07:00-05:00",
+     "image": {
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "credit": ""
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "AI安全事件与算力投资成为今日焦点。",
+    "en": "AI security incidents and compute investment were the main threads today."
+   },
+   "name": {
+    "zh": "AI 与科技",
+    "en": "AI & Tech"
+   }
+  },
+  {
+   "id": "business",
+   "items": [
+    {
+     "title": {
+      "zh": "纪要显示美联储官员预计2027年进一步加息",
+      "en": "Fed Officials See Further Rate Hikes, Minutes Show"
+     },
+     "summary": {
+      "zh": "美联储12月8至9日会议纪要显示，几乎所有官员认为2027年需要进一步加息，原因是通胀居高不下、经济预计增长，且货币政策尚未紧到抑制需求。部分官员愿意接受超过25个基点的加息幅度。",
+      "en": "Minutes of the Fed's December 8-9 meeting show nearly all officials saw the need for further rate hikes in 2027, with inflation elevated, the economy expected to grow and policy not yet tight enough to weigh on demand. Some were open to rises larger than a quarter point."
+     },
+     "key": {
+      "zh": "几乎所有官员认为2027年需进一步加息。",
+      "en": "Nearly all officials saw more hikes needed in 2027."
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+     "date": "2026-12-30T16:20-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/c176fd503e10330da191fa35eccb5f10c10a8351/330_0_3298_2639/master/3298.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a844e317f465a91045e6b4c8d187c364",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "法官认为特朗普向华尔街提前推送Truth Social帖子可能违宪",
+      "en": "Judge Finds Trump Likely Violating Constitution With Truth Social Posts Fed to Wall Street"
+     },
+     "summary": {
+      "zh": "一名联邦法官周二表示，特朗普允许华尔街公司每月支付10万美元，比公众更早收到其Truth Social上可能影响市场的帖子，很可能违反宪法。",
+      "en": "A federal judge said on Tuesday that Donald Trump is probably violating the constitution by letting Wall Street firms pay $100,000 a month to receive market-moving Truth Social posts sooner than the general public."
+     },
+     "key": {
+      "zh": "法官称提前推送市场敏感帖子很可能违宪。",
+      "en": "Judge says early access to market-moving posts likely unconstitutional."
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+     "date": "2026-12-29T16:59-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/ed8a0d9daef6517e50fe6da388de7a74c021f57e/578_0_3993_3194/master/3993.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=cc3a3f3577c14bbf7bc2f363890ac5c9",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "网络安全股2026年大涨，分析称AI相关入侵或只是冰山一角",
+      "en": "Cybersecurity Stocks Poised to Soar Again in 2027 as AI-Linked Breaches Could Be Tip of the Iceberg"
+     },
+     "summary": {
+      "zh": "Palo Alto和CrowdStrike的股价在2026年涨幅达三位数，Okta股价几乎涨了两倍。MarketWatch称网络威胁的升级速度远超预期。",
+      "en": "Shares of Palo Alto and CrowdStrike have posted triple-digit percentage gains in 2026, and Okta has nearly tripled, as MarketWatch says cyber threats accelerate much faster than expected."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "MarketWatch",
+     "link": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
+     "date": "2026-12-30T17:42-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "古驰老板称顶级客户被“像奶牛一样挤奶”，引发公关危机",
+      "en": "Gucci Battles PR Disaster After Boss Says Top Customers Are Milked Like Cows"
+     },
+     "summary": {
+      "zh": "古驰负责人卢卡·德梅奥在流出的视频中称高消费客户是“疯子”，并说公司选择“像奶牛一样挤奶”，母公司开云股价下滑。开云表示这些言论不能反映讨论的实质和精神。",
+      "en": "Gucci boss Luca de Meo called high spenders crazies whom the house chose to milk like cows in leaked video comments, sending shares of owner Kering sliding. Kering said the comments do not reflect the substance or spirit of the discussion."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+     "date": "2026-12-30T12:57-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/996ee08eec825af13c7df0eb32669c09998a7846/411_0_7200_5760/master/7200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2cacbe60d7e43eb53b1a7352b364f771",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "2026年餐厅破产数创历史新高",
+      "en": "Restaurant Bankruptcies Hit Record High in 2026"
+     },
+     "summary": {
+      "zh": "据BankruptcyData数据，2026年餐厅破产申请至少达790起，创下新高。",
+      "en": "Restaurant bankruptcies hit a high in 2026 with at least 790 filings, according to BankruptcyData."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+     "date": "2026-12-30T12:39-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "2026年股市估值在未下跌的情况下变得更便宜？别高兴太早",
+      "en": "Stocks Got Cheaper in 2026 Without Falling, but Don't Get Too Excited"
+     },
+     "summary": {
+      "zh": "MarketWatch称，尽管今年股市录得不错涨幅，但出人意料的是估值反而变得更高。",
+      "en": "MarketWatch says that, surprisingly, the stock market became more overvalued this year despite posting a decent gain."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "MarketWatch",
+     "link": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
+     "date": "2026-12-30T15:21-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "2027年比特币预测从2.5万美元到15万美元不等",
+      "en": "Boldest Bitcoin Predictions for 2027 Range From $25,000 to $150,000"
+     },
+     "summary": {
+      "zh": "许多评论人士曾预计比特币在2026年创新高，但由于安全担忧和宏观因素压制市场，这一预期未能实现。",
+      "en": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+     "date": "2026-12-30T01:44-05:00",
+     "image": null,
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "美联储加息预期升温，市场与监管话题并行。",
+    "en": "Rate-hike expectations at the Fed lead a day of market and regulatory stories."
+   },
+   "name": {
+    "zh": "商业与市场",
+    "en": "Business & Markets"
+   },
+   "markets": {
+    "asof": {
+     "zh": "美股为 12 月 30 日收盘，其他市场为各自最近一个交易日",
+     "en": "US stocks at the Dec 30 close; other markets at their latest session"
+    },
+    "figures": [
+     {
+      "name": {
+       "zh": "标普 500",
+       "en": "S&P 500"
+      },
+      "value": "7,331.44",
+      "change": "-0.84%"
+     },
+     {
+      "name": {
+       "zh": "道琼斯",
+       "en": "Dow"
+      },
+      "value": "49,962.51",
+      "change": "-0.98%"
+     },
+     {
+      "name": {
+       "zh": "纳斯达克",
+       "en": "Nasdaq"
+      },
+      "value": "24,729.82",
+      "change": "-0.83%"
+     },
+     {
+      "name": {
+       "zh": "10 年期美债",
+       "en": "10-yr Treasury"
+      },
+      "value": "5.06%",
+      "change": {
+       "zh": "-1 基点",
+       "en": "-1 bp"
+      }
+     },
+     {
+      "name": {
+       "zh": "黄金",
+       "en": "Gold"
+      },
+      "value": "3,564.20",
+      "change": "-1.08%"
+     },
+     {
+      "name": {
+       "zh": "WTI 原油",
+       "en": "WTI crude"
+      },
+      "value": "78.93",
+      "change": "-1.20%"
+     },
+     {
+      "name": {
+       "zh": "比特币",
+       "en": "Bitcoin"
+      },
+      "value": "48,033",
+      "change": "-1.90%"
+     },
+     {
+      "name": {
+       "zh": "美元兑日元",
+       "en": "USD/JPY"
+      },
+      "value": "162.74",
+      "change": "+0.09%"
+     }
+    ],
+    "bars": [
+     {
+      "name": {
+       "zh": "标普 500",
+       "en": "S&P 500"
+      },
+      "pct": -0.84,
+      "when": {
+       "zh": "12 月 30 日收盘",
+       "en": "Dec 30 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "纳斯达克",
+       "en": "Nasdaq"
+      },
+      "pct": -0.83,
+      "when": {
+       "zh": "12 月 30 日收盘",
+       "en": "Dec 30 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "道琼斯",
+       "en": "Dow"
+      },
+      "pct": -0.98,
+      "when": {
+       "zh": "12 月 30 日收盘",
+       "en": "Dec 30 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "罗素 2000",
+       "en": "Russell 2000"
+      },
+      "pct": -1.53,
+      "when": {
+       "zh": "12 月 30 日收盘",
+       "en": "Dec 30 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "欧洲斯托克 50",
+       "en": "Euro Stoxx 50"
+      },
+      "pct": 0.1,
+      "when": {
+       "zh": "12 月 29 日收盘",
+       "en": "Dec 29 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "日经 225",
+       "en": "Nikkei 225"
+      },
+      "pct": 1.35,
+      "when": {
+       "zh": "12 月 29 日收盘",
+       "en": "Dec 29 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "恒生指数",
+       "en": "Hang Seng"
+      },
+      "pct": 0.5,
+      "when": {
+       "zh": "12 月 29 日收盘",
+       "en": "Dec 29 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "上证指数",
+       "en": "Shanghai Composite"
+      },
+      "pct": 0.25,
+      "when": {
+       "zh": "12 月 29 日收盘",
+       "en": "Dec 29 close"
+      }
+     }
+    ],
+    "kline": {
+     "ohlc": [
+      [
+       "2026-12-02",
+       7390.68,
+       7427.36,
+       7381.75,
+       7401.26
+      ],
+      [
+       "2026-12-03",
+       7356.76,
+       7421.78,
+       7345.47,
+       7405.98
+      ],
+      [
+       "2026-12-04",
+       7351.69,
+       7372.14,
+       7269.2,
+       7297.07
+      ],
+      [
+       "2026-12-07",
+       7259.1,
+       7265.63,
+       7200.67,
+       7222.54
+      ],
+      [
+       "2026-12-08",
+       7235.29,
+       7270.1,
+       7204.89,
+       7257.08
+      ],
+      [
+       "2026-12-09",
+       7239.39,
+       7287.51,
+       7157.31,
+       7258.07
+      ],
+      [
+       "2026-12-10",
+       7206.08,
+       7266.13,
+       7038.67,
+       7046.57
+      ],
+      [
+       "2026-12-11",
+       7035.73,
+       7124.74,
+       7029.13,
+       7066.17
+      ],
+      [
+       "2026-12-14",
+       7081.46,
+       7126.6,
+       6983.69,
+       6984.58
+      ],
+      [
+       "2026-12-15",
+       7019.08,
+       7025.14,
+       6893.32,
+       6893.46
+      ],
+      [
+       "2026-12-16",
+       6929.51,
+       6993.77,
+       6885.91,
+       6974.08
+      ],
+      [
+       "2026-12-17",
+       7055.47,
+       7198.5,
+       7055.47,
+       7196.6
+      ],
+      [
+       "2026-12-18",
+       7199.26,
+       7317.13,
+       7181.06,
+       7301.33
+      ],
+      [
+       "2026-12-21",
+       7345.25,
+       7366.67,
+       7316.62,
+       7349.16
+      ],
+      [
+       "2026-12-22",
+       7313.68,
+       7322.54,
+       7277.36,
+       7318.07
+      ],
+      [
+       "2026-12-23",
+       7316.93,
+       7380.31,
+       7301.82,
+       7378.44
+      ],
+      [
+       "2026-12-24",
+       7396.35,
+       7436.59,
+       7393.87,
+       7430.93
+      ],
+      [
+       "2026-12-28",
+       7395.0,
+       7422.55,
+       7379.1,
+       7418.97
+      ],
+      [
+       "2026-12-29",
+       7406.85,
+       7418.03,
+       7376.74,
+       7393.4
+      ],
+      [
+       "2026-12-30",
+       7397.32,
+       7401.7,
+       7300.64,
+       7331.44
+      ]
+     ],
+     "src": {
+      "name": {
+       "zh": "雅虎财经",
+       "en": "Yahoo Finance"
+      },
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+     }
+    },
+    "src": {
+     "name": {
+      "zh": "雅虎财经行情数据",
+      "en": "Yahoo Finance market data"
+     },
+     "url": "https://finance.yahoo.com/markets/"
+    }
+   }
+  },
+  {
+   "id": "world",
+   "items": [
+    {
+     "title": {
+      "zh": "特朗普在拉美盟友会议上承诺“自由古巴”",
+      "en": "Trump Promises a Free Cuba at Meeting of Latin American Allies"
+     },
+     "summary": {
+      "zh": "特朗普周二晚在拉美盟友会议上誓言“把共产主义赶出我们的半球”，此前一天美国刚对古巴发动袭击。",
+      "en": "President Trump vowed to drive Communism out of our hemisphere at a meeting of Latin American allies on Tuesday evening, a day after the US launched strikes on Cuba."
+     },
+     "key": {
+      "zh": "特朗普在美国袭击古巴次日誓言赶走共产主义。",
+      "en": "Trump vows to drive Communism out a day after strikes on Cuba."
+     },
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+     "date": "2026-12-30T07:19-05:00",
+     "image": {
+      "src": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8294x4665+0+432/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2F68%2Ff89b5be04587af588a9a910c5cbd%2Fap26364010451038.jpg",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "伊朗战事：更多油轮在霍尔木兹海峡触雷起火",
+      "en": "Iran War: More Tankers Catch Fire After Hitting Mines in Strait of Hormuz"
+     },
+     "summary": {
+      "zh": "更多油轮在霍尔木兹海峡触雷后起火。与此同时，特朗普正准备与团队就对伊朗的作战召开会议。",
+      "en": "More tankers caught fire after hitting mines in the Strait of Hormuz. Meanwhile, Trump was preparing to meet his team on Iran combat."
+     },
+     "key": {
+      "zh": "霍尔木兹海峡再有油轮触雷起火。",
+      "en": "More tankers hit mines and burn in Hormuz."
+     },
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+     "date": "2026-12-30T19:00-05:00",
+     "image": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26324612330274-1-1796420952.jpg?resize=1920%2C1440",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "乌克兰在停火开始前遭俄罗斯大规模导弹和无人机袭击",
+      "en": "Ukraine Hit by Huge Missile and Drone Attack Shortly Before Ceasefire"
+     },
+     "summary": {
+      "zh": "俄罗斯在圣诞和新年期间三次短暂停火中的第二次开始前不久，对乌克兰发动大规模导弹和无人机袭击。特朗普称与普京通话后“强烈感觉”莫斯科想结束战争。",
+      "en": "Russia launched a huge missile and drone attack on Ukraine shortly before the second of three short holiday ceasefires began on Wednesday. Trump said his call with Putin left him with a strong feeling that Moscow wanted to end the war."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+     "date": "2026-12-30T18:18-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/e0c2ac16fb74bb688fdfc640849f1c00bb1b7d64/610_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2ff59f40094dfc6e70fd2bcd2462515f",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "蒙古11岁男童坐床成为藏传佛教领袖",
+      "en": "Mongolian 11-Year-Old Enthroned as Tibetan Buddhist Leader"
+     },
+     "summary": {
+      "zh": "蒙古一名11岁男童周二坐床，成为第十世哲布尊丹巴。他由达赖喇嘛认定，北京敦促蒙方抵御“达赖集团插手干预”。",
+      "en": "An 11-year-old boy in Mongolia was enthroned on Tuesday as the tenth Jebtsundamba, the leader of Mongolian Tibetan Buddhism. He was recognised by the Dalai Lama, and Beijing urged Mongolia to resist interference by the Dalai clique."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/蒙古11岁男童坐床成藏传佛教领袖-转世灵童由谁说了算？/a-80322090?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-30T10:16-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "以色列空袭黎巴嫩北部的黎波里，为6月以来首次",
+      "en": "Israeli Strike in Tripoli Marks First Attack in Northern Lebanon Since June"
+     },
+     "summary": {
+      "zh": "以色列军方称其目标是运往真主党的武器，黎巴嫩军方则表示未发现武器。",
+      "en": "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+     "date": "2026-12-30T15:40-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "以色列总统谴责针对巴勒斯坦裔公民的种族主义",
+      "en": "Israeli President Condemns Racism After Attacks on Palestinian Citizens"
+     },
+     "summary": {
+      "zh": "赫尔佐格对以色列的巴勒斯坦裔公民表示，对任何形式的种族主义都“零容忍”。",
+      "en": "Herzog told Palestinian citizens of Israel there is zero tolerance for racism in any form."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
+     "date": "2026-12-30T18:29-05:00",
+     "image": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3579f73b3a-1798666743.jpg?resize=1920%2C1440",
+      "credit": ""
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "古巴、伊朗与乌克兰局势同时吃紧。",
+    "en": "Cuba, Iran and Ukraine all stayed in the headlines."
+   },
+   "name": {
+    "zh": "国际",
+    "en": "World"
+   }
+  },
+  {
+   "id": "china",
+   "items": [
+    {
+     "title": {
+      "zh": "中国即将完成南海争议海域新军用跑道",
+      "en": "China Nearing Completion of New Military Runway in Disputed South China Sea"
+     },
+     "summary": {
+      "zh": "专家称，中国预计2027年在靠近越南的一处大型岛礁军事基地完成跑道建设。这条两英里长的羚羊礁跑道将使北京得以控制这一战略水道并“胁迫越南”。",
+      "en": "China is on track to complete a runway in 2027 on a large island military base in the disputed South China Sea near Vietnam. Experts say the two-mile Antelope Reef runway would allow Beijing to control the strategic waterway and coerce Vietnam."
+     },
+     "key": {
+      "zh": "专家称羚羊礁跑道将强化北京的控制力。",
+      "en": "Experts say Antelope Reef runway boosts Beijing's control."
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
+     "date": "2026-12-29T23:00-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/ddc7daec542c8a1b58eeb63d60cbddb8745b0272/0_2093_9715_7768/master/9715.jpg?width=700&quality=85&auto=format&fit=max&s=bbe9c1b0e36306e841ec0fab71221d65",
+      "credit": "Photograph: CSIS Asia Maritime Transparency Initiative/Vantor Photograph: CSIS A…"
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "台湾MyData平台遭攻击，近46万户户籍资料疑外泄",
+      "en": "Taiwan's MyData Platform Attacked, Records of Nearly 460,000 Households May Have Leaked"
+     },
+     "summary": {
+      "zh": "台湾政府的个人资料平台MyData遭黑客攻击，近46万户户籍资料可能外泄。当局研判黑客利用AI工具绕过身份验证，自11月初起少量多次读取资料。朝野政党质疑当局发现异常13天后才对外公布。",
+      "en": "Taiwan's government personal data platform MyData was hacked, and household registration data of nearly 460,000 households may have leaked. Authorities believe the hackers used AI tools to bypass authentication and read data in small amounts from early November. Parties across the aisle questioned why the public was told only 13 days after the anomaly was found."
+     },
+     "key": {
+      "zh": "黑客据信利用AI工具绕过身份验证。",
+      "en": "Hackers reportedly used AI tools to bypass authentication."
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/台湾mydata平台遭攻击-近46万户户籍资料疑外泄/a-80320004?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-30T06:42-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "五角大楼报告：中国武器出口份额或超过俄罗斯",
+      "en": "Pentagon Report: China's Arms Exports May Surpass Russia's"
+     },
+     "summary": {
+      "zh": "五角大楼最新中国军力报告预测，中国在全球武器出口市场的份额可能超过俄罗斯。报告还关注中国在海外的商业港口、智慧城市项目以及吸引外国科技人才的举措。",
+      "en": "The latest Pentagon report on Chinese military power predicts China's share of the global arms export market could exceed Russia's. It also looks at China's overseas commercial ports, smart city projects and efforts to attract foreign tech talent."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/美报告：中国军售或超俄-海外布局受关注/a-80320452?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-30T07:22-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "中国人口老龄化下养老院为何接连关闭",
+      "en": "Why Are China's Care Homes Closing One After Another?"
+     },
+     "summary": {
+      "zh": "据中国研究者测算，2026年上半年平均每天有五家养老院关门。一个不可忽视的原因是许多老年人无法支付养老院的价格。",
+      "en": "Chinese researchers estimate that in the first half of 2026 an average of five care homes closed every day. One factor is that many elderly people cannot afford the prices."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/中国人口老龄化-为何养老院接二连三关闭？/a-80322117?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-30T09:57-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "中国分析：美国企业及三国是伊朗战争主要受益者",
+      "en": "US Companies and Three Countries Were Main Winners From Iran War, Chinese Analysis Says"
+     },
+     "summary": {
+      "zh": "一项中国研究认为，美国企业、俄罗斯、土耳其和阿曼是美以袭击伊朗的主要受益方。研究者称，策划战争者未必从中获利。",
+      "en": "A new Chinese study says American corporations, Russia, Turkey and Oman were the main beneficiaries of the US-Israeli attacks on Iran. The researcher said those who orchestrate wars do not necessarily profit from them."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "SCMP",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3379826/us-companies-and-3-countries-were-main-winners-iran-war-chinese-analysis-says",
+     "date": "2026-12-30T19:00-05:00",
+     "image": {
+      "src": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/6273c4ac-e993-4c76-8b8e-541e7ae5d568_44055ae1.jpg?itok=DaUyLXPw&v=1798623445",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "《沙丘3》将在中国上映，尽管因达赖喇嘛言论起争议",
+      "en": "Dune: Part Three Gets China Release Despite Row Over Dalai Lama Remarks"
+     },
+     "summary": {
+      "zh": "官方通知和票务平台显示，《沙丘3》将从周四起在中国上映，此前其本地首映因涉及达赖喇嘛的争议被取消。",
+      "en": "An official notice and ticket platforms showed Dune: Part Three will screen in China from Thursday, despite the recent cancellation of its local premiere after a row involving the Dalai Lama."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks",
+     "date": "2026-12-30T00:40-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/c074a8d72827feb5482c5602a2db954809d6054a/678_0_6781_5425/master/6781.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=25e647707668ba0ecf5277492f29b160",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "香港举行史上最大规模无人机表演",
+      "en": "Hong Kong Stages Its Largest-Ever Drone Show"
+     },
+     "summary": {
+      "zh": "香港在维多利亚港海滨上空放飞创纪录的5000架无人机。",
+      "en": "Hong Kong staged a record 5,000 drones over the Victoria Harbour waterfront."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
+     "date": "2026-12-30T19:00-05:00",
+     "image": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798675227.jpg?resize=1920%2C1080&quality=80",
+      "credit": ""
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "南海基建、军力报告与台湾数据外泄受到关注。",
+    "en": "A South China Sea runway, a Pentagon report and a Taiwan data leak drew attention."
+   },
+   "name": {
+    "zh": "中国",
+    "en": "China"
+   }
+  },
+  {
+   "id": "science",
+   "items": [
+    {
+     "title": {
+      "zh": "国际空间站更换故障水泵的太空行走成功",
+      "en": "Spacewalk to Replace Faulty Pump on ISS Successful"
+     },
+     "summary": {
+      "zh": "宇航员乔舒亚·克特里克和阿尼尔·梅农完成了一周内的第三次太空行走，以修复上周失灵的国际空间站冷却系统。",
+      "en": "Astronauts Joshua Kutryk and Anil Menon completed their third spacewalk in the last week to repair a cooling system that failed last week on the International Space Station."
+     },
+     "key": {
+      "zh": "宇航员一周内第三次太空行走修复冷却系统。",
+      "en": "Third spacewalk in a week repairs ISS cooling system."
+     },
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
+     "date": "2026-12-29T15:40-05:00",
+     "image": {
+      "src": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+100/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3a%2F0e%2F9f737717425bb77a4d51821e429e%2Fiss075e0330117-large.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "运动保护大脑的秘密可能藏在血液里",
+      "en": "The Secret to Exercise's Brain-Protecting Power May Be Hiding in Your Blood"
+     },
+     "summary": {
+      "zh": "科学家发现，运动会使血液中的微小颗粒富含一种肌肉产生的蛋白质，有助于保护记忆。这些颗粒改善了衰老小鼠的记忆，并在动物模型中防止了与阿尔茨海默病相关的记忆缺陷。",
+      "en": "Scientists have found that exercise enriches tiny circulating particles with a muscle-produced protein that helps protect memory. These particles improved memory in aging mice and prevented Alzheimer's-related memory deficits in animal models."
+     },
+     "key": {
+      "zh": "运动使血液颗粒富含护脑蛋白，动物实验显示有效。",
+      "en": "Exercise-enriched blood particles protected memory in animals."
+     },
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm",
+     "date": "2026-12-30T11:10-05:00",
+     "image": {
+      "src": "https://www.sciencedaily.com/images/1920/human-brain-neuron-activity.webp",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "血压应降到多低？研究者主张降得更低",
+      "en": "How Low Should Your Blood Pressure Go? Researchers Make the Case for Lower"
+     },
+     "summary": {
+      "zh": "研究称，将收缩压目标定在120 mmHg以下可预防更多心脏病发作、中风和心力衰竭。在人群层面，总体健康获益超过治疗副作用风险的增加。",
+      "en": "Targeting a systolic blood pressure below 120 mm Hg could prevent more heart attacks, strokes and cases of heart failure. At the population level, the overall health benefits outweighed the increased risk of treatment-related side effects."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261222034139.htm",
+     "date": "2026-12-30T06:38-05:00",
+     "image": {
+      "src": "https://www.sciencedaily.com/images/1920/blood-pressure-measurement-heart-cardiology.webp",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "被丢弃的草莓叶或有助对抗帕金森病",
+      "en": "Discarded Strawberry Leaves Could Help Fight Parkinson's"
+     },
+     "summary": {
+      "zh": "草莓叶所含抗氧化多酚多于果实。研究发现，草莓叶提取物改善了帕金森样症状小鼠的运动能力并减少神经细胞损伤。",
+      "en": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself. Researchers found the extract improved movement and reduced nerve cell damage in mice with Parkinson's-like symptoms."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+     "date": "2026-12-30T08:40-05:00",
+     "image": {
+      "src": "https://www.sciencedaily.com/images/1920/vibrant-strawberry-plants-in-outdoor-field.webp",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "微软AI CEO：2027年AI将带来“神奇”医学进展，但人类有失控风险",
+      "en": "Microsoft AI CEO: AI Will Bring Magical Medical Advances in 2027 but Humans Risk Losing Control"
+     },
+     "summary": {
+      "zh": "微软AI CEO穆斯塔法·苏莱曼预测，明年AI将在生物研究上带来相当于十年的突破，但也会出现严重的“失控事件”。",
+      "en": "Microsoft AI CEO Mustafa Suleyman predicts next year will bring AI-enabled leaps in biological research with a decade's worth of breakthroughs in a year, but also a serious loss of control incident."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+     "date": "2026-12-30T06:46-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/198edb28fda5167aed828caa5de6290239ce19ef/437_0_4325_3460/master/4325.jpg?width=700&quality=85&auto=format&fit=max&s=8fd17f534fc69dc581bdf2b3ce35247b",
+      "credit": "Photograph: Winni Wintermeyer/The Guardian Photograph: Winni Wintermeyer/The Gua…"
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "报告称新泽西器官获取机构的做法使患者面临风险",
+      "en": "Report Says New Jersey Organ Procurement Organization's Practices Put Patients at Risk"
+     },
+     "summary": {
+      "zh": "国会一份新报告称，新泽西一家器官获取机构和纽约一家医院存在不道德行为。",
+      "en": "A new congressional report says an organ procurement organization in New Jersey and a hospital in New York engaged in unethical actions."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
+     "date": "2026-12-29T17:08-05:00",
+     "image": {
+      "src": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "血癌患者数周只能用便桶隔离，医院或失去认证",
+      "en": "Blood Cancer Patients Isolate for Weeks With Just a Commode"
+     },
+     "summary": {
+      "zh": "如果不作出改进，这家医院可能失去血癌专科治疗的认证资格。",
+      "en": "The hospital risks losing accreditation for specialist blood cancer treatment if improvements are not made."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/c9rkggg13vp7o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-30T17:31-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cc6b/live/f2f38660-fad5-11f1-9a3b-5d1eca5dc5f4.jpg",
+      "credit": ""
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "太空维修与大脑、心血管健康研究并重。",
+    "en": "A successful ISS repair sits alongside new brain and heart health research."
+   },
+   "name": {
+    "zh": "科学与健康",
+    "en": "Science & Health"
+   }
+  }
+ ]
+}
