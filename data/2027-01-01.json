@@ -1,0 +1,1181 @@
+{
+ "v": 2,
+ "date": "2027-01-01",
+ "auto": {
+  "generated_at": "2027-01-01T01:05:40+00:00",
+  "claude": "subscription"
+ },
+ "coverage": {
+  "zh": "收录纽约时间 12 月 30 日 14:05 以后发布的报道",
+  "en": "Stories published after Dec 30, 14:05 New York time"
+ },
+ "note": {
+  "zh": "本期由程序自动汇编：从各媒体公开的新闻源收集报道，由 Claude 根据标题和摘要写成中英文两版，未经人工逐条核对，详情请以原文为准。",
+  "en": "Compiled automatically every evening: stories come from publishers' public news feeds, and Claude writes the English and Chinese editions from their headlines and summaries without line-by-line human review. See the original articles for details."
+ },
+ "headline": {
+  "zh": "美伊紧张升级推高油价，特朗普加征加拿大汽车关税并签署禁售中国汽车法案",
+  "en": "Iran tensions lift oil as Trump hikes Canada auto tariffs and signs Chinese car ban"
+ },
+ "lede": {
+  "zh": "据报道特朗普正考虑对伊朗发动新一轮打击，伊朗警告将作出“立即”回应；同时美国将加拿大汽车及零部件关税升至35%。美股收盘下跌，标普500下跌0.90%，10年期美债收益率升至5.20%。",
+  "en": "Trump is reportedly weighing fresh strikes on Iran, and Tehran has warned of an immediate response, while the US raised tariffs on Canadian cars and auto parts to 35%. US stocks closed lower, with the S&P 500 down 0.90% and the 10-year Treasury yield at 5.20%."
+ },
+ "top": {
+  "zh": [
+   [
+    "伊朗局势",
+    "据报道特朗普正权衡对伊朗发动大规模打击，伊朗警告将作出“立即且无限制”的回应。"
+   ],
+   [
+    "关税",
+    "白宫将加拿大乘用车及汽车零部件关税从25%升至35%，但低于特朗普此前威胁的翻倍。"
+   ],
+   [
+    "禁售中国车",
+    "特朗普签署法律，禁止中国汽车进入美国市场，中国外交部表示强烈不满、坚决反对。"
+   ],
+   [
+    "市场",
+    "美股收盘下跌，标普500跌0.90%，10年期美债收益率报5.20%，上升14个基点。"
+   ],
+   [
+    "英伟达",
+    "英伟达2026年股价下跌27.69%，创2022年以来最差年度表现。"
+   ]
+  ],
+  "en": [
+   [
+    "Iran",
+    "Trump is reportedly weighing major strikes on Iran, and Tehran warned of an immediate and unlimited response."
+   ],
+   [
+    "Tariffs",
+    "The White House raised tariffs on Canadian cars and parts from 25% to 35%, short of the earlier threat to double them."
+   ],
+   [
+    "Car ban",
+    "Trump signed a law banning Chinese cars from the US market, and Beijing voiced strong opposition."
+   ],
+   [
+    "Markets",
+    "US stocks closed lower, with the S&P 500 down 0.90% and the 10-year Treasury yield up 14 basis points to 5.20%."
+   ],
+   [
+    "Nvidia",
+    "Nvidia shares fell 27.69% in 2026, its worst year since 2022."
+   ]
+  ]
+ },
+ "sections": [
+  {
+   "id": "ai",
+   "items": [
+    {
+     "title": {
+      "zh": "英伟达2026年股价下跌近28%，市值较峰值缩水43.75%",
+      "en": "Nvidia shares fall nearly 28% in 2026, market value down 43.75% from peak"
+     },
+     "summary": {
+      "zh": "截至2026年最后一个交易日，英伟达全年股价下跌27.69%，创2022年以来最差年度表现。收盘报134.85美元，市值3.24万亿美元，较10月6日创下的5.76万亿美元历史高点缩水2.52万亿美元。大部分跌幅集中在第四季度，单季股价重挫逾41%。",
+      "en": "Nvidia's stock fell 27.69% over 2026 as of the year's last trading day, its worst annual performance since 2022. It closed at $134.85, giving a market value of $3.24 trillion, down $2.52 trillion from the record $5.76 trillion set on Oct. 6. Most of the decline came in the fourth quarter, when the stock dropped more than 41%."
+     },
+     "key": {
+      "zh": "英伟达全年跌27.69%，第四季度跌逾41%。",
+      "en": "Nvidia fell 27.69% in 2026, over 41% in Q4."
+     },
+     "source": "IT之家",
+     "link": "https://www.ithome.com/1/050/686.htm",
+     "date": "2026-12-31T19:42-05:00",
+     "image": {
+      "src": "https://img.ithome.com/newsuploadfiles/2027/1/9b4110cc-b40f-4760-a370-1f0675cdc7f3.jpg?x-bce-process=image/format,f_auto",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "Grok 5测试版上线，首次回复速度提升约60%",
+      "en": "Grok 5 beta launches with first replies about 60% faster"
+     },
+     "summary": {
+      "zh": "SpaceXSI推出Grok 5测试版，首批面向Ultra订阅用户和受邀测试者开放。新模型让Grok Bot首次回复用户消息的速度提升约60%。Grok 5主攻编程和工程领域，测试中用到了其工程师设计可重复使用火箭制导系统时遇到的实际难题。",
+      "en": "SpaceXSI has launched a beta of Grok 5, open first to Ultra subscribers and invited testers. The new model makes the Grok Bot's first reply to a user message about 60% faster. Grok 5 focuses on coding and engineering, and was tested on real problems its engineers faced while designing a reusable rocket guidance system."
+     },
+     "key": {
+      "zh": "Grok 5测试版上线，主攻编程与工程。",
+      "en": "Grok 5 beta launches, focused on coding and engineering."
+     },
+     "source": "IT之家",
+     "link": "https://www.ithome.com/1/050/682.htm",
+     "date": "2026-12-31T19:01-05:00",
+     "image": {
+      "src": "https://img.ithome.com/newsuploadfiles/2027/1/b9fb7a39-1c15-4817-9162-3841120d8e64.png",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "微软高管承认Excel中的Copilot上线初期表现“并不出色”",
+      "en": "Microsoft executive admits Excel Copilot was \"not great\" at launch"
+     },
+     "summary": {
+      "zh": "微软Office负责人苏米特·乔汉坦言，Excel中的Copilot刚推出时表现“并不出色”。这项AI功能此前已以每人每月30美元的价格向企业用户销售。她表示，当时的聊天模型能围绕表格内容流畅“聊天”，但真正处理数据时往往没有达标。",
+      "en": "Sumit Chauhan, who leads Microsoft Office, said Copilot in Excel was \"not great\" when it first launched. The AI feature had already been sold to business users at $30 per person per month. She said the chat models of the time could talk fluently about spreadsheet content but often fell short when actually working on data."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "IT之家",
+     "link": "https://www.ithome.com/1/050/681.htm",
+     "date": "2026-12-31T18:57-05:00",
+     "image": {
+      "src": "https://img.ithome.com/newsuploadfiles/2027/1/9d8e07e0-7d68-46ab-9059-2f54dccad468.png?x-bce-process=image/format,f_auto",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "Meta路易斯安那AI数据中心成为2026年最大的电力之争",
+      "en": "Meta's Louisiana AI data center becomes 2026's biggest power play"
+     },
+     "summary": {
+      "zh": "年初时，Meta位于路易斯安那州乡村的新AI数据中心预计每年用电量将是新奥尔良市的三倍。当地公用事业公司Entergy打算为这个270亿美元的项目新建三座燃气电厂。",
+      "en": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to use triple the electricity the City of New Orleans uses each year. Local utility Entergy intended to build three new gas plants for the $27 billion project."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Verge",
+     "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+     "date": "2026-12-31T07:00-05:00",
+     "image": {
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "AI提出连专家也觉得奇怪的数学",
+      "en": "AI is coming up with math that even experts find strange"
+     },
+     "summary": {
+      "zh": "AI如今可能已开始提出自己的想法，其中包括一种奇特的新型数学。",
+      "en": "AI may now be coming up with ideas of its own, including a strange new kind of math."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+     "date": "2026-12-31T14:27-05:00",
+     "image": null,
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "英伟达年度大跌与新模型发布，是今天AI领域的两条主线。",
+    "en": "Nvidia's steep annual drop and a new model launch are the main threads in AI today."
+   },
+   "name": {
+    "zh": "AI 与科技",
+    "en": "AI & Tech"
+   }
+  },
+  {
+   "id": "business",
+   "items": [
+    {
+     "title": {
+      "zh": "特朗普将加拿大汽车及零部件关税升至35%，重燃贸易战",
+      "en": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war"
+     },
+     "summary": {
+      "zh": "白宫周四表示，特朗普已将加拿大乘用车和汽车零部件关税从25%提高到35%，重新点燃与加拿大的贸易战。这一幅度低于他此前威胁的关税翻倍。白宫称，此举是对加拿大损害美国国家安全的行为作出的回应。",
+      "en": "The White House said on Thursday that Trump has raised tariffs on Canadian passenger vehicles and auto parts to 35% from 25%, reigniting a trade war with Canada. The increase stops short of the doubling he had previously threatened. The White House said the action responds to Canadian actions that undermine US national security."
+     },
+     "key": {
+      "zh": "加拿大汽车关税升至35%，低于此前威胁的翻倍。",
+      "en": "Canada auto tariffs rise to 35%, short of doubling."
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+     "date": "2026-12-31T18:20-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/a6ecba203572ebce6e2030f69514f14ce96a012a/333_0_3333_2667/master/3333.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3cdea35eba6b078e27861f682a3b6242",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "据报道特朗普考虑再次打击伊朗，油价跳升",
+      "en": "Oil jumps after Trump reportedly weighs fresh strikes on Iran"
+     },
+     "summary": {
+      "zh": "据报道，特朗普与美国安全官员会面，讨论在霍尔木兹海峡一带对伊朗发动大规模攻击的可能性，推动全球油价跳升。布伦特原油今年有望累计上涨45%。",
+      "en": "Global oil prices jumped after Trump reportedly met US security officials to discuss a large-scale assault on Iran in the Strait of Hormuz. Brent crude is on track to close the year 45% higher than at the start of 2026."
+     },
+     "key": {
+      "zh": "美伊风险推高油价，布伦特年内涨约45%。",
+      "en": "US-Iran risk lifts oil; Brent up about 45% this year."
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+     "date": "2026-12-31T12:05-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/44e1f5ca41311108d4f1fafb33a92ed23e9b8f9d/0_0_4688_3751/master/4688.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2125a90bd0aae008a2e2bf9ed48ad95a",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "美联储会议纪要显示官员预计还会加息，部分人士愿意加大幅度",
+      "en": "Fed minutes show officials see more rate hikes, some open to bigger moves"
+     },
+     "summary": {
+      "zh": "美联储周三公布了12月8日至9日会议的纪要。标题显示，官员们预计未来还会加息，部分官员愿意采取更大幅度的行动。",
+      "en": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting. The minutes show officials see more rate hikes ahead, with some open to bigger moves."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+     "date": "2026-12-30T14:43-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "特朗普签署法律，禁止中国汽车进入美国市场",
+      "en": "Trump signs legislation to ban Chinese cars from US market"
+     },
+     "summary": {
+      "zh": "这项措施是华盛顿数十年来在汽车产业采取的最重大行动之一，背后是对国家安全和就业的担忧。",
+      "en": "The measure, one of Washington's biggest motor industry actions in decades, follows concerns about national security and jobs."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-31T02:20-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "债市在2027年前夕发出5%的警告信号",
+      "en": "Bond market flashes a 5% warning for stocks and the economy ahead of 2027"
+     },
+     "summary": {
+      "zh": "一位经济学家表示，“总会在某个时刻出现问题”，而那时债市将会上涨。",
+      "en": "One economist says \"at some point, something is going to crack,\" and that is when the bond market will rally."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "MarketWatch",
+     "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
+     "date": "2026-12-31T13:43-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "美国房地产市场低迷，明年可能也不会好多少",
+      "en": "US housing market is in a slump, and next year may not be much better"
+     },
+     "summary": {
+      "zh": "高抵押贷款利率、高房价和疲弱销售构成“有毒组合”，今年对房地产市场相当艰难。预计明年也不会好转太多。",
+      "en": "A \"toxic combination\" of high mortgage rates, high house prices and weak sales has made 2026 a rough year for the housing market. Next year isn't expected to be much better."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump",
+     "date": "2026-12-31T06:00-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/d6634a2330941253261eb901a8615011fa710a39/400_0_4000_3200/master/4000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=60e3735b8027d42156d782263182a927",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "Woolworths称网络攻击令这家澳大利亚超市巨头损失6.47亿美元",
+      "en": "Woolworths says cyber-attack cost the Australian supermarket giant $647m"
+     },
+     "summary": {
+      "zh": "这家零售商本月早些时候在黑客入侵其系统后关闭了网站。",
+      "en": "The retailer shut down its website earlier this month after hackers gained access to its systems."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-30T20:52-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "Bet365老板获2.76亿英镑薪酬，公司利润下滑",
+      "en": "Bet365 boss gets £276m payout but profits fall"
+     },
+     "summary": {
+      "zh": "公司创始人丹尼斯·科茨（Denise Coates）获得这笔薪酬，而公司利润下降约50%。",
+      "en": "Denise Coates, who founded the firm in 2000, received the payout as profits dropped by about 50%."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-31T03:11-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/82f4/live/80bd9dd0-04ec-11f2-9514-49a7f04c362c.jpg",
+      "credit": ""
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "关税升级、油价上涨与利率忧虑交织，压在年末市场之上。",
+    "en": "Tariff escalation, higher oil and rate worries weigh on the year-end market."
+   },
+   "name": {
+    "zh": "商业与市场",
+    "en": "Business & Markets"
+   },
+   "markets": {
+    "asof": {
+     "zh": "美股为 12 月 31 日收盘，其他市场为各自最近一个交易日",
+     "en": "US stocks at the Dec 31 close; other markets at their latest session"
+    },
+    "figures": [
+     {
+      "name": {
+       "zh": "标普 500",
+       "en": "S&P 500"
+      },
+      "value": "7,265.61",
+      "change": "-0.90%"
+     },
+     {
+      "name": {
+       "zh": "道琼斯",
+       "en": "Dow"
+      },
+      "value": "49,520.78",
+      "change": "-0.88%"
+     },
+     {
+      "name": {
+       "zh": "纳斯达克",
+       "en": "Nasdaq"
+      },
+      "value": "24,493.17",
+      "change": "-0.96%"
+     },
+     {
+      "name": {
+       "zh": "10 年期美债",
+       "en": "10-yr Treasury"
+      },
+      "value": "5.20%",
+      "change": {
+       "zh": "+14 基点",
+       "en": "+14 bp"
+      }
+     },
+     {
+      "name": {
+       "zh": "黄金",
+       "en": "Gold"
+      },
+      "value": "3,533.60",
+      "change": "-0.86%"
+     },
+     {
+      "name": {
+       "zh": "WTI 原油",
+       "en": "WTI crude"
+      },
+      "value": "76.36",
+      "change": "-3.26%"
+     },
+     {
+      "name": {
+       "zh": "比特币",
+       "en": "Bitcoin"
+      },
+      "value": "49,938",
+      "change": "+3.97%"
+     },
+     {
+      "name": {
+       "zh": "美元兑日元",
+       "en": "USD/JPY"
+      },
+      "value": "162.43",
+      "change": "-0.19%"
+     }
+    ],
+    "bars": [
+     {
+      "name": {
+       "zh": "标普 500",
+       "en": "S&P 500"
+      },
+      "pct": -0.9,
+      "when": {
+       "zh": "12 月 31 日收盘",
+       "en": "Dec 31 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "纳斯达克",
+       "en": "Nasdaq"
+      },
+      "pct": -0.96,
+      "when": {
+       "zh": "12 月 31 日收盘",
+       "en": "Dec 31 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "道琼斯",
+       "en": "Dow"
+      },
+      "pct": -0.88,
+      "when": {
+       "zh": "12 月 31 日收盘",
+       "en": "Dec 31 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "罗素 2000",
+       "en": "Russell 2000"
+      },
+      "pct": -0.9,
+      "when": {
+       "zh": "12 月 31 日收盘",
+       "en": "Dec 31 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "欧洲斯托克 50",
+       "en": "Euro Stoxx 50"
+      },
+      "pct": 0.23,
+      "when": {
+       "zh": "12 月 30 日收盘",
+       "en": "Dec 30 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "日经 225",
+       "en": "Nikkei 225"
+      },
+      "pct": 0.5,
+      "when": {
+       "zh": "12 月 30 日收盘",
+       "en": "Dec 30 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "恒生指数",
+       "en": "Hang Seng"
+      },
+      "pct": 1.01,
+      "when": {
+       "zh": "12 月 30 日收盘",
+       "en": "Dec 30 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "上证指数",
+       "en": "Shanghai Composite"
+      },
+      "pct": 0.59,
+      "when": {
+       "zh": "12 月 30 日收盘",
+       "en": "Dec 30 close"
+      }
+     }
+    ],
+    "kline": {
+     "ohlc": [
+      [
+       "2026-12-03",
+       7356.76,
+       7421.78,
+       7345.47,
+       7405.98
+      ],
+      [
+       "2026-12-04",
+       7351.69,
+       7372.14,
+       7269.2,
+       7297.07
+      ],
+      [
+       "2026-12-07",
+       7259.1,
+       7265.63,
+       7200.67,
+       7222.54
+      ],
+      [
+       "2026-12-08",
+       7235.29,
+       7270.1,
+       7204.89,
+       7257.08
+      ],
+      [
+       "2026-12-09",
+       7239.39,
+       7287.51,
+       7157.31,
+       7258.07
+      ],
+      [
+       "2026-12-10",
+       7206.08,
+       7266.13,
+       7038.67,
+       7046.57
+      ],
+      [
+       "2026-12-11",
+       7035.73,
+       7124.74,
+       7029.13,
+       7066.17
+      ],
+      [
+       "2026-12-14",
+       7081.46,
+       7126.6,
+       6983.69,
+       6984.58
+      ],
+      [
+       "2026-12-15",
+       7019.08,
+       7025.14,
+       6893.32,
+       6893.46
+      ],
+      [
+       "2026-12-16",
+       6929.51,
+       6993.77,
+       6885.91,
+       6974.08
+      ],
+      [
+       "2026-12-17",
+       7055.47,
+       7198.5,
+       7055.47,
+       7196.6
+      ],
+      [
+       "2026-12-18",
+       7199.26,
+       7317.13,
+       7181.06,
+       7301.33
+      ],
+      [
+       "2026-12-21",
+       7345.25,
+       7366.67,
+       7316.62,
+       7349.16
+      ],
+      [
+       "2026-12-22",
+       7313.68,
+       7322.54,
+       7277.36,
+       7318.07
+      ],
+      [
+       "2026-12-23",
+       7316.93,
+       7380.31,
+       7301.82,
+       7378.44
+      ],
+      [
+       "2026-12-24",
+       7396.35,
+       7436.59,
+       7393.87,
+       7430.93
+      ],
+      [
+       "2026-12-28",
+       7395.0,
+       7422.55,
+       7379.1,
+       7418.97
+      ],
+      [
+       "2026-12-29",
+       7406.85,
+       7418.03,
+       7376.74,
+       7393.4
+      ],
+      [
+       "2026-12-30",
+       7397.32,
+       7401.7,
+       7300.64,
+       7331.44
+      ],
+      [
+       "2026-12-31",
+       7314.37,
+       7322.6,
+       7217.92,
+       7265.61
+      ]
+     ],
+     "src": {
+      "name": {
+       "zh": "雅虎财经",
+       "en": "Yahoo Finance"
+      },
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+     }
+    },
+    "src": {
+     "name": {
+      "zh": "雅虎财经行情数据",
+      "en": "Yahoo Finance market data"
+     },
+     "url": "https://finance.yahoo.com/markets/"
+    }
+   }
+  },
+  {
+   "id": "world",
+   "items": [
+    {
+     "title": {
+      "zh": "伊朗警告将作出“立即”回应，特朗普考虑发动打击",
+      "en": "Tehran warns of an \"immediate\" response as Trump mulls strikes"
+     },
+     "summary": {
+      "zh": "伊朗警告，对任何侵略都将作出“立即且无限制的回应”，并否定有限战争的想法。另有报道称，伊朗外长表示德黑兰“已做好战争准备”，地区外交斡旋正在加紧。",
+      "en": "Iran warned of an \"immediate and unlimited response\" to any aggression, rejecting the idea of a limited war. Separate reports say its foreign minister said Tehran is \"ready for war\" as regional diplomatic efforts intensify amid fears of renewed hostilities with the US."
+     },
+     "key": {
+      "zh": "伊朗称将“立即”回应任何侵略，否定有限战争。",
+      "en": "Iran vows immediate response to any aggression."
+     },
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+     "date": "2026-12-31T19:00-05:00",
+     "image": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T102126Z_616490111_RC2WAPAJECW4_RTRMADP_3_IRAN-CRISIS-1798755736.jpg?resize=1920%2C1440",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "俄乌再次交换战俘，新年停火总体维持",
+      "en": "Russia and Ukraine exchange more prisoners as New Year ceasefire largely holds"
+     },
+     "summary": {
+      "zh": "为期48小时的停火似乎总体得到维持，尽管双方都指称对方违反协议。乌克兰称第一天有三人死亡。",
+      "en": "The 48-hour truce appears to be largely holding despite claims of violations from both sides. Ukraine says three people were killed on the first day."
+     },
+     "key": {
+      "zh": "俄乌交换战俘，48小时停火大体维持。",
+      "en": "Russia and Ukraine swap prisoners as truce mostly holds."
+     },
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-31T15:15-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "美情报未证实古巴研发威胁美国的导弹，特朗普空袭理由再遭质疑",
+      "en": "US intelligence does not back claim Cuba is developing missiles, casting doubt on Trump's strike rationale"
+     },
+     "summary": {
+      "zh": "特朗普以古巴研发威胁美国的导弹为由，下令对古巴发动空袭。路透社援引三名知情人士报道，美国情报机构的评估并不支持这一说法。专家表示，卫星图像中没有发现类似导弹生产设施的地点。",
+      "en": "Trump ordered strikes on Cuba on the grounds that it was developing missiles that threaten the US. Reuters, citing three sources, reported that US intelligence assessments do not support the claim. Experts say satellite images show no sites resembling missile production facilities."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/美情报未证实古巴研发威胁美国的导弹，特朗普空袭理由再遭质疑/a-80325259?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-31T07:07-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "“豪猪法案”生效，对台140亿美元军售仍待批",
+      "en": "Porcupine Act takes effect, but $14 billion Taiwan arms sale still awaits approval"
+     },
+     "summary": {
+      "zh": "特朗普签署“豪猪法案”，简化对台军售程序，使台湾在部分军售审批中享有与北约成员国同等的待遇。但这并不意味着他已批准搁置数月、价值约140亿美元的新一批对台军售。",
+      "en": "Trump signed the \"Porcupine Act,\" which streamlines arms sales to Taiwan and gives it treatment equal to NATO members in some approvals. That does not mean he has approved the new batch of arms sales worth about $14 billion, which has been on hold for months."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/豪猪法案生效-对台140亿美元军售仍待批/a-80325269?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-31T07:48-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "联邦规划委员会批准特朗普的华盛顿高尔夫球场计划，但法律障碍仍在",
+      "en": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain"
+     },
+     "summary": {
+      "zh": "对特朗普友好的规划委员会在新年前夜以7比4批准了其华盛顿高尔夫球场计划。但这一有争议的项目仍被一名联邦法官叫停。",
+      "en": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 vote on New Year's Eve. The controversial project is still blocked by a federal judge."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+     "date": "2026-12-31T18:16-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "特朗普任命环保署长泽尔丁为美国驻联合国代理大使",
+      "en": "Trump taps EPA chief Lee Zeldin as acting US ambassador to the UN"
+     },
+     "summary": {
+      "zh": "此项任命正值迈克·沃尔兹准备离开联合国职位、转任白宫新职。",
+      "en": "The appointment comes as Mike Waltz prepares to leave his UN post for a new role in the White House."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
+     "date": "2026-12-31T17:27-05:00",
+     "image": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/08/ap_6a723b652ac83-1785871205.jpg?resize=1920%2C1440",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "女律师被指受命接近美外交官，美司法部展开调查",
+      "en": "Justice Department investigates lawyer accused of being tasked to approach US diplomats"
+     },
+     "summary": {
+      "zh": "美国司法部正在调查一名曾供职于美国顶级律所的中国籍女律师，她被指受中国情报机构指使与美国驻北京外交官发展关系。目前没有公开的刑事指控，中国外交部说“不了解有关情况”。",
+      "en": "The US Justice Department is investigating a Chinese female lawyer who formerly worked at a top US law firm, accused of being directed by Chinese intelligence to cultivate relationships with US diplomats in Beijing. No criminal charges are public, and China's foreign ministry said it is \"not aware of the situation.\""
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/女律师被指受命接近美外交官-美司法部展开调查/a-80326185?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-31T09:01-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "巴勒斯坦裔美国人在以色列羁押中绝食",
+      "en": "Palestinian-American goes on hunger strike in Israeli detention"
+     },
+     "summary": {
+      "zh": "据其律师称，哈特姆·莫赫塔西卜（Hatem Mohtaseb）探访东耶路撒冷亲属后被以色列当局未经指控关押在约旦河西岸监狱，他以绝食抗议被拘押及“非常糟糕的”狱中条件。",
+      "en": "His lawyer says Hatem Mohtaseb, held without charge in a West Bank prison after visiting family in East Jerusalem, is on hunger strike to protest his detention and \"very bad conditions.\""
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention",
+     "date": "2026-12-31T08:24-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/befe92f51a17fccb83948d1197244a9b795168aa/421_236_1085_868/master/1085.jpg?width=700&quality=85&auto=format&fit=max&s=2d7385631734742dee51dfa17c9c270c",
+      "credit": "Photograph: Jenna Hassan Photograph: Jenna Hassan Photograph: Jenna Hassan"
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "美伊对峙升温，同时俄乌新年停火、古巴局势仍在发酵。",
+    "en": "US-Iran tension is rising, alongside a New Year truce in Ukraine and continuing fallout over Cuba."
+   },
+   "name": {
+    "zh": "国际",
+    "en": "World"
+   }
+  },
+  {
+   "id": "china",
+   "items": [
+    {
+     "title": {
+      "zh": "习近平新年贺词：希望台湾同胞参与两岸和平发展",
+      "en": "Xi's New Year address urges Taiwanese to take part in cross-strait development"
+     },
+     "summary": {
+      "zh": "习近平12月31日发表2027年新年贺词，谈及中国过去一年在国际外交上的“积极作用”。据BBC中文报道，他对台论述不再称“统一大势不可阻挡”，而是希望台湾同胞一同参与“和平发展大业”。半岛电视台称，这一呼吁发出数日前，特朗普曾暗示台湾是中国的一部分，引发台北对美国政策的担忧。",
+      "en": "Xi Jinping delivered his 2027 New Year address on Dec. 31, citing China's \"positive role\" in international diplomacy over the past year. BBC Chinese reports he no longer said unification is \"unstoppable\" but hoped Taiwanese would join in a \"peaceful development\" cause. Al Jazeera says the call came days after Trump suggested Taiwan was part of China, raising concerns in Taipei over US policy."
+     },
+     "key": {
+      "zh": "习近平对台表述转向邀请台湾同胞参与和平发展。",
+      "en": "Xi's Taiwan message shifts toward inviting participation."
+     },
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
+     "date": "2026-12-31T18:47-05:00",
+     "image": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261231__E3Q29MM__v1__HighRes__ChinaPolitics-1798756025.jpg?resize=1920%2C1440",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "专家称中国发动机为俄罗斯新一代无人机提供动力",
+      "en": "Chinese engines are powering a new wave of Russian drones, experts say"
+     },
+     "summary": {
+      "zh": "专家称，在乌克兰造成严重破坏的新一代喷气式无人机，所用发动机大多来自中国。俄罗斯最新型号攻击无人机时速可达600公里，使乌克兰防空系统极难拦截。",
+      "en": "Experts say a new generation of jet-powered drones wreaking havoc in Ukraine is powered by engines mostly from China. Russia's latest attack drone can reach speeds of up to 600km/h, making it extremely difficult for Ukraine's air defences to intercept."
+     },
+     "key": {
+      "zh": "专家称俄新型无人机多用中国发动机。",
+      "en": "Experts say Russian drones use mostly Chinese engines."
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
+     "date": "2026-12-31T00:00-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/3a3ca0a6e8e047c963d9ec4f00441a38d8a4029b/330_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=026da18011d77d207ffb9d8be1953628",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "前十个月台湾对美出口超过中国，美对台逆差突破1980亿美元",
+      "en": "Taiwan's exports to US top China's in first ten months, US deficit with Taiwan passes $198 billion"
+     },
+     "summary": {
+      "zh": "美国人口普查局数据显示，今年前十个月美国从台湾进口货物总额超过2480亿美元，同期从中国进口超过2470亿美元。台湾对美贸易顺差累计超过1980亿美元。",
+      "en": "US Census Bureau data show US goods imports from Taiwan exceeded $248 billion in the first ten months of the year, against more than $247 billion from China. Taiwan's cumulative trade surplus with the US has passed $198 billion."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/前十个月台湾对美出口超过中国，美对台逆差突破1980亿美元/a-80300660?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-31T06:14-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "中国被指2026年持续打压未登记基督教团体",
+      "en": "China accused of crackdown on unofficial Christian groups in 2026"
+     },
+     "summary": {
+      "zh": "人权组织和教会指称，中国全年持续打压未登记的基督教团体，聚会被突击检查，据报有数十人被拘留。",
+      "en": "Rights organisations and churches accuse China of steadily cracking down on unregistered Christian groups throughout 2026, with services raided and dozens of people reportedly detained."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
+     "date": "2026-12-31T09:18-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/3867c409617d7a1e5705bf08add2f91a7cf2d863/322_0_1704_1364/master/1704.jpg?width=700&quality=85&auto=format&fit=max&s=c36a5861808370ce29cd7e5ec64847c6",
+      "credit": "Photograph: Early Rain/Facebook Photograph: Early Rain/Facebook Photograph: Earl…"
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "德语媒体：特朗普牺牲台湾，德国无力应对",
+      "en": "German-language media: Trump sacrifices Taiwan, Germany unable to respond"
+     },
+     "summary": {
+      "zh": "德国《焦点》周刊认为，特朗普为美国自身利益而牺牲台湾，却又不希望台海爆发战争。瑞士媒体指出，美国对古巴动武可能削弱华盛顿在台湾问题上的可信度。",
+      "en": "Germany's Focus magazine argues Trump is sacrificing Taiwan for US interests while not wanting war in the Taiwan Strait. Swiss media say US military action against Cuba may weaken Washington's credibility on Taiwan."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/德语媒体：特朗普牺牲台湾-德国无力应对/a-80325645?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2026-12-31T07:52-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "美军2026年的进展对中美军备竞赛意味着什么",
+      "en": "What the US military's 2026 advances mean for its arms race with China"
+     },
+     "summary": {
+      "zh": "从首个远程高超音速导弹连到无人作战飞机的实弹测试，美国2026年推进了多个重要常规军事项目，可能影响中美军事平衡。",
+      "en": "From its first long-range hypersonic missile battery to a live-fire uncrewed combat aircraft test, the US advanced several marquee conventional programmes in 2026 that could affect the military balance with China."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "SCMP",
+     "link": "https://www.scmp.com/news/china/military/article/3379954/what-do-us-militarys-2026-advances-mean-its-arms-race-china",
+     "date": "2026-12-31T09:30-05:00",
+     "image": {
+      "src": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/ca9dabc4-bd32-403a-89d0-e5c15c9483c3_b3cb58c9.jpg?itok=6eXJj4nN&v=1798709839",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "计算心理学家称AI的未来在中国",
+      "en": "The future of AI is in China, says computational psychologist Michal Kosinski"
+     },
+     "summary": {
+      "zh": "在美国生活十多年后，计算社会科学家米哈尔·科辛斯基迁居香港研究人工智能，他警告这一工具可能比核武器更难控制。",
+      "en": "After over a decade in the US, computational social scientist Michal Kosinski has moved to Hong Kong to study artificial intelligence, a tool he warns could be less controllable than nuclear weapons."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "SCMP",
+     "link": "https://www.scmp.com/news/china/science/article/3379912/future-ai-china-says-computational-psychologist-michal-kosinski",
+     "date": "2026-12-31T17:00-05:00",
+     "image": {
+      "src": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/019c8880-9045-489b-b975-65224db07dbb_3e2d2c1f.jpg?itok=YpV1V0QR&v=1798698290",
+      "credit": ""
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "习近平新年贺词谈及台湾，美国对华举措与台海局势仍是焦点。",
+    "en": "Xi's New Year address turns to Taiwan, with US moves on China and the Taiwan Strait in focus."
+   },
+   "name": {
+    "zh": "中国",
+    "en": "China"
+   }
+  },
+  {
+   "id": "science",
+   "items": [
+    {
+     "title": {
+      "zh": "科学家发现近500种农药化学品可能增加乳腺癌风险",
+      "en": "Scientists identify nearly 500 pesticide chemicals that may increase breast cancer risk"
+     },
+     "summary": {
+      "zh": "科学家发现，农药产品中使用的近500种化学品可能增加乳腺癌风险，其中许多只受到有限的安全审查。在乳腺癌发病率上升、尤其是年轻女性中上升之际，这一发现引发对日常化学品暴露的担忧。",
+      "en": "Scientists have identified nearly 500 chemicals used in pesticide products that may increase breast cancer risk, many of which receive limited safety scrutiny. The finding raises concerns about everyday chemical exposure as breast cancer rates climb, particularly among younger women."
+     },
+     "key": {
+      "zh": "近500种农药化学品可能增加乳腺癌风险。",
+      "en": "Nearly 500 pesticide chemicals may raise breast cancer risk."
+     },
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261219011225.htm",
+     "date": "2026-12-31T12:11-05:00",
+     "image": {
+      "src": "https://www.sciencedaily.com/images/1920/spraying-pesticides-plants-in-garden.webp",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "英国研究：黑人和亚裔女性试管婴儿成功率明显较低",
+      "en": "UK study finds Black and Asian women much less likely to have successful IVF"
+     },
+     "summary": {
+      "zh": "这项同类研究中最全面的一项发现，黑人和亚裔女性通过试管婴儿成功生子的可能性明显更低。即使考虑了年龄、体重指数和社会经济状况，活产率差异依然存在。英国约三十二分之一的新生儿通过试管婴儿技术出生。",
+      "en": "The most comprehensive study of its kind finds Black and Asian women are significantly less likely to have a baby through IVF. Disparities in live birth rates persist even after accounting for age, BMI and socioeconomic status. About one in 32 births in the UK is now the result of IVF."
+     },
+     "key": {
+      "zh": "考虑年龄等因素后，活产率差异依然存在。",
+      "en": "Live birth gaps persist after adjusting for age and BMI."
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study",
+     "date": "2026-12-30T18:44-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/171752763d9dea4a49e357b1b4cb457ab558112d/688_0_6880_5504/master/6880.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8872f24984e7d4647ab62380562fd058",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "微型芯片揭示罕见肾癌的隐藏弱点",
+      "en": "A tiny chip reveals a hidden weakness in a rare kidney cancer"
+     },
+     "summary": {
+      "zh": "微型肿瘤芯片模型显示，两种基因相似的癌症采用截然不同的策略获取血液供应。这一发现揭示了一种罕见肾癌的隐藏依赖性，可能指向新的治疗机会。",
+      "en": "Tumor-on-a-chip models show that two genetically similar cancers use surprisingly different strategies to secure their blood supply. The discovery exposes a hidden dependency in a rare kidney cancer that could point to new treatments."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261230080903.htm",
+     "date": "2026-12-31T09:14-05:00",
+     "image": {
+      "src": "https://www.sciencedaily.com/images/1920/observing-cancers-in-chip-form.webp",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "科学家破解稀有抗癌化合物的天然合成配方",
+      "en": "Scientists decode nature's recipe for a rare cancer-fighting compound"
+     },
+     "summary": {
+      "zh": "研究人员解析了植物如何合成米特拉叶碱，这种稀有化合物具有抗癌和抗炎潜力。这一发现可能实现这类难以获取的天然化合物的可持续生产。",
+      "en": "Researchers have decoded how plants produce mitraphylline, a rare compound with promising anticancer and anti-inflammatory properties. The discovery could enable sustainable production of valuable natural compounds that have been hard to obtain."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
+     "date": "2026-12-31T05:27-05:00",
+     "image": {
+      "src": "https://www.sciencedaily.com/images/1920/bright-glowing-cancer-cell-destruction.webp",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "一只小鼩鼱、一种斑点猫和2026年的其他动物新发现",
+      "en": "A tiny shrew, a spotted cat and 2026's other animal discoveries"
+     },
+     "summary": {
+      "zh": "2026年是物种发现的大年，科学家发现了一个多世纪以来首个猫科新物种和首个企鹅新物种，还有许多不那么引人注目的动物。",
+      "en": "It was a big year for species discovery, with scientists identifying the first new species of cat and penguin in more than a century, plus many less charismatic critters."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "NPR",
+     "link": "https://www.npr.org/2026/12/30/nx-s1-6081743/a-tiny-shrew-a-spotted-cat-and-2026s-other-animal-discoveries",
+     "date": "2026-12-30T17:24-05:00",
+     "image": {
+      "src": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "科学家以巧妙方式寻找外星生命",
+      "en": "Scientists taking ingenious steps in search for aliens"
+     },
+     "summary": {
+      "zh": "搜寻地外生命过去主要依靠扫描无线电信号，专家现在转而寻找异常事件。又一年没有外星接触的迹象，但一位权威专家表示，搜寻地外生命仍是航天机构的重要议程。",
+      "en": "The search for extraterrestrial life has largely relied on scanning for radio signals, but experts now look for unusual events. Another year passed without a hint of alien contact, yet a leading expert says the search remains high on space agencies' agenda."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/science/2026/dec/31/scientists-taking-ingenious-steps-in-search-for-aliens",
+     "date": "2026-12-31T03:00-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/2701346511e8daf3727c4c8c083e77c56d8be152/0_1_5000_3998/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=98c8818fbc3a22de95d2482f5c3737d7",
+      "credit": ""
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "今天的科学新闻集中在癌症相关研究和年度物种发现。",
+    "en": "Today's science news centers on cancer-related research and the year's species discoveries."
+   },
+   "name": {
+    "zh": "科学与健康",
+    "en": "Science & Health"
+   }
+  }
+ ]
+}
