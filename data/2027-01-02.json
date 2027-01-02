@@ -1,0 +1,1115 @@
+{
+ "v": 2,
+ "date": "2027-01-02",
+ "auto": {
+  "generated_at": "2027-01-02T01:02:14+00:00",
+  "claude": "subscription"
+ },
+ "coverage": {
+  "zh": "收录纽约时间 12 月 31 日 14:02 以后发布的报道",
+  "en": "Stories published after Dec 31, 14:02 New York time"
+ },
+ "note": {
+  "zh": "本期由程序自动汇编：从各媒体公开的新闻源收集报道，由 Claude 根据标题和摘要写成中英文两版，未经人工逐条核对，详情请以原文为准。",
+  "en": "Compiled automatically every evening: stories come from publishers' public news feeds, and Claude writes the English and Chinese editions from their headlines and summaries without line-by-line human review. See the original articles for details."
+ },
+ "headline": {
+  "zh": "美以再度空袭伊朗，美国对加拿大汽车加征关税至35%",
+  "en": "US and Israel Strike Iran Again as Trump Lifts Canada Auto Tariffs to 35%"
+ },
+ "lede": {
+  "zh": "特朗普证实美国与以色列对伊朗发动新一轮打击，恢复了数月来的重大军事行动。与此同时，美国将加拿大汽车及零部件关税从25%上调至35%，油价全年大涨，特朗普还签署法案禁止中国汽车进入美国市场。",
+  "en": "Donald Trump confirmed that the US and Israel launched a new round of strikes on Iran, resuming major military operations for the first time in months. The US also raised tariffs on Canadian cars and auto parts to 35% from 25%, oil posted its biggest annual gain in five years, and Trump signed a law barring Chinese cars from the US market."
+ },
+ "top": {
+  "zh": [
+   [
+    "伊朗局势",
+    "美国与以色列对伊朗发动新一轮空袭，特朗普在社交媒体上证实，伊朗称德黑兰和马什哈德发生爆炸。"
+   ],
+   [
+    "关税升级",
+    "白宫表示，美国将加拿大乘用车及汽车零部件关税从25%提高到35%，重燃与加拿大的贸易战。"
+   ],
+   [
+    "市场波动",
+    "WTI原油上涨5.91%至80.87，黄金上涨1.79%，标普500指数下跌0.90%，10年期美债收益率为5.20%。"
+   ],
+   [
+    "中美汽车",
+    "特朗普签署法案，禁止中国汽车进入美国市场至少到2042年，中国商务部表示将坚决采取反制措施。"
+   ],
+   [
+    "数据隐私",
+    "Anthropic表示，曾在两年多时间里无意中向第三方平台Sift发送Claude聊天标题和位置数据。"
+   ]
+  ],
+  "en": [
+   [
+    "Iran strikes",
+    "The US and Israel launched fresh strikes on Iran, Trump confirmed on social media, and Iran reported explosions in Tehran and Mashhad."
+   ],
+   [
+    "Tariff hike",
+    "The White House said tariffs on Canadian passenger vehicles and auto parts rise to 35% from 25%, reigniting the trade war with Canada."
+   ],
+   [
+    "Markets",
+    "WTI crude rose 5.91% to 80.87 and gold gained 1.79%, while the S&P 500 fell 0.90% and the 10-year Treasury yield stood at 5.20%."
+   ],
+   [
+    "China autos",
+    "Trump signed a law keeping Chinese cars out of the US until at least 2042, and China's commerce ministry vowed firm countermeasures."
+   ],
+   [
+    "Data privacy",
+    "Anthropic said it unintentionally sent Claude chat titles and location data to the third-party platform Sift for more than two years."
+   ]
+  ]
+ },
+ "sections": [
+  {
+   "id": "ai",
+   "items": [
+    {
+     "title": {
+      "zh": "Anthropic称“无意中”向第三方发送聊天和位置数据",
+      "en": "Anthropic says it 'unintentionally' sent chat and location data to a third party"
+     },
+     "summary": {
+      "zh": "Anthropic表示，其在两年多时间里无意中将Claude聊天标题和位置数据发送给第三方欺诈防范平台Sift。Anthropic在周五的更新中写道，Sift并不需要这些数据，公司不该发送。Axios和Business Insider此前已有报道。",
+      "en": "Anthropic said it unintentionally sent Claude chat titles and location data to the third-party fraud prevention platform Sift for more than two years. In an update on Friday, it wrote that Sift does not need all this data and that it should not have sent it. Axios and Business Insider reported on the matter earlier."
+     },
+     "key": {
+      "zh": "Anthropic承认不该向Sift发送这些数据。",
+      "en": "Anthropic admits it should not have sent the data to Sift."
+     },
+     "source": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+     "date": "2027-01-01T11:56-05:00",
+     "image": {
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "马斯克：不介意对手用Grok 5做AI研发",
+      "en": "Musk: I don't mind rivals using Grok 5 for AI research"
+     },
+     "summary": {
+      "zh": "马斯克透露，即便用户用Grok 5研究与SpaceX存在竞争关系的AI，SpaceX也不会对模型加以限制。他称Grok 5在帮助AI和超级智能研发方面没有被刻意削弱，并表示同行之间应该相互帮助。相比之下，Anthropic上月宣布，从下一代Claude Opus开始，若用户想研究如何从零开始训练模型，Claude将拒绝提供帮助。",
+      "en": "Musk said SpaceX will not restrict the model even if users use Grok 5 to research AI that competes with SpaceX. He said Grok 5 has not been deliberately weakened at helping with AI and superintelligence research, and that peers should help one another. By contrast, Anthropic announced last month that starting with the next Claude Opus, Claude will refuse to help users who want to research training models from scratch."
+     },
+     "key": {
+      "zh": "马斯克不限制用Grok 5研究竞争AI。",
+      "en": "Musk will not restrict using Grok 5 to research rival AI."
+     },
+     "source": "IT之家",
+     "link": "https://www.ithome.com/1/050/862.htm",
+     "date": "2027-01-01T19:45-05:00",
+     "image": {
+      "src": "https://img.ithome.com/newsuploadfiles/2027/1/f8b742a4-03c2-4e60-bca2-31a29c687ffe.png",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "Plaud称黑客可能访问了用户的私人录音和对话",
+      "en": "Plaud says a hacker may have accessed your private recordings and conversations"
+     },
+     "summary": {
+      "zh": "Plaud刚刚宣布发生数据泄露，黑客确实访问了数据。被访问的内容可能包括完整的录音、转写和AI摘要。",
+      "en": "Plaud just announced a data breach in which a hacker actually accessed the data. The hacker may now have complete recordings, transcriptions and AI summaries of things users said."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Verge",
+     "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+     "date": "2027-01-01T16:08-05:00",
+     "image": {
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0%2C3.4707365942178%2C100%2C93.058526811564&w=1200",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "2027年起生效的科技新法",
+      "en": "Meet the new tech laws of 2027"
+     },
+     "summary": {
+      "zh": "自今天起，许多州的AI和社交媒体用户适用旨在限制网络心理健康危害、能源成本上升和未披露的AI深度伪造等问题的新规。这些法律包括禁止面向儿童的算法推送信息流，以及要求前沿AI模型公司提高透明度。",
+      "en": "As of today, AI and social media users in many states live under new rules meant to limit online mental health hazards, rising energy costs and undisclosed AI deepfakes. The laws include bans on algorithmic social media feeds for kids and transparency demands for frontier AI model companies."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Verge",
+     "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+     "date": "2027-01-01T08:00-05:00",
+     "image": {
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "第三方开发者让苹果芯片Mac重获外接显卡支持",
+      "en": "Third-party developer brings external GPU support back to Apple Silicon Macs"
+     },
+     "summary": {
+      "zh": "美国开发者Jeff Geerling发布了Windfall项目，借助第三方显卡驱动让搭载Apple Silicon的Mac实现外接显卡支持。该项目还支持通过外置显卡渲染macOS桌面、硬件视频编解码和多显示器输出。",
+      "en": "US developer Jeff Geerling released the Windfall project, which uses a third-party GPU driver to bring external GPU support to Apple Silicon Macs. It also supports rendering the macOS desktop, hardware video encoding and decoding, and multi-monitor output through the external card."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "IT之家",
+     "link": "https://www.ithome.com/1/050/841.htm",
+     "date": "2027-01-01T10:16-05:00",
+     "image": {
+      "src": "https://img.ithome.com/newsuploadfiles/2027/1/6f256187-f564-4783-9263-509ca255557c.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "Xbox CEO：去年12月诞生的游戏可能超过2026年前的总和",
+      "en": "Xbox CEO: Games made last December may outnumber all made before 2026"
+     },
+     "summary": {
+      "zh": "Xbox CEO阿莎·夏尔马在X平台发文称，仅去年12月全世界做出的游戏就可能比2026年以前整个行业做出的总和还多。她认为做游戏太难太贵是此前门槛所在，并相信到2027年门槛还会更快降低。",
+      "en": "Xbox CEO Asha Sharma wrote on X that games made worldwide in December alone may outnumber all games made in the industry before 2026. She said making games was too hard and expensive, and that she believes the barrier will fall faster and further in 2027."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "IT之家",
+     "link": "https://www.ithome.com/1/050/849.htm",
+     "date": "2027-01-01T18:21-05:00",
+     "image": {
+      "src": "https://img.ithome.com/newsuploadfiles/2027/1/08097e67-c8f8-4e60-b0e3-fcd56d693f97.png",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "AI提出的数学思路连专家也觉得奇怪",
+      "en": "AI is coming up with math that even experts find strange"
+     },
+     "summary": {
+      "zh": "AI可能已经开始产生自己的想法，包括一种奇特的新型数学。",
+      "en": "AI may now be coming up with ideas of its own, including a strange new kind of math."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+     "date": "2026-12-31T14:27-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "实体AI迎来大年，但出现可能放缓的迹象",
+      "en": "Physical AI's big year came with warning signs of a possible slowdown"
+     },
+     "summary": {
+      "zh": "实体AI的趋势正在重塑工作、战争和机器人供应链，同时出现了可能放缓的警示信号。",
+      "en": "Physical AI trends are remaking work, war and robotics supply chains, though the year also came with warning signs of a possible slowdown."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "Ars Technica",
+     "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+     "date": "2027-01-01T07:00-05:00",
+     "image": {
+      "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg",
+      "credit": ""
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "AI数据隐私与监管成为今日焦点，Anthropic和Plaud相继披露数据问题。",
+    "en": "Data privacy and regulation dominate AI news, with Anthropic and Plaud both disclosing data problems."
+   },
+   "name": {
+    "zh": "AI 与科技",
+    "en": "AI & Tech"
+   }
+  },
+  {
+   "id": "business",
+   "items": [
+    {
+     "title": {
+      "zh": "特朗普将加拿大汽车关税上调至35%",
+      "en": "Trump hikes Canada auto tariffs to 35%"
+     },
+     "summary": {
+      "zh": "白宫周四表示，美国将加拿大乘用车和汽车零部件关税从25%提高到35%，重燃与加拿大的贸易战。白宫称此举是对加拿大损害美国国家安全的行为作出的回应，但幅度低于特朗普此前威胁的关税翻倍。",
+      "en": "The White House said on Thursday that tariffs on Canadian passenger vehicles and auto parts rise to 35% from 25%, reigniting the trade war with Canada. It said the move responds to Canadian actions that undermine US national security, and it falls short of the doubling Trump had previously threatened."
+     },
+     "key": {
+      "zh": "加拿大汽车关税升至35%，低于此前威胁的翻倍。",
+      "en": "Canada auto tariffs rise to 35%, short of the threatened doubling."
+     },
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+     "date": "2026-12-31T18:22-05:00",
+     "image": null,
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "油价录得五年来最大年度涨幅，特朗普考虑再次打击伊朗",
+      "en": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes"
+     },
+     "summary": {
+      "zh": "纽约时报报道称特朗普正在考虑对伊朗发动重大新打击后，布伦特和WTI原油期货上涨。油价全年录得五年来最大涨幅。",
+      "en": "Brent and WTI crude futures rose after The New York Times reported that Trump was considering major new strikes on Iran. Oil posted its biggest annual gain in five years."
+     },
+     "key": {
+      "zh": "油价录得五年来最大年度涨幅。",
+      "en": "Oil posted its biggest annual gain in five years."
+     },
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+     "date": "2026-12-31T15:07-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "特朗普加征15%关税后铜价创去年7月以来最大涨幅",
+      "en": "Copper prices jump the most since July 2025 after Trump's 15% tariff"
+     },
+     "summary": {
+      "zh": "特朗普自1月1日起对进口精炼铜征收15%关税，铜期货随之上涨。该关税将在2028年升至30%。",
+      "en": "Copper futures rallied after Trump imposed a 15% US tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+     "date": "2026-12-31T14:21-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "英国能源价格上限上调26%，数百万家庭账单上涨",
+      "en": "Energy bills rise for millions as price cap jumps by 26%"
+     },
+     "summary": {
+      "zh": "随着天气转冷，英国天然气和电力价格上涨，价格上限上调26%。2000万户家庭将获得100英镑补贴。",
+      "en": "Gas and electricity costs rise as the weather turns colder and the price cap jumps by 26%. Twenty million homes will get a £100 payment."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+     "date": "2027-01-01T05:43-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4cd7/live/e81d33e0-05c9-11f2-8bbd-7fc3ccdec2af.jpg",
+      "credit": ""
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "美国对加拿大汽车加征关税，油价在伊朗局势下录得五年来最大年度涨幅。",
+    "en": "Tariffs on Canadian autos and an oil price surge tied to Iran tensions shaped the business day."
+   },
+   "name": {
+    "zh": "商业与市场",
+    "en": "Business & Markets"
+   },
+   "markets": {
+    "asof": {
+     "zh": "美股为 12 月 31 日收盘，其他市场为各自最近一个交易日",
+     "en": "US stocks at the Dec 31 close; other markets at their latest session"
+    },
+    "figures": [
+     {
+      "name": {
+       "zh": "标普 500",
+       "en": "S&P 500"
+      },
+      "value": "7,265.61",
+      "change": "-0.90%"
+     },
+     {
+      "name": {
+       "zh": "道琼斯",
+       "en": "Dow"
+      },
+      "value": "49,520.78",
+      "change": "-0.88%"
+     },
+     {
+      "name": {
+       "zh": "纳斯达克",
+       "en": "Nasdaq"
+      },
+      "value": "24,493.17",
+      "change": "-0.96%"
+     },
+     {
+      "name": {
+       "zh": "10 年期美债",
+       "en": "10-yr Treasury"
+      },
+      "value": "5.20%",
+      "change": {
+       "zh": "+14 基点",
+       "en": "+14 bp"
+      }
+     },
+     {
+      "name": {
+       "zh": "黄金",
+       "en": "Gold"
+      },
+      "value": "3,596.70",
+      "change": "+1.79%"
+     },
+     {
+      "name": {
+       "zh": "WTI 原油",
+       "en": "WTI crude"
+      },
+      "value": "80.87",
+      "change": "+5.91%"
+     },
+     {
+      "name": {
+       "zh": "比特币",
+       "en": "Bitcoin"
+      },
+      "value": "49,323",
+      "change": "-1.23%"
+     },
+     {
+      "name": {
+       "zh": "美元兑日元",
+       "en": "USD/JPY"
+      },
+      "value": "162.43",
+      "change": "-0.19%"
+     }
+    ],
+    "bars": [
+     {
+      "name": {
+       "zh": "标普 500",
+       "en": "S&P 500"
+      },
+      "pct": -0.9,
+      "when": {
+       "zh": "12 月 31 日收盘",
+       "en": "Dec 31 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "纳斯达克",
+       "en": "Nasdaq"
+      },
+      "pct": -0.96,
+      "when": {
+       "zh": "12 月 31 日收盘",
+       "en": "Dec 31 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "道琼斯",
+       "en": "Dow"
+      },
+      "pct": -0.88,
+      "when": {
+       "zh": "12 月 31 日收盘",
+       "en": "Dec 31 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "罗素 2000",
+       "en": "Russell 2000"
+      },
+      "pct": -0.9,
+      "when": {
+       "zh": "12 月 31 日收盘",
+       "en": "Dec 31 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "欧洲斯托克 50",
+       "en": "Euro Stoxx 50"
+      },
+      "pct": 0.23,
+      "when": {
+       "zh": "12 月 30 日收盘",
+       "en": "Dec 30 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "日经 225",
+       "en": "Nikkei 225"
+      },
+      "pct": 0.5,
+      "when": {
+       "zh": "12 月 30 日收盘",
+       "en": "Dec 30 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "恒生指数",
+       "en": "Hang Seng"
+      },
+      "pct": 0.22,
+      "when": {
+       "zh": "12 月 31 日收盘",
+       "en": "Dec 31 close"
+      }
+     },
+     {
+      "name": {
+       "zh": "上证指数",
+       "en": "Shanghai Composite"
+      },
+      "pct": 0.76,
+      "when": {
+       "zh": "12 月 31 日收盘",
+       "en": "Dec 31 close"
+      }
+     }
+    ],
+    "kline": {
+     "ohlc": [
+      [
+       "2026-12-03",
+       7356.76,
+       7421.78,
+       7345.47,
+       7405.98
+      ],
+      [
+       "2026-12-04",
+       7351.69,
+       7372.14,
+       7269.2,
+       7297.07
+      ],
+      [
+       "2026-12-07",
+       7259.1,
+       7265.63,
+       7200.67,
+       7222.54
+      ],
+      [
+       "2026-12-08",
+       7235.29,
+       7270.1,
+       7204.89,
+       7257.08
+      ],
+      [
+       "2026-12-09",
+       7239.39,
+       7287.51,
+       7157.31,
+       7258.07
+      ],
+      [
+       "2026-12-10",
+       7206.08,
+       7266.13,
+       7038.67,
+       7046.57
+      ],
+      [
+       "2026-12-11",
+       7035.73,
+       7124.74,
+       7029.13,
+       7066.17
+      ],
+      [
+       "2026-12-14",
+       7081.46,
+       7126.6,
+       6983.69,
+       6984.58
+      ],
+      [
+       "2026-12-15",
+       7019.08,
+       7025.14,
+       6893.32,
+       6893.46
+      ],
+      [
+       "2026-12-16",
+       6929.51,
+       6993.77,
+       6885.91,
+       6974.08
+      ],
+      [
+       "2026-12-17",
+       7055.47,
+       7198.5,
+       7055.47,
+       7196.6
+      ],
+      [
+       "2026-12-18",
+       7199.26,
+       7317.13,
+       7181.06,
+       7301.33
+      ],
+      [
+       "2026-12-21",
+       7345.25,
+       7366.67,
+       7316.62,
+       7349.16
+      ],
+      [
+       "2026-12-22",
+       7313.68,
+       7322.54,
+       7277.36,
+       7318.07
+      ],
+      [
+       "2026-12-23",
+       7316.93,
+       7380.31,
+       7301.82,
+       7378.44
+      ],
+      [
+       "2026-12-24",
+       7396.35,
+       7436.59,
+       7393.87,
+       7430.93
+      ],
+      [
+       "2026-12-28",
+       7395.0,
+       7422.55,
+       7379.1,
+       7418.97
+      ],
+      [
+       "2026-12-29",
+       7406.85,
+       7418.03,
+       7376.74,
+       7393.4
+      ],
+      [
+       "2026-12-30",
+       7397.32,
+       7401.7,
+       7300.64,
+       7331.44
+      ],
+      [
+       "2026-12-31",
+       7314.37,
+       7322.6,
+       7217.92,
+       7265.61
+      ]
+     ],
+     "src": {
+      "name": {
+       "zh": "雅虎财经",
+       "en": "Yahoo Finance"
+      },
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+     }
+    },
+    "src": {
+     "name": {
+      "zh": "雅虎财经行情数据",
+      "en": "Yahoo Finance market data"
+     },
+     "url": "https://finance.yahoo.com/markets/"
+    }
+   }
+  },
+  {
+   "id": "world",
+   "items": [
+    {
+     "title": {
+      "zh": "美国和以色列对伊朗发动空袭，特朗普重燃冲突",
+      "en": "US and Israel launch airstrikes against Iran as Trump reignites conflict"
+     },
+     "summary": {
+      "zh": "特朗普在社交媒体上确认，美国和以色列周六凌晨对伊朗发动新一轮打击，称其为导弹、空中和无人机袭击。伊朗报告德黑兰和马什哈德发生爆炸。这是持续10个月的冲突中数月来首次恢复重大军事行动。",
+      "en": "Trump confirmed on social media that the US and Israel launched a new round of strikes on Iran early on Saturday, announcing a missile, aerial and drone attack. Iran reported explosions in Tehran and Mashhad. It is the first resumption of major military operations in the 10-month-old conflict in months."
+     },
+     "key": {
+      "zh": "美以恢复对伊朗的重大军事行动。",
+      "en": "The US and Israel resume major military operations against Iran."
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+     "date": "2027-01-01T19:48-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/39709c03daa0a36e153bdcc5bae73dbba9f5f15d/292_0_2917_2334/master/2917.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2ecbc01a6c372b14b2e31357bb885cc4",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "美国情报未证实古巴研发威胁美国的导弹，空袭理由再遭质疑",
+      "en": "US intelligence has not confirmed Cuba is developing missiles threatening the US, raising doubts over strike rationale"
+     },
+     "summary": {
+      "zh": "特朗普以古巴正在研发威胁美国的导弹为由下令空袭。据路透社援引三名知情人士报道，美国情报机构的评估并不支持这一说法。专家也表示，卫星图像中没有发现类似导弹生产设施的地点。",
+      "en": "Trump ordered air strikes on Cuba on the grounds that it was developing missiles threatening the US. Reuters, citing three people familiar with the matter, reported that US intelligence assessments do not support that claim. Experts also said satellite images show no sites resembling missile production facilities."
+     },
+     "key": {
+      "zh": "情报评估不支持特朗普的空袭理由。",
+      "en": "Intelligence assessments do not back Trump's stated reason for the strikes."
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/美情报未证实古巴研发威胁美国的导弹，特朗普空袭理由再遭质疑/a-80325259?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2027-01-01T07:26-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "新年停火结束后乌克兰各地发出导弹警报",
+      "en": "Missile alerts issued across Ukraine after New Year ceasefire ends"
+     },
+     "summary": {
+      "zh": "俄乌双方均指责对方数千次违反美国斡旋的停火协议。新年停火结束后，乌克兰各地发出导弹警报。",
+      "en": "Russia and Ukraine have each accused the other of thousands of violations of the US-brokered ceasefire. Missile alerts were issued across Ukraine after the New Year ceasefire ended."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+     "date": "2027-01-01T18:37-05:00",
+     "image": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b38240ed38b5-1798841358.jpg?resize=1920%2C1440",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "医护人员和目击者称以色列袭击造成加沙20名巴勒斯坦人死亡",
+      "en": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say"
+     },
+     "summary": {
+      "zh": "据医护人员和目击者说，以色列袭击造成加沙20名巴勒斯坦人死亡。自以色列总理加迪·艾森科特誓言结束哈马斯统治上任以来，几乎每天都有袭击。",
+      "en": "Israeli attacks killed 20 Palestinians in Gaza, medics and witnesses say. There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+     "date": "2027-01-01T17:20-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "恒大地产正式破产，碧桂园暂停外债偿还",
+      "en": "Evergrande Real Estate declared bankrupt as Country Garden suspends foreign debt repayments"
+     },
+     "summary": {
+      "zh": "2026年最后一天，中国房地产领域传出恒大地产正式破产、碧桂园暂停外债偿还的坏消息。普通家庭将很大一部分资产用于购房，房地产危机严重影响其生活，消费疲软是后果之一。",
+      "en": "On the last day of 2026, more bad news hit China's property sector: Evergrande Real Estate was declared bankrupt and Country Garden suspended foreign debt repayments. Ordinary households put a large share of their assets into homes, so the crisis weighs heavily on them, with weak consumption one result."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/恒大地产正式破产-碧桂园暂停外债偿还/a-80330435?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2027-01-01T05:44-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "英国终身禁烟令元旦起实施",
+      "en": "UK generational smoking ban takes effect on New Year's Day"
+     },
+     "summary": {
+      "zh": "从2027年元旦起，英国任何年满18岁的人今后都无法合法购买香烟或烟草。政府旨在以此培育无烟一代。",
+      "en": "From New Year's Day 2027, anyone aged 18 or over in the UK can no longer legally buy cigarettes or tobacco. The government aims to raise a smoke-free generation."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "BBC 中文",
+     "link": "https://www.bbc.com/zhongwen/articles/crz99yw1n3weo/trad?at_medium=RSS&at_campaign=rss",
+     "date": "2027-01-01T04:25-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/e723/live/6b5bc150-03c6-11f2-857b-116d6e26972c.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "赖清德称“和平不能只靠一纸协定”",
+      "en": "Lai Ching-te says 'peace cannot rely on a piece of paper alone'"
+     },
+     "summary": {
+      "zh": "赖清德的元旦新年谈话在国际社会高度关注台海情势、解放军建军百年以及香港移交30周年的背景下发表。",
+      "en": "Lai Ching-te delivered his New Year's Day address as the international community closely watched the Taiwan Strait, the centenary of the People's Liberation Army and the 30th anniversary of Hong Kong's handover."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "BBC 中文",
+     "link": "https://www.bbc.com/zhongwen/articles/c6d77g3qdypxo/trad?at_medium=RSS&at_campaign=rss",
+     "date": "2027-01-01T08:44-05:00",
+     "image": {
+      "src": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/58ba/live/f8910550-05e5-11f2-83aa-1be806eb3ef7.jpg",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "亚洲银行为防黑客重启人工审核",
+      "en": "Asian banks bring back manual checks to fend off hackers"
+     },
+     "summary": {
+      "zh": "面对日益严峻的网络安全威胁，中国及东南亚部分金融机构重新启用人工审核和电话交易，并限制网上转账。专家警告，AI不仅让网络犯罪更加猖獗，也可能推高金融机构的运营成本。",
+      "en": "Facing growing cybersecurity threats, some financial institutions in China and Southeast Asia have reintroduced manual checks and phone transactions and restricted online transfers. Experts warn that AI not only makes cybercrime more rampant but may also push up institutions' operating costs."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/亚洲银行防黑客重启人工审核/a-80324869?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2027-01-01T07:26-05:00",
+     "image": null,
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "美以重启对伊朗的大规模军事行动，同时乌克兰停火结束、加沙持续遭袭。",
+    "en": "The US and Israel resumed major operations against Iran as Ukraine's ceasefire ended and Gaza attacks continued."
+   },
+   "name": {
+    "zh": "国际",
+    "en": "World"
+   }
+  },
+  {
+   "id": "china",
+   "items": [
+    {
+     "title": {
+      "zh": "特朗普签署法案，中国汽车至少15年进不了美国",
+      "en": "Trump signs law keeping Chinese cars out of the US for at least 15 years"
+     },
+     "summary": {
+      "zh": "特朗普签署法案，禁止中国汽车进入美国市场，至少到2042年，商务部还可延长。支持者称此举事关国家安全和汽车业就业，批评者称美国消费者将买不到价廉质优的电动车。中国外交部表示强烈不满、坚决反对，商务部称将坚决采取反制措施。",
+      "en": "Trump signed a law banning Chinese cars from the US market until at least 2042, which the commerce department can extend. Supporters say it concerns national security and auto jobs, while critics say US consumers will be unable to buy cheap, good-quality electric vehicles. China's foreign ministry expressed strong dissatisfaction and firm opposition, and its commerce ministry said it will firmly take countermeasures."
+     },
+     "key": {
+      "zh": "中国表示将对美国汽车禁令采取反制。",
+      "en": "China says it will take countermeasures against the US car ban."
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/特朗普签署法案-中国汽车至少15年进不了美国/a-80324777?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2027-01-01T07:26-05:00",
+     "image": null,
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "中国提出立法遏制失控AI模型，美中AI安全协议有望",
+      "en": "China proposes law to curb runaway AI models, raising hope of US safety pact"
+     },
+     "summary": {
+      "zh": "中国提出新规治理失控AI系统，赋予北京销毁失控或造成伤亡的模型的权力。草案没有要求强制性独立安全测试。专家希望此举能推动美中达成AI安全协议。",
+      "en": "China has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape control or cause casualties. The draft stops short of mandatory independent safety testing. Experts hope the move could encourage a US-China AI safety pact."
+     },
+     "key": {
+      "zh": "草案赋予北京关停失控AI的权力。",
+      "en": "The draft gives Beijing powers to shut down runaway AI."
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+     "date": "2027-01-01T09:11-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/22011b3a86b7ea84b7af025ffded64c9c9f57009/1004_0_5300_4240/master/5300.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f1641027ee06c09305a438e49071989f",
+      "credit": ""
+     },
+     "lead": true
+    },
+    {
+     "title": {
+      "zh": "习近平警告腐败可能“导致党的垮台”",
+      "en": "Xi Jinping warns corruption could 'lead to the downfall of the party'"
+     },
+     "summary": {
+      "zh": "习近平警告称，不解决腐败问题可能拖垮经济、引发社会混乱，甚至威胁共产党的执政地位。这篇讲话于元旦首次公开。",
+      "en": "Xi Jinping warned that failing to tackle corruption could derail the economy, trigger social chaos and even threaten the Communist Party's rule. The speech was made public for the first time on New Year's Day."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "SCMP",
+     "link": "https://www.scmp.com/news/china/politics/article/3380086/corruption-could-lead-downfall-party-chinese-leader-xi-jinping-warns",
+     "date": "2027-01-01T07:19-05:00",
+     "image": {
+      "src": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/320a03f0-b253-41c9-8c17-1ca5247c148a_bd49d315.jpg?itok=TSZ4eS1q&v=1798805911",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "美国空袭后，中国将继续向古巴提供能源援助",
+      "en": "China to keep up energy aid to Cuba after US air strikes"
+     },
+     "summary": {
+      "zh": "中国驻古巴大使华昕在周五的使馆声明中表示，中国将继续帮助古巴应对电力短缺并提供其他援助。他抨击美国的袭击，并承诺坚定支持古巴人民。",
+      "en": "In an embassy statement on Friday, China's ambassador to Cuba, Hua Xin, said China will continue to help Cuba tackle power shortages and offer other aid. He lashed out at the United States over the attacks and pledged firm support for the Cuban people."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "SCMP",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3380078/china-keep-energy-aid-cuba-aftermath-us-air-strikes",
+     "date": "2027-01-01T06:05-05:00",
+     "image": {
+      "src": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/730f0863-80d2-41ac-b80b-29c39749aa3b_15c89286.jpg?itok=meHPmRQK&v=1798801544",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "中国芯片产业仍高度依赖国外设备与技术",
+      "en": "China's chip industry still heavily dependent on foreign equipment and technology"
+     },
+     "summary": {
+      "zh": "美国实施全面且严厉的出口和服务限制措施后，中国在芯片制造领域的软肋明显暴露，这也将迫使中国加快半导体本土化。",
+      "en": "After the US imposed comprehensive and strict export and service restrictions, China's weakness in chipmaking has been clearly exposed, which will also force it to speed up semiconductor localization."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "德国之声中文",
+     "link": "https://www.dw.com/zh/中国芯片产业仍高度依赖国外设备与技术/a-80331883?maca=chi-rss-chi-all-1127-rdf",
+     "date": "2027-01-01T10:01-05:00",
+     "image": null,
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "中国航天员在轨道上迎接2027年",
+      "en": "Chinese astronauts ring in 2027 from orbit"
+     },
+     "summary": {
+      "zh": "中国三名航天员在距地面400公里的天宫空间站迎接了2027年。",
+      "en": "China's three astronauts aboard the Tiangong Space Station welcomed 2027 from 400km above Earth."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
+     "date": "2027-01-01T11:30-05:00",
+     "image": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798821041.jpg?resize=1920%2C1080&quality=80",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "因批评传统药酒入狱的中国医生去世，引发悲痛与愤怒",
+      "en": "Death of doctor jailed by China for criticising traditional medicine sparks grief and anger"
+     },
+     "summary": {
+      "zh": "谭秦东去世的消息在网上引发悲伤和愤怒。多年前他因批评一种传统药酒品牌而被关押近100天。",
+      "en": "News of Tan Qindong's death has provoked an outpouring of sadness and anger online. Years ago he was imprisoned for almost 100 days for criticising a brand of traditional medicinal liquor."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/world/2027/jan/01/tan-qindong-death-chinese-doctor-outpouring-sadness-china",
+     "date": "2027-01-01T06:30-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/65ca2ed91f33aec0a42ebd96f3ca6a9c011c54ea/0_137_2000_1600/master/2000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=69c8d473b04eaa0d96d6703bc7e3e457",
+      "credit": ""
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "中美在汽车和AI监管上互动密切，北京承诺继续援助古巴。",
+    "en": "US-China friction over cars and AI rules stood out, and Beijing pledged continued aid to Cuba."
+   },
+   "name": {
+    "zh": "中国",
+    "en": "China"
+   }
+  },
+  {
+   "id": "science",
+   "items": [
+    {
+     "title": {
+      "zh": "科学家首次锁定与抑郁症相关的两类脑细胞",
+      "en": "For the first time, scientists pinpoint two types of brain cells linked to depression"
+     },
+     "summary": {
+      "zh": "科学家发现，抑郁症患者有两类脑细胞的基因活动发生改变，揭示了调节情绪、压力和炎症的系统受到干扰。这一突破可能为治疗该疾病打开全新的思路。",
+      "en": "Scientists have identified two types of brain cells with altered gene activity in people with depression, revealing disruptions in systems that regulate mood, stress and inflammation. The breakthrough could open the door to an entirely new approach to treating the disorder."
+     },
+     "key": {
+      "zh": "两类脑细胞与抑郁症相关，或带来新疗法。",
+      "en": "Two brain cell types tied to depression could point to new treatments."
+     },
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+     "date": "2027-01-01T07:53-05:00",
+     "image": {
+      "src": "https://www.sciencedaily.com/images/1920/human-brain-activity-neuron-close-up.webp",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "科学家发现近500种农药化学品可能增加乳腺癌风险",
+      "en": "Scientists identify nearly 500 chemicals in pesticides that may increase breast cancer risk"
+     },
+     "summary": {
+      "zh": "科学家发现，农药产品中使用的近500种化学品可能增加乳腺癌风险，其中许多受到的安全审查有限。随着乳腺癌发病率上升，尤其是年轻女性，这一发现引发了对日常化学暴露的担忧。",
+      "en": "Scientists have identified nearly 500 chemicals used in pesticide products that may increase breast cancer risk, many of which receive limited safety scrutiny. The discovery raises troubling questions about everyday chemical exposures as breast cancer rates climb, particularly among younger women."
+     },
+     "key": {
+      "zh": "近500种农药化学品可能增加乳腺癌风险。",
+      "en": "Nearly 500 pesticide chemicals may raise breast cancer risk."
+     },
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261219011225.htm",
+     "date": "2026-12-31T12:11-05:00",
+     "image": {
+      "src": "https://www.sciencedaily.com/images/1920/spraying-pesticides-plants-in-garden.webp",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "微型芯片揭示罕见肾癌的隐藏弱点",
+      "en": "A tiny chip reveals a hidden weakness in a rare kidney cancer"
+     },
+     "summary": {
+      "zh": "肿瘤芯片模型显示，两种基因相似的癌症采用截然不同的策略获取血液供应。这一发现揭示了一种罕见肾癌的隐藏依赖，可能带来新的治疗机会。",
+      "en": "Tumor-on-a-chip models have revealed that two genetically similar cancers use surprisingly different strategies to secure their blood supply. The discovery exposes a hidden dependency in a rare kidney cancer that could point to new treatment opportunities."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "ScienceDaily",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261230080903.htm",
+     "date": "2026-12-31T09:14-05:00",
+     "image": {
+      "src": "https://www.sciencedaily.com/images/1920/observing-cancers-in-chip-form.webp",
+      "credit": ""
+     },
+     "lead": false
+    },
+    {
+     "title": {
+      "zh": "卫报观点：早发性癌症是医学之谜，也是社会的警钟",
+      "en": "The Guardian view on early-onset cancer: a medical mystery and a societal wake-up call"
+     },
+     "summary": {
+      "zh": "这篇社论探讨为何某些癌症在年轻成年人中上升更快，以及各国政府可以采取什么措施扭转这一令人担忧的趋势。它称这是现代医学中最令人困惑的谜团之一。",
+      "en": "This editorial looks at why some cancers are rising faster in younger adults and what governments can do to reverse the worrying trend. It calls the issue one of the most baffling mysteries in modern medicine."
+     },
+     "key": {
+      "zh": "",
+      "en": ""
+     },
+     "source": "The Guardian",
+     "link": "https://www.theguardian.com/commentisfree/2027/jan/01/the-guardian-view-on-early-onset-cancer-a-medical-mystery-and-a-societal-wake-up-call",
+     "date": "2027-01-01T12:30-05:00",
+     "image": {
+      "src": "https://i.guim.co.uk/img/media/35142d02632f0283952ef16e472f76500f72b341/1440_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=31ff77371beaf3fcc9c0e0b21cfab44c",
+      "credit": "Photograph: Jane Stockdale/© Jane Stockdale for Cancer Research UK Photograph: J…"
+     },
+     "lead": false
+    }
+   ],
+   "tagline": {
+    "zh": "今日科学与健康报道集中于癌症风险和抑郁症的新研究发现。",
+    "en": "Today's science and health coverage centers on cancer risk and new findings on depression."
+   },
+   "name": {
+    "zh": "科学与健康",
+    "en": "Science & Health"
+   }
+  }
+ ]
+}
